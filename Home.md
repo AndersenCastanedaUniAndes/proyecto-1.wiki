@@ -13,8 +13,8 @@
 |Germán González Montero | g.gonzalez10@uniandes.edu.co|
 
 ## Entregables
-[Semana I](https://github.com/devlucasblandon/Proyecto-1/wiki/Entrega-Semana-1)
+[Semana 1](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Entrega-Semana-1)
 
-[Semana II](https://github.com/devlucasblandon/Proyecto-1/wiki/Entrega-Semana-2)
+[Semana 2](https://github.com/devlucasblandon/Proyecto-1/wiki/Entrega-Semana-2)
 
-[Semana III](https://github.com/devlucasblandon/Proyecto-1/wiki/Entrega-Semana-3)
+[Semana 3]()
