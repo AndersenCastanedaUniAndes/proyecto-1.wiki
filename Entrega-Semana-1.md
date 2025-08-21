@@ -3,7 +3,7 @@
 
 ### Acta de Constitución [Enlace](https://github.com/user-attachments/files/21925338/Acta-de-Constitucion.pdf)
 
-### Tablero [Enlace](https://uniandes-team-2025.atlassian.net/jira/software/projects/PMG/boards/2)
+### Tablero [Enlace](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?groupBy=status)
 
 ### HU Épicas [Enlace](https://uniandes-team-2025.atlassian.net/jira/software/projects/PMG/boards/2/timeline)
 
