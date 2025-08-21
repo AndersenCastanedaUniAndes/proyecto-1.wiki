@@ -1,5 +1,3 @@
-# Escenario de Calidad 1
-
 | Fuente                 |   |
 |------------------------|---|
 | Estímulo               | |
