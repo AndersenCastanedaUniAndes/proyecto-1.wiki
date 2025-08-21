@@ -1,4 +1,4 @@
-|    Disponibilidad 1    | Versión 1 |
+|       Escenario 1      | Versión 1 |
 |------------------------|---|
 | Fuente                 | Gerente de cuenta |
 | Estímulo               | Consultar disponibilidad de productos en tiempo real |
@@ -7,7 +7,7 @@
 | Respuesta              | El sistema debe verificar en tiempo real la existencia de los productos y mostrar su disponibilidad |
 | Medida de la respuesta | Debe funcionar El 99.95% de las veces |
 
-|    Disponibilidad 2    | Versión 1 |
+|       Escenario 2      | Versión 1 |
 |------------------------|---|
 | Fuente                 | Cliente (Hospital o Laboratorio) |
 | Estímulo               | Consultar el estado de un pedido |
