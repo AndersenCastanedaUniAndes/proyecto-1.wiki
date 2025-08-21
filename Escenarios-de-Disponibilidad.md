@@ -9,7 +9,7 @@
 | Respuesta              | El sistema debe verificar en tiempo real la existencia de los productos y mostrar su disponibilidad |
 | Medida de la respuesta | Debe funcionar El 99.95% de las veces |
 
-### Escenario 2: Consultar estado de un pedido durante un eventos sanitarios
+### Escenario 2: Consultar estado de un pedido durante eventos sanitarios
 
 |       Escenario 2      | Versión 1 |
 |------------------------|---|
