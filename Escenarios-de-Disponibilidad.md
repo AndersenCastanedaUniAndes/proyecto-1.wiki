@@ -1,11 +1,15 @@
-|       Escenario 1      | Versión 1 |
-|------------------------|---|
+### Escenario 1: Disponibilidad en tiempo real de productos en inventario
+
+|       Atributo         | Descripción |
+|------------------------|-------------|
 | Fuente                 | Gerente de cuenta |
 | Estímulo               | Consultar disponibilidad de productos en tiempo real |
 | Artefacto              | Sistema |
 | Ambiente               | En operación normal |
 | Respuesta              | El sistema debe verificar en tiempo real la existencia de los productos y mostrar su disponibilidad |
 | Medida de la respuesta | Debe funcionar El 99.95% de las veces |
+
+### Escenario 2: Consultar estado de un pedido durante un eventos sanitarios
 
 |       Escenario 2      | Versión 1 |
 |------------------------|---|
