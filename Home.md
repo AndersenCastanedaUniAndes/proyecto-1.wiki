@@ -15,6 +15,6 @@
 ## Entregables
 [Semana 1](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Entrega-Semana-1)
 
-[Semana 2](https://github.com/devlucasblandon/Proyecto-1/wiki/Entrega-Semana-2)
+[Semana 2](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Entrega-Semana-2)
 
 [Semana 3]()
