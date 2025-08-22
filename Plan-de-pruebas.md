@@ -1,1 +1,1 @@
-### Plan de pruebas [Enlace](https://drive.google.com/file/d/1a35krfOlptWgfI3VL1KVe-aoUgTM74Cp/view)
+### Plan de pruebas [Enlace](https://uniandes-my.sharepoint.com/:w:/r/personal/e_foreros_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B31CA882A-1716-478C-8268-6F956156C871%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
