@@ -1,5 +1,6 @@
 ## Backend
-- python + flask
+- python + FastAPI
+- PostgreSQL
 - Docker
 - JMeter
 - Kubernetes
