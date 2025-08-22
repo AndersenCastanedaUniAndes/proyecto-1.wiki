@@ -19,3 +19,8 @@
 ## Testing
 - Cypress
 - Pytest
+- Cucumber
+- Firebase
+
+## Accesibilidad
+- i18n
