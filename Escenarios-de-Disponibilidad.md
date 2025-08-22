@@ -13,6 +13,9 @@
 [HUA - Autenticidad de inventario en tiempo real](https://uniandes-team-2025.atlassian.net/browse/MED-65)
 
 
+<br>
+<br>
+
 ## Escenario 2: Consultar estado de un pedido durante eventos sanitarios
 
 |       Escenario 2      | Versión 1 |
