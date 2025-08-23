@@ -6,7 +6,7 @@
 |--------------------|-------------------------------------------------------------------------------------------------|
 | Fuente             | Servicio de Autenticación                                                                            |
 | Estímulo           | Usuario válido envía credenciales correctas para iniciar sesión              |
-| Artefacto          | Servicio de Auth + Proveedor de claves (KMS)                                                                                     |
+| Artefacto          | Servicio de Auth                                                                                    |
 | Ambiente          | Operación normal                                                       |
 | Respuesta          | Se emite un JWT firmado con algoritmo fuerte (p. ej. RS256/ES256) incluyendo sub, iat, exp, jti y claims mínimas; no se incluye información sensible en el payload                |
 | Medida de la respuesta | Todos los tokens deben generarse en menos de 300 ms, estar firmados con claves seguras que se cambian cada 3 meses, y expirar en un máximo de 15 minutos para reducir el riesgo de uso indebido.             |
