@@ -9,8 +9,8 @@
 | Estímulo           | Incremento en el número de usuarios concurrentes durante una campaña sanitaria                  |
 | Artefacto          | Sistema                                                                                         |
 | Ambiente          | Durante una campaña de vacunación o emergencia sanitaria                                       |
-| Respuesta          | El sistema debe manejar hasta 400 usuarios concurrentes sin degradar el rendimiento             |
-| Medida de la respuesta | El tiempo de respuesta debe ser ≤ 2 segundos en el 95% de las transacciones            |
+| Respuesta          | El sistema debe manejar hasta 400 usuarios concurrentes por minuto sin degradar el rendimiento             |
+| Medida de la respuesta | El sistema escala para procesar hasta 400 requests por minuto            |
 
 
 ### Historias de Usuario asociadas
@@ -30,7 +30,7 @@
 | Artefacto          | Sistema                                                                                         |
 | Ambiente          | Durante eventos de alta demanda, como brotes epidémicos                                         |
 | Respuesta          | El sistema debe procesar hasta 400 pedidos por minuto sin fallos                                |
-| Medida de la respuesta | El sistema escala para procesar hasta 400 pedidos                                          |
+| Medida de la respuesta | El sistema escala para procesar hasta 400 pedidos por minuto                                |
 
 
 
