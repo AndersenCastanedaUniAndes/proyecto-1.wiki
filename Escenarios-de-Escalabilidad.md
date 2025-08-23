@@ -13,8 +13,13 @@
 | Medida de la respuesta | El tiempo de respuesta no debe exceder los 2 segundos en el 95% de las transacciones            |
 
 
+### Historias de Usuario asociadas
+[Inventario en tiempo real](https://uniandes-team-2025.atlassian.net/browse/MED-20)
+
 <br>
 <br>
+
+
 
 ### Escenario 2: Aumento en Volumen de Transacciones
 
