@@ -12,6 +12,11 @@
 ### Historias de Usuario asociadas
 [HUA - Autenticidad de inventario en tiempo real](https://uniandes-team-2025.atlassian.net/browse/MED-65)
 
+[HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
+
+[HUA - Gobernanza del catálogo y compatibilidad](https://uniandes-team-2025.atlassian.net/browse/MED-78)
+
+[HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
 
 <br>
 <br>
@@ -27,3 +32,7 @@
 | Respuesta              | El sistema debe verificar en tiempo real el estado del pedido |
 | Medida de la respuesta | Debe funcionar El 99.95% de las veces |
 
+### Historias de Usuario asociadas
+[HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
+
+[HUA - Tracking en tiempo real de envíos](https://uniandes-team-2025.atlassian.net/browse/MED-94)
