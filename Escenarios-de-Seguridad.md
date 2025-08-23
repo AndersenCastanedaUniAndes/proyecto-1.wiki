@@ -38,7 +38,4 @@
 | Artefacto          | Sistema                                          |
 | Ambiente           | Operación normal                                                      |
 | Respuesta          |  El sistema valida la autenticidad del usuario y genera un JWT identificando el rol y los permisos asociados. |
-| Medida de la respuesta |Los accesos se validan con JWT y políticas RBAC. 
-Usuarios sin token → 401; con token pero sin permisos → 403; con permisos → 2xx.
-Todos los endpoints protegidos, con auditoría de accesos denegados.
-Latencia de autorización ≤200 ms y propagación de cambios de rol ≤60 s. |
+| Medida de la respuesta |Los accesos se validan con JWT y políticas RBAC. Usuarios sin token → 401; con token pero sin permisos → 403; con permisos → 2xx. Todos los endpoints protegidos, con auditoría de accesos denegados. Latencia de autorización ≤200 ms y propagación de cambios de rol ≤60 s. |
