@@ -36,6 +36,7 @@
 
 
 ### Historias de Usuario asociadas
+
 [HUA - Registro proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-60)
 [HUA - Carga de Productos (Individual y Masiva)](https://uniandes-team-2025.atlassian.net/browse/MED-61)
 [HUA - Trazabilidad de datos de ventas históricas](https://uniandes-team-2025.atlassian.net/browse/MED-76)
