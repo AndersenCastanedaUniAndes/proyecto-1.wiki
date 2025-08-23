@@ -9,7 +9,7 @@
 | Artefacto          | Sistema                                                                                    |
 | Ambiente          | Operación normal                                                       |
 | Respuesta          | El sistema valida la autenticidad del usuario y genera un JWT              |
-| Medida de la respuesta | Todos los tokens deben generarse en ≤ 1s, estar firmados y expirar en un máximo de 15 minutos para reducir el riesgo de uso indebido.             |
+| Medida de la respuesta | Todos los tokens deben generarse en ≤1 segundo, estar firmados y expirar en un máximo de 15 minutos para reducir el riesgo de uso indebido.             |
 
 ### Historias de Usuario asociadas
 [HUA - Autenticación básica segura](https://uniandes-team-2025.atlassian.net/browse/MED-54)
@@ -31,12 +31,12 @@
 
 | Atributo           | Descripción                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| Fuente             | Cliente (Hospital / Laboratorio)                                                                        |
+| Fuente             | Cliente (Hospital o Laboratorio)                                                                        |
 | Estímulo           | Usuario intenta acceder a un recurso protegido.|
 | Artefacto          | Sistema                                          |
 | Ambiente           | Operación normal                                                      |
 | Respuesta          |  El sistema valida el JWT recibido y aplica control de acceso basado en roles y permisos sobre el recurso solicitado. |
-| Medida de la respuesta |Accesos validados con JWT: sin token → 401; sin permisos → 403; con permisos → 2xx. Todos los endpoints protegidos y accesos denegados auditados  |
+| Medida de la respuesta | Accesos validados con JWT: sin token → 401; sin permisos → 403; con permisos → 2xx. Todos los endpoints protegidos y accesos denegados auditados  |
 
 ### Historias de Usuario asociadas
 
