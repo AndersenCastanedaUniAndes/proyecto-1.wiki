@@ -32,7 +32,7 @@
 | Atributo           | Descripción                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | Fuente             | Cliente (Hospital / Laboratorio)                                                                        |
-| Estímulo           | Hacer login|
+| Estímulo           | Usuario intenta acceder a un recurso protegido.|
 | Artefacto          | Sistema                                          |
 | Ambiente           | Operación normal                                                      |
 | Respuesta          |  El sistema valida la autenticidad del usuario y genera un JWT identificando el rol y los permisos asociados. |
