@@ -12,9 +12,6 @@
 | Respuesta          | El sistema debe manejar hasta 400 usuarios concurrentes sin degradar el rendimiento             |
 | Medida de la respuesta | El tiempo de respuesta no debe exceder los 2 segundos en el 95% de las transacciones            |
 
-### Historias de Usuario asociadas
-[HUA - Registro proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-60)
-
 
 <br>
 <br>
@@ -38,7 +35,7 @@
 
 ### Historias de Usuario asociadas
 
-[[HUA - Registro proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-60)
-[[HUA - Registro proveedores](HUA - Registro de Proveedores)
+[HUA - Registro proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-60)
+[HUA - Registro proveedores](HUA - Registro de Proveedores)
 
 
