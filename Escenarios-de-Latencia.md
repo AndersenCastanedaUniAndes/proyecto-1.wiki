@@ -9,8 +9,8 @@
 | Respuesta              | El sistema debe verificar en tiempo real la existencia del producto y mostrar su disponibilidad |
 | Medida de la respuesta | Debe responder en ≤2 segundos |
 
-### Historias de Usuario asociadas
-[]()
+Historias de Usuario asociadas
+[HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
 
 
 <br>
@@ -26,4 +26,15 @@
 | Ambiente               | Durante evento sanitario |
 | Respuesta              | El sistema debe verificar en tiempo real el estado de un pedido |
 | Medida de la respuesta | Debe responder en ≤1 segundos |
+
+
+
+Historias de Usuario asociadas
+[HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
+
+[HUA - Priorización inteligente de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-86)
+
+[HUA - Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+
+
 
