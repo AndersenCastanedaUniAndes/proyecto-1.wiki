@@ -29,7 +29,7 @@
 | Estímulo               | Consultar el estado de un pedido |
 | Artefacto              | Sistema |
 | Ambiente               | Durante evento sanitario |
-| Respuesta              | El sistema debe verificar en tiempo real el estado del pedido |
+| Respuesta              | El sistema debe verificar en tiempo real el estado del pedido y mostrar su estado |
 | Medida de la respuesta | Debe funcionar El 99.95% de las veces |
 
 ### Historias de Usuario asociadas
