@@ -33,9 +33,9 @@
 
 | Atributo           | Descripción                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| Fuente             | Usuario final                                                                         |
-| Estímulo           | Sistema                                |
-| Artefacto          | Servicio de Auth + Canal de verificación (email/SMS/App)                                                 |
+| Fuente             | Cliente (Hospital / Laboratorio)                                                                        |
+| Estímulo           | Hacer login|
+| Artefacto          | Sistema                                          |
 | Ambiente           | Operación normal                                                      |
-| Respuesta          | Generar token de un solo uso, corto (≤ 10 min), ligado a dispositivo/huella; requerir MFA si está habilitado; invalidar sesiones previas |
+| Respuesta          |  El sistema valida la autenticidad del usuario y genera un JWT identificando el rol y los permisos asociados. |
 | Medida de la respuesta |100% de enlaces expiran y se invalidan tras uso; éxito de entrega ≥ 99%; cierre de sesiones previo al cambio|
