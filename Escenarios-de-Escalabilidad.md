@@ -30,7 +30,7 @@
 | Artefacto          | Sistema                                                                                         |
 | Ambiente          | Durante eventos de alta demanda, como brotes epidémicos                                         |
 | Respuesta          | El sistema debe procesar hasta 400 pedidos por minuto sin fallos                                |
-| Medida de la respuesta | El sistema debe mantener una disponibilidad del 99.9%                                          |
+| Medida de la respuesta | El sistema escala para procesar hasta 400 pedidos                                          |
 
 
 
