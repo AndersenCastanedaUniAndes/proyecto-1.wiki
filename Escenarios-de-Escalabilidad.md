@@ -12,6 +12,10 @@
 | Respuesta          | El sistema debe manejar hasta 400 usuarios concurrentes sin degradar el rendimiento             |
 | Medida de la respuesta | El tiempo de respuesta no debe exceder los 2 segundos en el 95% de las transacciones            |
 
+### Historias de Usuario asociadas
+[HUA - Registro proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-60)
+
+
 ### Escenario 2: Aumento en Volumen de Transacciones
 
 | Atributo           | Descripción                                                                                     |
@@ -23,4 +27,8 @@
 | Respuesta          | El sistema debe procesar hasta 400 pedidos por minuto sin fallos                                |
 | Medida de la respuesta | El sistema debe mantener una disponibilidad del 99.9%                                          |
 
+
+### Historias de Usuario asociadas
+[HUA - Registro proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-60)
+[HUA - Carga de Productos (Individual y Masiva)](https://uniandes-team-2025.atlassian.net/browse/MED-61)
 
