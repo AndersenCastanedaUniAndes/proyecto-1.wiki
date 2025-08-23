@@ -12,7 +12,7 @@
 <br>
 <br>
 
-Historias de Usuario asociadas
+### Historias de Usuario asociadas
 <br>
 
 [HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
@@ -35,7 +35,7 @@ Historias de Usuario asociadas
 <br>
 <br>
 
-Historias de Usuario asociadas
+### Historias de Usuario asociadas
 
 <br>
 
