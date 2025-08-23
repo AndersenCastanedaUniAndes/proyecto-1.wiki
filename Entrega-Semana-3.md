@@ -178,7 +178,7 @@
 <br>
 
 ## Estrategia de Pruebas
-<font color="red">Enlace a Documento</font>
+<span style='red'>Enlace a Documento</font>
 
 
 <hr>
