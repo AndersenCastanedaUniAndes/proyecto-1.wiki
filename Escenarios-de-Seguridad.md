@@ -4,11 +4,11 @@
 
 | Atributo           | Descripción                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
-| Fuente             | Servicio de Autenticación                                                                            |
-| Estímulo           | Usuario válido envía credenciales correctas para iniciar sesión              |
+| Fuente             | Cliente (Hospital / Laboratorio)                                                                           |
+| Estímulo           | Hacer login              |
 | Artefacto          | Sistema                                                                                    |
 | Ambiente          | Operación normal                                                       |
-| Respuesta          | Se emite un JWT firmado con algoritmo fuerte (p. ej. RS256/ES256) incluyendo sub, iat, exp, jti y claims mínimas; no se incluye información sensible en el payload                |
+| Respuesta          | El sistema valida la autenticidad del usuario y genera un JWT              |
 | Medida de la respuesta | Todos los tokens deben generarse en ≤ 1s, estar firmados y expirar en un máximo de 15 minutos para reducir el riesgo de uso indebido.             |
 
 ### Historias de Usuario asociadas
@@ -29,12 +29,12 @@
 <br>
 <br>
 
-## Escenario 2: Recuperación/Reset de Contraseña Segura
+## Escenario 2: Control de acceso al sistema basado en roles
 
 | Atributo           | Descripción                                                                                     |
 |--------------------|-------------------------------------------------------------------------------------------------|
 | Fuente             | Usuario final                                                                         |
-| Estímulo           | Solicitud de restablecimiento de contraseña                                |
+| Estímulo           | Sistema                                |
 | Artefacto          | Servicio de Auth + Canal de verificación (email/SMS/App)                                                 |
 | Ambiente           | Operación normal                                                      |
 | Respuesta          | Generar token de un solo uso, corto (≤ 10 min), ligado a dispositivo/huella; requerir MFA si está habilitado; invalidar sesiones previas |
