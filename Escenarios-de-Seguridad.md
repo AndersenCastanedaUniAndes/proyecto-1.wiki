@@ -35,8 +35,8 @@
 | Estímulo           | Usuario intenta acceder a un recurso protegido.|
 | Artefacto          | Sistema                                          |
 | Ambiente           | Operación normal                                                      |
-| Respuesta          |  El sistema valida la autenticidad del usuario y genera un JWT identificando el rol y los permisos asociados. |
-| Medida de la respuesta |Los accesos se validan con JWT. Usuarios sin token → 401; con token pero sin permisos → 403; con permisos → 2xx. Todos los endpoints protegidos, con auditoría de accesos denegados.  |
+| Respuesta          |  El sistema valida el JWT recibido y aplica control de acceso basado en roles y permisos sobre el recurso solicitado. |
+| Medida de la respuesta |Accesos validados con JWT: sin token → 401; sin permisos → 403; con permisos → 2xx. Todos los endpoints protegidos y accesos denegados auditados  |
 
 ### Historias de Usuario asociadas
 
