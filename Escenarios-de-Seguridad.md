@@ -6,10 +6,10 @@
 |--------------------|-------------------------------------------------------------------------------------------------|
 | Fuente             | Servicio de Autenticación                                                                            |
 | Estímulo           | Usuario válido envía credenciales correctas para iniciar sesión              |
-| Artefacto          | Servicio de Auth                                                                                    |
+| Artefacto          | Sistema                                                                                    |
 | Ambiente          | Operación normal                                                       |
 | Respuesta          | Se emite un JWT firmado con algoritmo fuerte (p. ej. RS256/ES256) incluyendo sub, iat, exp, jti y claims mínimas; no se incluye información sensible en el payload                |
-| Medida de la respuesta | Todos los tokens deben generarse en menos de 300 ms (** Por validar el valor que se debe colocar), estar firmados con claves seguras que se cambian cada 3 meses, y expirar en un máximo de 15 minutos para reducir el riesgo de uso indebido.             |
+| Medida de la respuesta | Todos los tokens deben generarse en ≤ 1s, estar firmados y expirar en un máximo de 15 minutos para reducir el riesgo de uso indebido.             |
 
 ### Historias de Usuario asociadas
 [HUA - Autenticación básica segura](https://uniandes-team-2025.atlassian.net/browse/MED-54)
