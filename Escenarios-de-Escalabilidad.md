@@ -14,7 +14,7 @@
 
 
 ### Historias de Usuario asociadas
-[Inventario en tiempo real](https://uniandes-team-2025.atlassian.net/browse/MED-20)
+[HUA - Consultar inventario de un producto](https://uniandes-team-2025.atlassian.net/browse/MED-132)
 
 <br>
 <br>
