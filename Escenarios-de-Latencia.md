@@ -10,6 +10,8 @@
 | Medida de la respuesta | Debe responder en ≤2 segundos |
 
 Historias de Usuario asociadas
+<br>
+
 [HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
 
 
@@ -30,6 +32,9 @@ Historias de Usuario asociadas
 
 
 Historias de Usuario asociadas
+
+<br>
+
 [HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
 
 [HUA - Priorización inteligente de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-86)
