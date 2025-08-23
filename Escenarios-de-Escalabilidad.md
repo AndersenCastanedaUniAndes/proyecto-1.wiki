@@ -10,7 +10,7 @@
 | Artefacto          | Sistema                                                                                         |
 | Ambiente          | Durante una campaña de vacunación o emergencia sanitaria                                       |
 | Respuesta          | El sistema debe manejar hasta 400 usuarios concurrentes sin degradar el rendimiento             |
-| Medida de la respuesta | El tiempo de respuesta no debe exceder los 2 segundos en el 95% de las transacciones            |
+| Medida de la respuesta | El tiempo de respuesta debe ser ≤ 2 segundos en el 95% de las transacciones            |
 
 
 ### Historias de Usuario asociadas
