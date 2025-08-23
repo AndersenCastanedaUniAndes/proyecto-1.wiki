@@ -9,6 +9,9 @@
 | Respuesta              | El sistema debe verificar en tiempo real la existencia del producto y mostrar su disponibilidad |
 | Medida de la respuesta | Debe responder en ≤2 segundos |
 
+<br>
+<br>
+
 Historias de Usuario asociadas
 <br>
 
@@ -29,7 +32,8 @@ Historias de Usuario asociadas
 | Respuesta              | El sistema debe verificar en tiempo real el estado de un pedido |
 | Medida de la respuesta | Debe responder en ≤1 segundos |
 
-
+<br>
+<br>
 
 Historias de Usuario asociadas
 
