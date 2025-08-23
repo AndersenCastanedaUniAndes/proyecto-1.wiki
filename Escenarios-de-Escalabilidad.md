@@ -16,6 +16,9 @@
 [HUA - Registro proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-60)
 
 
+<br>
+<br>
+
 ### Escenario 2: Aumento en Volumen de Transacciones
 
 | Atributo           | Descripción                                                                                     |
@@ -28,6 +31,9 @@
 | Medida de la respuesta | El sistema debe mantener una disponibilidad del 99.9%                                          |
 
 
+
+<br>
+<br>
 ### Historias de Usuario asociadas
 [HUA - Registro proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-60)
 [HUA - Carga de Productos (Individual y Masiva)](https://uniandes-team-2025.atlassian.net/browse/MED-61)
