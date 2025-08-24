@@ -190,7 +190,7 @@
 - Cypress
 - Jest
 - Pytest
-- Firebase
+- flutter_driver
 
 ### Framework para Web
 - React
