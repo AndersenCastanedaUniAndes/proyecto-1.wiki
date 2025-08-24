@@ -14,17 +14,17 @@
 | Medida de la respuesta | Todos los tokens deben generarse en ≤1 segundo, estar firmados y expirar en un máximo de 15 minutos para reducir el riesgo de uso indebido.             |
 
 #### Historias de Usuario asociadas
-[HUA - Autenticación básica segura](https://uniandes-team-2025.atlassian.net/browse/MED-54)
+[MED-54 - HUA - Autenticación básica segura](https://uniandes-team-2025.atlassian.net/browse/MED-54)
 
-[HUA - Registro seguro y validado](https://uniandes-team-2025.atlassian.net/browse/MED-56)
+[MED-56 - HUA - Registro seguro y validado](https://uniandes-team-2025.atlassian.net/browse/MED-56)
 
-[HUA - Pruebas automatizadas de login y registro](https://uniandes-team-2025.atlassian.net/browse/MED-58)
+[MED-58 - HUA - Pruebas automatizadas de login y registro](https://uniandes-team-2025.atlassian.net/browse/MED-58)
 
-[HUA - Seguridad y Autenticación](https://uniandes-team-2025.atlassian.net/browse/MED-64)
+[MED-64 - HUA - Seguridad y Autenticación](https://uniandes-team-2025.atlassian.net/browse/MED-64)
 
-[HUA - Seguridad y privacidad en recomendaciones y video](https://uniandes-team-2025.atlassian.net/browse/MED-80)
+[MED-80 - HUA - Seguridad y privacidad en recomendaciones y video](https://uniandes-team-2025.atlassian.net/browse/MED-80)
 
-[HUA - Seguridad y control de acceso en pedidos sensibles](https://uniandes-team-2025.atlassian.net/browse/MED-90)
+[MED-90 - HUA - Seguridad y control de acceso en pedidos sensibles](https://uniandes-team-2025.atlassian.net/browse/MED-90)
 
 ### Escenario 2: Control de acceso al sistema basado en roles
 
