@@ -2,7 +2,6 @@
 - Cypress
 - Jest
 - Pytest
-- Cucumber
 - Firebase
 
 ## Framework para Web
