@@ -62,8 +62,6 @@
 
 [HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
 
-[HUA - Gobernanza del catálogo y compatibilidad](https://uniandes-team-2025.atlassian.net/browse/MED-78)
-
 [HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
 
 ### Escenario 2: Consultar estado de un pedido durante eventos sanitarios
