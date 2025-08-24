@@ -16,7 +16,6 @@
 #### Historias de Usuario asociadas
 
 - [MED-54 - HUA - Autenticación básica segura](https://uniandes-team-2025.atlassian.net/browse/MED-54)
-<br>
     - [MED-204 - HU - Seguridad: Validación de credenciales con hashing/salting](https://uniandes-team-2025.atlassian.net/browse/MED-204)
     - [MED-205 - HU - Seguridad: Manejo de errores y disponibilidad en login](https://uniandes-team-2025.atlassian.net/browse/MED-205)
     - [MED-206 - HU - Seguridad: Registro de intentos de login](https://uniandes-team-2025.atlassian.net/browse/MED-206)
