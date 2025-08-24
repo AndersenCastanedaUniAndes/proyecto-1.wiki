@@ -209,7 +209,8 @@
 
 ### Desarrollo
 - Python (backend)
-- dart (móvil)
+- Typescript (web)
+- Dart (móvil)
 - Git
 - Github Actions (CI/CD)
 
