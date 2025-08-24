@@ -14,9 +14,9 @@
 | Medida de la respuesta | Todos los tokens deben generarse en ≤1 segundo, estar firmados y expirar en un máximo de 15 minutos para reducir el riesgo de uso indebido.             |
 
 #### Historias de Usuario asociadas
-- Autenticación
-[MED-54 - HUA - Autenticación básica segura](https://uniandes-team-2025.atlassian.net/browse/MED-54)
-- Subtask
+
+- [MED-54 - HUA - Autenticación básica segura](https://uniandes-team-2025.atlassian.net/browse/MED-54)
+
 
 [MED-56 - HUA - Registro seguro y validado](https://uniandes-team-2025.atlassian.net/browse/MED-56)
 
