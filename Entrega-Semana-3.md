@@ -21,6 +21,7 @@
     - [MED-206 - HU - Seguridad: Registro de intentos de login](https://uniandes-team-2025.atlassian.net/browse/MED-206)
     - [MED-208 - HU - Seguridad:  Bloqueo de cuenta tras múltiples intentos fallidos](https://uniandes-team-2025.atlassian.net/browse/MED-208)
 
+<br>
 
 [MED-56 - HUA - Registro seguro y validado](https://uniandes-team-2025.atlassian.net/browse/MED-56)
 
