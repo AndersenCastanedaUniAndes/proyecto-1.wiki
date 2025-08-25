@@ -229,7 +229,14 @@
 <br>
 
 # Historias de Usuario priorizadas
-[Enlace a Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MED/board?filter=type%20%3D%20%22Historia%22%20AND%20status%20%3D%20%22Historias%20Priorizadas%22&groupBy=status)
+[Enlace a Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MED/board?filter=type%20%3D%20%22Historia%22%20AND%20status%20%3D%20%22Historias%20Seleccionadas%22&groupBy=priority)
+
+<hr>
+<br>
+
+# Velocidad del equipo
+## Capacidad del grupo en términos de HU
+<img width="1135" height="655" alt="image" src="https://github.com/user-attachments/assets/376eebb8-94b2-4e5b-bfa8-ef52af677b01" />
 
 <hr>
 <br>
@@ -283,6 +290,7 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
 <img width="860" height="691" alt="image" src="https://github.com/user-attachments/assets/e1aeb48e-6c51-424f-ad6a-f50986b55978" />
 
 ### Diagrama de Arquitectura
+<img width="1083" height="873" alt="image" src="https://github.com/user-attachments/assets/bf6264c7-9cda-4d53-99ca-ca029a6e6d7b" />
 
 ### Modelo de Datos
 <img width="901" height="987" alt="image" src="https://github.com/user-attachments/assets/df44bdaa-8a8a-4c66-a84b-d8b7d8fb0352" />
