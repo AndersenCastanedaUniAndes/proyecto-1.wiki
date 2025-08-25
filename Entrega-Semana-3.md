@@ -163,9 +163,19 @@
 
 #### Historias de Usuario asociadas
 
-[HUA - Registro proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-60)
+- [MED-60 - HUA - Registro proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-60)
+  - [MED-133 - HU escalabilidad: Registro y Validación de Proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-133)
+  - [MED-134 - HU escalabilidad: Trazabilidad y Auditoría de Proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-134)
+  - [MED-135 - HU escalabilidad:  Integración con Sistemas Externos](https://uniandes-team-2025.atlassian.net/browse/MED-135)
 
-[HUA - Carga de Productos - Individual y Masiva](https://uniandes-team-2025.atlassian.net/browse/MED-61)
+- [MED-61 - HUA - Carga de Productos - Individual y Masiva](https://uniandes-team-2025.atlassian.net/browse/MED-61)
+  - [MED-136 - HU escalabilidad: Diseñar e implementar carga masiva de productos con validaciones sanitarias](https://uniandes-team-2025.atlassian.net/browse/MED-136)
+  - [MED-137 - HU escalabilidad: Implementar pruebas unitarias y de integración para la carga de productos](https://uniandes-team-2025.atlassian.net/browse/MED-137)
+  - [MED-138 - HU escalabilidad: Desarrollar mecanismo de retroalimentación de errores sanitarios en la carga de productos](https://uniandes-team-2025.atlassian.net/browse/MED-138)
+  - [MED-139 - HU escalabilidad: Optimizar el rendimiento de la carga masiva para soportar grandes volúmenes de productos](https://uniandes-team-2025.atlassian.net/browse/MED-139)
+  - [MED-140 - HU escalabilidad: Carga Individual de Productos](https://uniandes-team-2025.atlassian.net/browse/MED-140)
+  - [MED-176 - HU - Producto: Carga individual de producto (Backend)](https://uniandes-team-2025.atlassian.net/browse/MED-176)
+  - [MED-177 - HU - Producto: Carga masiva de productos (Backend)](https://uniandes-team-2025.atlassian.net/browse/MED-177)
 
 [HUA - Trazabilidad de datos de ventas históricas](https://uniandes-team-2025.atlassian.net/browse/MED-76)
 
