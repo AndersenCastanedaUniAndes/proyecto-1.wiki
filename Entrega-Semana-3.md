@@ -120,13 +120,6 @@
 
 - [MED-94 - HUA - Tracking en tiempo real de envíos](https://uniandes-team-2025.atlassian.net/browse/MED-94)
 
-
-[Escenarios de Integración](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Escenarios:-Integración)
-
-[Escenarios de Confidencialidad](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Escenarios-de-Confidencialidad)
-
-[Escenarios de Escalabilidad](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Escenarios-de-Escalabilidad)
-
 <hr>
 <br>
 
