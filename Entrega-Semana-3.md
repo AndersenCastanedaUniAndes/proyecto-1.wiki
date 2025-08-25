@@ -427,4 +427,4 @@ Las pruebas unitarias se ejecutan de manera cíclica durante los 3 sprints del p
 <br>
 
 # Vídeo con evidencias
-<font color="red">Enlace a VoiceThread</font>
+[Enlace a vídeo en VoiceThread](https://voicethread.com/myvoice/thread/31471072)
