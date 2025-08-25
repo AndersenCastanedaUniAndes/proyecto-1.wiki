@@ -94,12 +94,14 @@
    - [MED-126 - HU configuración Integraciones: Configurar integraciones con terceros](https://uniandes-team-2025.atlassian.net/browse/MED-126)
    - [MED-127 - HU Configuración Actions: Implementar script de actions necesarios](https://uniandes-team-2025.atlassian.net/browse/MED-127)
    - [MED-128 - HU Despliegues: Desplegar la funcionalidad en el entorno de desarrollo y producción](https://uniandes-team-2025.atlassian.net/browse/MED-128)
-   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
-   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
-   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
-   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
-   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
-   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+   - [MED-118 - HU Diseño: Diseño de la Interfaz de Usuario](https://uniandes-team-2025.atlassian.net/browse/MED-118)
+   - [MED-119 - HU desarrollos Back: Desarrollo del Backend](https://uniandes-team-2025.atlassian.net/browse/MED-119)
+   - [MED-120 - HU Asociar Pedido: Asociar el pedido a una ruta](https://uniandes-team-2025.atlassian.net/browse/MED-120)
+   - [MED-121 - HU Asociar a Cliente: Asociar el pedido a un cliente](https://uniandes-team-2025.atlassian.net/browse/MED-121)
+   - [MED-122 - HU test validación de formulario: Verificar el acceso correcto al formulario](https://uniandes-team-2025.atlassian.net/browse/MED-122)
+   - [MED-129 - HU coverage: Revisar el coverage del desarrollo](https://uniandes-team-2025.atlassian.net/browse/MED-129)
+   - [MED-130 - HU Flujo DoD: Implementar un flujo de trabajo de aprobación DoD](https://uniandes-team-2025.atlassian.net/browse/MED-130)
+   - [MED-131 - HU Documentación: Documentación de código y del proceso de gestión de productos.](https://uniandes-team-2025.atlassian.net/browse/MED-131)
 
 ### Escenario 2: Consultar estado de un pedido durante eventos sanitarios
 
