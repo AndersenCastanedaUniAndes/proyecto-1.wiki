@@ -86,6 +86,7 @@
 [MED-65 - HU - Inventario: Consulta de stock con alta precisión (Backend)](https://uniandes-team-2025.atlassian.net/browse/MED-65)
 
 [MED-66 - HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
+<br>
 
 - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
    - [MED-123 - HU - Disponibilidad - FrontEnd: Desarrollo del Frontend](https://uniandes-team-2025.atlassian.net/browse/MED-123)
@@ -117,7 +118,7 @@
 #### Historias de Usuario asociadas
 - [HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
 
-[HUA - Tracking en tiempo real de envíos](https://uniandes-team-2025.atlassian.net/browse/MED-94)
+- [HUA - Tracking en tiempo real de envíos](https://uniandes-team-2025.atlassian.net/browse/MED-94)
 
 
 [Escenarios de Integración](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Escenarios:-Integración)
@@ -167,6 +168,7 @@
   - [MED-133 - HU escalabilidad: Registro y Validación de Proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-133)
   - [MED-134 - HU escalabilidad: Trazabilidad y Auditoría de Proveedores](https://uniandes-team-2025.atlassian.net/browse/MED-134)
   - [MED-135 - HU escalabilidad:  Integración con Sistemas Externos](https://uniandes-team-2025.atlassian.net/browse/MED-135)
+<br>
 
 - [MED-61 - HUA - Carga de Productos - Individual y Masiva](https://uniandes-team-2025.atlassian.net/browse/MED-61)
   - [MED-136 - HU escalabilidad: Diseñar e implementar carga masiva de productos con validaciones sanitarias](https://uniandes-team-2025.atlassian.net/browse/MED-136)
@@ -177,7 +179,9 @@
   - [MED-176 - HU - Producto: Carga individual de producto (Backend)](https://uniandes-team-2025.atlassian.net/browse/MED-176)
   - [MED-177 - HU - Producto: Carga masiva de productos (Backend)](https://uniandes-team-2025.atlassian.net/browse/MED-177)
 
-[HUA - Trazabilidad de datos de ventas históricas](https://uniandes-team-2025.atlassian.net/browse/MED-76)
+<br>
+
+- [HUA - Trazabilidad de datos de ventas históricas](https://uniandes-team-2025.atlassian.net/browse/MED-76)
 
 <hr>
 <br>
@@ -212,11 +216,11 @@
 
 #### Historias de Usuario asociadas
 
-[HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
+- [HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
 
-[HUA - Priorización inteligente de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-86)
+- [HUA - Priorización inteligente de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-86)
 
-[HUA - Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+- [HUA - Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-84)
 
 <hr>
 <br>
