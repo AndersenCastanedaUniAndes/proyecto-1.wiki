@@ -29,6 +29,8 @@
     - [MED-219 - HU - Seguridad: Almacenamiento seguro de contraseñas](https://uniandes-team-2025.atlassian.net/browse/MED-219)
     - [MED-221 - HU - Seguridad: Almacenamiento seguro de contraseñas](https://uniandes-team-2025.atlassian.net/browse/MED-221)
 
+<br>
+
 [MED-58 - HUA - Pruebas automatizadas de login y registro](https://uniandes-team-2025.atlassian.net/browse/MED-58)
 
 [MED-64 - HUA - Seguridad y Autenticación](https://uniandes-team-2025.atlassian.net/browse/MED-64)
