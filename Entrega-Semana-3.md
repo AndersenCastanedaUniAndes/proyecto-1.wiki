@@ -283,7 +283,7 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
 <img width="860" height="691" alt="image" src="https://github.com/user-attachments/assets/e1aeb48e-6c51-424f-ad6a-f50986b55978" />
 
 ### Diagrama de Arquitectura
-<img width="1326" height="944" alt="image" src="https://github.com/user-attachments/assets/b4c78e7e-91af-4b50-a03f-ef672d202819" />
+<img width="1326" height="844" alt="image" src="https://github.com/user-attachments/assets/b4c78e7e-91af-4b50-a03f-ef672d202819" />
 
 
 ### Modelo de Datos
