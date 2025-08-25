@@ -115,7 +115,7 @@
 | Medida de la respuesta | Debe funcionar El 99.95% de las veces |
 
 #### Historias de Usuario asociadas
-[HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
+- [HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
 
 [HUA - Tracking en tiempo real de envíos](https://uniandes-team-2025.atlassian.net/browse/MED-94)
 
@@ -144,7 +144,10 @@
 
 
 #### Historias de Usuario asociadas
-[HUA - Consultar inventario de un producto](https://uniandes-team-2025.atlassian.net/browse/MED-132)
+- [MED-132 - HUA - Consultar inventario de un producto](https://uniandes-team-2025.atlassian.net/browse/MED-132)
+  - [MED-148 - HU escalabilidad: Implementar la lógica de consulta de inventario en tiempo real](https://uniandes-team-2025.atlassian.net/browse/MED-148)
+  - [MED-149 - HU escalabilidad: Validar acceso y permisos del gerente de cuenta para consulta de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-149)
+  - [MED-149 - HU escalabilidad: Realizar pruebas unitarias y de integración para la consulta de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-150)
 
 ### Escenario 2: Aumento en Volumen de Transacciones
 
