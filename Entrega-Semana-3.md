@@ -83,11 +83,23 @@
 | Medida de la respuesta | Debe funcionar El 99.95% de las veces |
 
 #### Historias de Usuario asociadas
-[HUA - Autenticidad de inventario en tiempo real](https://uniandes-team-2025.atlassian.net/browse/MED-65)
+[MED-65 - HU - Inventario: Consulta de stock con alta precisión (Backend)](https://uniandes-team-2025.atlassian.net/browse/MED-65)
 
-[HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
+[MED-66 - HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
 
-[HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+- [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+   - [MED-123 - HU FrontEnd: Desarrollo del Frontend](https://uniandes-team-2025.atlassian.net/browse/MED-123)
+   - [MED-124 - HU Test: Pruebas Unitarias](https://uniandes-team-2025.atlassian.net/browse/MED-124)
+   - [MED-125 - HU test Integración: Pruebas de Integración](https://uniandes-team-2025.atlassian.net/browse/MED-125)
+   - [MED-126 - HU configuración Integraciones: Configurar integraciones con terceros](https://uniandes-team-2025.atlassian.net/browse/MED-126)
+   - [MED-127 - HU Configuración Actions: Implementar script de actions necesarios](https://uniandes-team-2025.atlassian.net/browse/MED-127)
+   - [MED-128 - HU Despliegues: Desplegar la funcionalidad en el entorno de desarrollo y producción](https://uniandes-team-2025.atlassian.net/browse/MED-128)
+   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+   - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
 
 ### Escenario 2: Consultar estado de un pedido durante eventos sanitarios
 
