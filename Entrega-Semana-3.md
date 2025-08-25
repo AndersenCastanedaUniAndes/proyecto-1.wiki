@@ -31,13 +31,17 @@
 
 <br>
 
-[MED-58 - HUA - Pruebas automatizadas de login y registro](https://uniandes-team-2025.atlassian.net/browse/MED-58)
+- [MED-58 - HUA - Pruebas automatizadas de login y registro](https://uniandes-team-2025.atlassian.net/browse/MED-58)
 
-[MED-64 - HUA - Seguridad y Autenticación](https://uniandes-team-2025.atlassian.net/browse/MED-64)
+- [MED-64 - HUA - Seguridad y Autenticación](https://uniandes-team-2025.atlassian.net/browse/MED-64)
 
-[MED-80 - HUA - Seguridad y privacidad en recomendaciones y video](https://uniandes-team-2025.atlassian.net/browse/MED-80)
+- [MED-80 - HUA - Seguridad y privacidad en recomendaciones y video](https://uniandes-team-2025.atlassian.net/browse/MED-80)
 
-[MED-90 - HUA - Seguridad y control de acceso en pedidos sensibles](https://uniandes-team-2025.atlassian.net/browse/MED-90)
+- [MED-90 - HUA - Seguridad y control de acceso en pedidos sensibles](https://uniandes-team-2025.atlassian.net/browse/MED-90)
+    - [MED-197 - HU - Seguridad:  Emisión de token JWT](https://uniandes-team-2025.atlassian.net/browse/MED-197)
+    - [MED-198 - HU - Seguridad: Validación de token en instrucciones sensibles](https://uniandes-team-2025.atlassian.net/browse/MED-198)
+    - [MED-199 - HU - Seguridad: Registro de intentos (auditoría básica)](https://uniandes-team-2025.atlassian.net/browse/MED-199)
+    - [MED-202 - HU - Seguridad: Auditoría inmutable](https://uniandes-team-2025.atlassian.net/browse/MED-202)
 
 ### Escenario 2: Control de acceso al sistema basado en roles
 
