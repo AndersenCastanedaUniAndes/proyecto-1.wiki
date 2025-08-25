@@ -116,9 +116,9 @@
 | Medida de la respuesta | Debe funcionar El 99.95% de las veces |
 
 #### Historias de Usuario asociadas
-- [HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
+- [MED-88 - HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
 
-- [HUA - Tracking en tiempo real de envíos](https://uniandes-team-2025.atlassian.net/browse/MED-94)
+- [MED-94 - HUA - Tracking en tiempo real de envíos](https://uniandes-team-2025.atlassian.net/browse/MED-94)
 
 
 [Escenarios de Integración](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Escenarios:-Integración)
@@ -181,7 +181,10 @@
 
 <br>
 
-- [HUA - Trazabilidad de datos de ventas históricas](https://uniandes-team-2025.atlassian.net/browse/MED-76)
+- [MED-76 - HUA - Trazabilidad de datos de ventas históricas](https://uniandes-team-2025.atlassian.net/browse/MED-76)
+  - [MED-215 - HU Escalabilidad: Diseñar el esquema de logs inmutables para la creación de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-215)
+  - [MED-216 - HU Escalabilidad: Implementar pruebas unitarias para el registro de logs inmutables](https://uniandes-team-2025.atlassian.net/browse/MED-216)
+  - [MED-217 - HU Escalabilidad: Documentar el proceso de registro y consulta de logs inmutables](https://uniandes-team-2025.atlassian.net/browse/MED-217)
 
 <hr>
 <br>
@@ -216,7 +219,7 @@
 
 #### Historias de Usuario asociadas
 
-- [HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
+- [MED-88 - HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
 
 - [HUA - Priorización inteligente de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-86)
 
