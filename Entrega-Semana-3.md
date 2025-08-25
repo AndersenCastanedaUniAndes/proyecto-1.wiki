@@ -63,8 +63,8 @@
 #### Historias de Usuario asociadas
 
 - [MED-57 - HUA - Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-57)
-  - [MED-220 - HU - Acceso administrativo : Acceso a funcionalidades según rol Backend](https://uniandes-team-2025.atlassian.net/browse/MED-220)
-  - [MED-222 - HUA - Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-222)
+  - [MED-220 - HU - Seguridad: Acceso administrativo : Acceso a funcionalidades según rol Backend](https://uniandes-team-2025.atlassian.net/browse/MED-220)
+  - [MED-222 - HUA - Seguridad: Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-222)
 
 <hr>
 <br>
@@ -88,20 +88,20 @@
 [MED-66 - HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
 
 - [MED-84 - HUA - Creación confiable de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-84)
-   - [MED-123 - HU FrontEnd: Desarrollo del Frontend](https://uniandes-team-2025.atlassian.net/browse/MED-123)
-   - [MED-124 - HU Test: Pruebas Unitarias](https://uniandes-team-2025.atlassian.net/browse/MED-124)
-   - [MED-125 - HU test Integración: Pruebas de Integración](https://uniandes-team-2025.atlassian.net/browse/MED-125)
-   - [MED-126 - HU configuración Integraciones: Configurar integraciones con terceros](https://uniandes-team-2025.atlassian.net/browse/MED-126)
-   - [MED-127 - HU Configuración Actions: Implementar script de actions necesarios](https://uniandes-team-2025.atlassian.net/browse/MED-127)
+   - [MED-123 - HU - Disponibilidad - FrontEnd: Desarrollo del Frontend](https://uniandes-team-2025.atlassian.net/browse/MED-123)
+   - [MED-124 - HU - Disponibilidad - Test: Pruebas Unitarias](https://uniandes-team-2025.atlassian.net/browse/MED-124)
+   - [MED-125 - HU - Disponibilidad -  Test Integración: Pruebas de Integración](https://uniandes-team-2025.atlassian.net/browse/MED-125)
+   - [MED-126 - HU - Disponibilidad - configuración Integraciones: Configurar integraciones con terceros](https://uniandes-team-2025.atlassian.net/browse/MED-126)
+   - [MED-127 - HU - Disponibilidad - Configuración Actions: Implementar script de actions necesarios](https://uniandes-team-2025.atlassian.net/browse/MED-127)
    - [MED-128 - HU Despliegues: Desplegar la funcionalidad en el entorno de desarrollo y producción](https://uniandes-team-2025.atlassian.net/browse/MED-128)
-   - [MED-118 - HU Diseño: Diseño de la Interfaz de Usuario](https://uniandes-team-2025.atlassian.net/browse/MED-118)
-   - [MED-119 - HU desarrollos Back: Desarrollo del Backend](https://uniandes-team-2025.atlassian.net/browse/MED-119)
-   - [MED-120 - HU Asociar Pedido: Asociar el pedido a una ruta](https://uniandes-team-2025.atlassian.net/browse/MED-120)
-   - [MED-121 - HU Asociar a Cliente: Asociar el pedido a un cliente](https://uniandes-team-2025.atlassian.net/browse/MED-121)
-   - [MED-122 - HU test validación de formulario: Verificar el acceso correcto al formulario](https://uniandes-team-2025.atlassian.net/browse/MED-122)
-   - [MED-129 - HU coverage: Revisar el coverage del desarrollo](https://uniandes-team-2025.atlassian.net/browse/MED-129)
-   - [MED-130 - HU Flujo DoD: Implementar un flujo de trabajo de aprobación DoD](https://uniandes-team-2025.atlassian.net/browse/MED-130)
-   - [MED-131 - HU Documentación: Documentación de código y del proceso de gestión de productos.](https://uniandes-team-2025.atlassian.net/browse/MED-131)
+   - [MED-118 - HU - Disponibilidad - Diseño: Diseño de la Interfaz de Usuario](https://uniandes-team-2025.atlassian.net/browse/MED-118)
+   - [MED-119 - HU - Disponibilidad - desarrollos Back: Desarrollo del Backend](https://uniandes-team-2025.atlassian.net/browse/MED-119)
+   - [MED-120 - HU - Disponibilidad - Asociar Pedido: Asociar el pedido a una ruta](https://uniandes-team-2025.atlassian.net/browse/MED-120)
+   - [MED-121 - HU - Disponibilidad - Asociar a Cliente: Asociar el pedido a un cliente](https://uniandes-team-2025.atlassian.net/browse/MED-121)
+   - [MED-122 - HU - Disponibilidad - test validación de formulario: Verificar el acceso correcto al formulario](https://uniandes-team-2025.atlassian.net/browse/MED-122)
+   - [MED-129 - HU - Disponibilidad - coverage: Revisar el coverage del desarrollo](https://uniandes-team-2025.atlassian.net/browse/MED-129)
+   - [MED-130 - HU - Disponibilidad - Flujo DoD: Implementar un flujo de trabajo de aprobación DoD](https://uniandes-team-2025.atlassian.net/browse/MED-130)
+   - [MED-131 - HU - Disponibilidad - Documentación: Documentación de código y del proceso de gestión de productos.](https://uniandes-team-2025.atlassian.net/browse/MED-131)
 
 ### Escenario 2: Consultar estado de un pedido durante eventos sanitarios
 
