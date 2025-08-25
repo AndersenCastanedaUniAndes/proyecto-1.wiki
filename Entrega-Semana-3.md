@@ -204,7 +204,7 @@
 
 #### Historias de Usuario asociadas
 
-[HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
+[MED-66 - HUA - Alta disponibilidad del sistema de inventario](https://uniandes-team-2025.atlassian.net/browse/MED-66)
 
 ### Escenario 2: Consultar el estado de un pedido
 
@@ -221,9 +221,9 @@
 
 - [MED-88 - HUA - Historial de pedidos trazable](https://uniandes-team-2025.atlassian.net/browse/MED-88)
 
-- [HUA - Priorización inteligente de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-86)
+- [MED-86 - HUA - Priorización inteligente de pedidos](https://uniandes-team-2025.atlassian.net/browse/MED-86)
 
-- [HUA - Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-84)
+- [MED-84 - HUA - Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-84)
 
 <hr>
 <br>
