@@ -33,9 +33,15 @@
 
 - [MED-58 - HUA - Pruebas automatizadas de login y registro](https://uniandes-team-2025.atlassian.net/browse/MED-58)
 
+<br>
+
 - [MED-64 - HUA - Seguridad y Autenticación](https://uniandes-team-2025.atlassian.net/browse/MED-64)
 
+<br>
+
 - [MED-80 - HUA - Seguridad y privacidad en recomendaciones y video](https://uniandes-team-2025.atlassian.net/browse/MED-80)
+
+<br>
 
 - [MED-90 - HUA - Seguridad y control de acceso en pedidos sensibles](https://uniandes-team-2025.atlassian.net/browse/MED-90)
     - [MED-197 - HU - Seguridad:  Emisión de token JWT](https://uniandes-team-2025.atlassian.net/browse/MED-197)
