@@ -62,7 +62,9 @@
 
 #### Historias de Usuario asociadas
 
-[HUA - Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-57)
+- [MED-57 - HUA - Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-57)
+  - [MED-220 - HU - Acceso administrativo : Acceso a funcionalidades según rol Backend](https://uniandes-team-2025.atlassian.net/browse/MED-220)
+  - [MED-222 - HUA - Acceso administrativo con control de roles](https://uniandes-team-2025.atlassian.net/browse/MED-222)
 
 <hr>
 <br>
