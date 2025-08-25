@@ -24,6 +24,10 @@
 <br>
 
 [MED-56 - HUA - Registro seguro y validado](https://uniandes-team-2025.atlassian.net/browse/MED-56)
+    - [MED-212 - HU - Seguridad: Validación de correo único Backend](https://uniandes-team-2025.atlassian.net/browse/MED-212)
+    - [MED-218 - HU - Seguridad: Validación de contraseña segura](https://uniandes-team-2025.atlassian.net/browse/MED-218)
+    - [MED-219 - HU - Seguridad: Almacenamiento seguro de contraseñas](https://uniandes-team-2025.atlassian.net/browse/MED-219)
+    - [MED-221 - HU - Seguridad: Almacenamiento seguro de contraseñas](https://uniandes-team-2025.atlassian.net/browse/MED-221)
 
 [MED-58 - HUA - Pruebas automatizadas de login y registro](https://uniandes-team-2025.atlassian.net/browse/MED-58)
 
