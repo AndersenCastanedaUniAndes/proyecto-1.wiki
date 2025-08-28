@@ -2,6 +2,7 @@
 
 - Nombre Aplicación: **MedySupply**
 - Versión: 1.0 
+- Entorno Web y móvil : (React, Flutter, Python, PostgreSQL).
 
 
 ### Descripción
@@ -42,12 +43,14 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
 ## Diagramas
 
 ### Diagrama de Contexto
-<img width="860" height="691" alt="image" src="https://github.com/user-attachments/assets/e1aeb48e-6c51-424f-ad6a-f50986b55978" />
+
+<img width="3168" height="329" alt="ModeloContextoV3" src="https://github.com/user-attachments/assets/b1985b3f-0fbc-4868-aac8-e7600d67d4e1" />
 
 ### Diagrama de Arquitectura
 
 ### Modelo de Datos
-<img width="901" height="987" alt="image" src="https://github.com/user-attachments/assets/df44bdaa-8a8a-4c66-a84b-d8b7d8fb0352" />
+
+<img width="1458" height="1421" alt="ModeloERMejoradoV1" src="https://github.com/user-attachments/assets/6c5c1ee8-ae62-44cc-b14a-a079e4874a4b" />
 
 <hr>
 <br>
