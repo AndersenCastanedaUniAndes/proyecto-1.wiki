@@ -40,3 +40,15 @@
 #### Implementando RS256 con kid (rotación), roles en claims, blacklist por jti, y refresh separado, la tasa de accesos indebidos cae a 0% en pruebas y la validación añade < 5 ms p95.
 
 ### Casos a probar (automatizados)
+
+| Caso                               | Descripción                                                                                     |
+|------------------------------------|-------------------------------------------------------------------------------------------------|
+| Login OK                           | /auth/login → access_token (exp=15m), refresh_token.                                            |
+| Acceso con rol                     | GET /users/{id} con role=admin → 200.                                                           |
+| Rol insuficiente                   | role=user → 403.                                                                                |
+| Token expirado                     |  401                                                                                            |
+| Token firma inválida               | (clave equivocada) → 401.                                                                       |
+| Token revocado (jti en blacklist)  |  401                                                                                            |
+| Refresh OK                         |  /auth/refresh → nuevo access válido.                                                           |
+| Refresh inválido/expirado          |  400/401.                                                                                       |
+| Clock skew ±60 s                   |  tolerancia configurable.                                                                       |
