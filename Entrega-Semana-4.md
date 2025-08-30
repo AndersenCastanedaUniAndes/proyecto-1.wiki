@@ -22,3 +22,14 @@
 # Diseño detallado de arquitectura
 
 ##  Darle Zoom a los diagramas, conectores, respetar UML Validar que patrones vamos a incluir dependendiendo de las tácticas. Frontend (Maestro detalle) - Backend (Singleton, Facade, Dao)
+
+# Diseño del experimento de arquitectura
+
+## E1 Replicación (Escalabilidad) 
+
+### como vamos a hacerlo, Andersen estaba validando replicación y se decidio lo de replicación.  (Experimento 1 - Escalabilidad)
+
+## E2 Seguridad (JWT/roles/refresh/revocación)
+
+### Complementar el dummy con seguridad. (Experimento 2) Experimentar el token y validarlo en JWT ver que tengas los roles
+
