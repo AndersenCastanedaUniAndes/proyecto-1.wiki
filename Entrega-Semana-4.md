@@ -52,3 +52,21 @@
 | Refresh OK                         |  /auth/refresh → nuevo access válido.                                                           |
 | Refresh inválido/expirado          |  400/401.                                                                                       |
 | Clock skew ±60 s                   |  tolerancia configurable.                                                                       |
+
+### Métricas
+
+- p95 de validación del middleware JWT
+- % de rechazos correctos
+- Tiempo de rotación de claves (si simulan).
+
+### Exito
+
+- 100% de casos pasan; p95 validación < 5 ms.
+- No se loguean secretos; headers de seguridad presentes.
+
+### Artefactos
+
+- Middleware JWT (verifica firma con clave pública, kid).
+- Revocación simple: set redis o tabla revoked_tokens(jti, expira_en).
+- Tests (unitarios + integración) y colección Postman.
+- ADR: “Algoritmo y rotación de claves”.
