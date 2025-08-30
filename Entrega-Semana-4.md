@@ -70,3 +70,11 @@
 - Revocación simple: set redis o tabla revoked_tokens(jti, expira_en).
 - Tests (unitarios + integración) y colección Postman.
 - ADR: “Algoritmo y rotación de claves”.
+
+# Refinamiento estrategia de pruebas
+
+## Horas desempeñadas o más componentes a probar etc. Tipos (unit, int, carga, seguridad), horas, riesgos
+
+# Plan de trabajo y tablero
+
+# Video
