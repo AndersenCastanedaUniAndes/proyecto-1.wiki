@@ -31,5 +31,12 @@
 
 ## E2 Seguridad (JWT/roles/refresh/revocación)
 
-### Complementar el dummy con seguridad. (Experimento 2) Experimentar el token y validarlo en JWT ver que tengas los roles
+### Objetivo
 
+####  Demostrar que solo tokens válidos, no revocados y con rol adecuado acceden a endpoints sensibles, con manejo correcto de expiración y refresh.
+
+### Hipótesis
+
+#### Implementando RS256 con kid (rotación), roles en claims, blacklist por jti, y refresh separado, la tasa de accesos indebidos cae a 0% en pruebas y la validación añade < 5 ms p95.
+
+### Casos a probar (automatizados)
