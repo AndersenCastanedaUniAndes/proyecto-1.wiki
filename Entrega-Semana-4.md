@@ -10,6 +10,11 @@
 
 ### Modelo de despliegue
 
+#### Modelo de Datos (ER lógico + decisiones de partición) ER con PK/FK/índices; tabla de “accesos calientes”; política de retenciónDebe tener:réplicas, LB, health checks, variables sensibles fuera de la imagen, puertos, observabilidad (Prometheus/ELK).
+
+
 ## Vista de información 
 
 ### Modelo de Datos 
+
+#### Modelo de despliegue (nodos, réplicas, LB, broker, stores)Debe tener ER con índices (email único), particionamiento (por rango fecha o hash tenant), retención (GDPR/privacidad si aplica).
