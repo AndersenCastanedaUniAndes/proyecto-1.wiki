@@ -18,3 +18,7 @@
 ### Modelo de Datos 
 
 #### Modelo de despliegue (nodos, réplicas, LB, broker, stores)Debe tener ER con índices (email único), particionamiento (por rango fecha o hash tenant), retención (GDPR/privacidad si aplica).
+
+# Diseño detallado de arquitectura
+
+##  Darle Zoom a los diagramas, conectores, respetar UML Validar que patrones vamos a incluir dependendiendo de las tácticas. Frontend (Maestro detalle) - Backend (Singleton, Facade, Dao)
