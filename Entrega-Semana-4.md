@@ -151,19 +151,14 @@ _Todavía en proceso, el primer avance de esta semana se basó en construir el s
 
 # Diseño del experimento 2 de arquitectura
 
-## E1 Replicación (Escalabilidad) 
+## Seguridad de acceso (JWT + RBAC + Refresh + Revocación)
 
-### como vamos a hacerlo, Andersen estaba validando replicación y se decidio lo de replicación.  (Experimento 1 - Escalabilidad)
+| Título del experimento | Disponibilidad bajo carga |
+|------------------------|---------------------------|
+| Propósito del experimento | Demostrar que solo tokens válidos, no revocados y con rol adecuado acceden a endpoints sensibles, con manejo correcto de expiración y refresh. |
+| Hipótesis | Demostrar que solo tokens válidos, no revocados y con rol adecuado acceden a endpoints sensibles, con manejo correcto de expiración y refresh. Implementando RS256 con kid (rotación), roles en claims, blacklist por jti, y refresh separado, la tasa de accesos indebidos cae a 0% en pruebas y la validación añade < 5 ms p95.|
 
-## E2 Seguridad (JWT/roles/refresh/revocación)
 
-### Objetivo
-
-####  Demostrar que solo tokens válidos, no revocados y con rol adecuado acceden a endpoints sensibles, con manejo correcto de expiración y refresh.
-
-### Hipótesis
-
-#### Implementando RS256 con kid (rotación), roles en claims, blacklist por jti, y refresh separado, la tasa de accesos indebidos cae a 0% en pruebas y la validación añade < 5 ms p95.
 
 ### Casos a probar (automatizados)
 
