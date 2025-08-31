@@ -1,27 +1,28 @@
 # Modelos de arquitectura
 
-## Vista funcional 
+## Vista funcional
+![Diagrama Funcional](https://github.com/user-attachments/assets/3dfabde4-ae35-4130-8922-8f042ca82b75)
 
-### Modelo de Arquitectura 
-
-#### (C4: Contexto + Contenedor + Componentes) - PNG/SVG, leyenda, puertos y protocolos, dependencias externas, supuestos; consistente con despliegue. Debe tener: Actores externos; límites; servicios (Auth, Users, Pedidos); protocolos (HTTP/TLS, JWT, DB); eventos si los hay. 
+<br>
 
 ## Vista despliegue
-
-### Modelo de despliegue
-
-#### Modelo de Datos (ER lógico + decisiones de partición) ER con PK/FK/índices; tabla de “accesos calientes”; política de retenciónDebe tener:réplicas, LB, health checks, variables sensibles fuera de la imagen, puertos, observabilidad (Prometheus/ELK).
-
+![MediSupply - Despliegue](https://github.com/user-attachments/assets/9960d224-1558-48fc-b268-57374cb6cceb)
 
 ## Vista de información 
 
+
 ### Modelo de Datos 
 
-#### Modelo de despliegue (nodos, réplicas, LB, broker, stores)Debe tener ER con índices (email único), particionamiento (por rango fecha o hash tenant), retención (GDPR/privacidad si aplica).
+#### Modelo de despliegue (nodos, réplicas, LB, broker, stores). Debe tener ER con índices (email único), particionamiento (por rango fecha o hash tenant), retención (GDPR/privacidad si aplica).
 
 # Diseño detallado de arquitectura
 
-##  Darle Zoom a los diagramas, conectores, respetar UML Validar que patrones vamos a incluir dependendiendo de las tácticas. Frontend (Maestro detalle) - Backend (Singleton, Facade, Dao)
+##  Componente de Inventario
+### Vista Funcional
+![MediSupply - Vista Funcional Inventario](https://github.com/user-attachments/assets/3d1d904b-e22a-4d64-96bc-4bd6eae58e8b)
+
+### Vista de Secuencia
+![MediSupply - Vista de Secuencia Inventario](https://github.com/user-attachments/assets/cd83b13c-5f13-4a49-8c75-a9e10a980096)
 
 # Diseño del experimento de arquitectura
 
