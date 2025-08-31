@@ -131,3 +131,15 @@
 | Andersen Castañeda | Soportar DLQ y ACK en el consumer              | 2 hora |
 | Andersen Castañeda | Soportar heartbeat en el consumer              | 1 hora |
 | Andersen Castañeda | Implementar pruebas de carga con grafana k6    | 2 horas |
+
+## Código Fuente
+[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/master/ExperimentoDisponibilidad)
+
+## Resultados
+### Pruebas de Lectura
+![Pruebas de Lectura](https://github.com/user-attachments/assets/a27c14a8-c8ad-4d2f-b5e8-0485003f2cf5)
+
+<br>
+
+### Pruebas de Escritura y Lectura (Sincronización)
+![Pruebas de Escritura y Lectura](https://github.com/user-attachments/assets/4cbe2bdc-c540-4fde-9927-a32d50638cd9)
