@@ -171,7 +171,7 @@ _Todavía en proceso, el primer avance de esta semana se basó en construir el s
 | Puntos de sensibilidad a probar |Validación criptográfica RS256 por kid, expiración con clock skew, revocación por jti, verificación de roles/scopes, latencia del middleware. |
 | Esfuerzo estimado |24 horas. |
 
-### Casos a probar (automatizados)
+### Casos a probar
 
 | Caso                               | Descripción                                                                                     |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
@@ -185,23 +185,6 @@ _Todavía en proceso, el primer avance de esta semana se basó en construir el s
 | Refresh inválido/expirado          |  400/401.                                                                                       |
 | Clock skew ±60 s                   |  tolerancia configurable.                                                                       |
 
-### Métricas
-
-- p95 de validación del middleware JWT
-- % de rechazos correctos
-- Tiempo de rotación de claves (si simulan).
-
-### Exito
-
-- 100% de casos pasan; p95 validación < 5 ms.
-- No se loguean secretos; headers de seguridad presentes.
-
-### Artefactos
-
-- Middleware JWT (verifica firma con clave pública, kid).
-- Revocación simple: set redis o tabla revoked_tokens(jti, expira_en).
-- Tests (unitarios + integración) y colección Postman.
-- ADR: “Algoritmo y rotación de claves”.
 
 # Refinamiento estrategia de pruebas
 
