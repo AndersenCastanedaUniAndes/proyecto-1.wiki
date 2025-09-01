@@ -11,9 +11,7 @@
 <br>
 
 ## Vista de información 
-### Modelo de Datos 
-
-#### Modelo de despliegue (nodos, réplicas, LB, broker, stores). Debe tener ER con índices (email único), particionamiento (por rango fecha o hash tenant), retención (GDPR/privacidad si aplica).
+![Modelo Datos](https://github.com/user-attachments/assets/6c5c1ee8-ae62-44cc-b14a-a079e4874a4b)
 
 <br>
 
