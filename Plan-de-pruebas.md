@@ -43,7 +43,7 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
 ## Diagramas
 
 ### Diagrama de Contexto
-![Diagrama Contexto](https://github.com/user-attachments/assets/e1aeb48e-6c51-424f-ad6a-f50986b55978)
+![MediSupply - Diagrama de contexto](https://github.com/user-attachments/assets/3125d5da-e486-4816-bb59-e23d9b6ebf87)
 
 ### Diagrama de Arquitectura
 ![Diagrama Arquitectura](https://github.com/user-attachments/assets/b4c78e7e-91af-4b50-a03f-ef672d202819)
