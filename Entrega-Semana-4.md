@@ -184,7 +184,7 @@ _Todavía en proceso, el primer avance de esta semana se basó en construir el s
 | Clock skew ±60 s                   |  tolerancia configurable.                                                                       |
 
 ## Código fuente
-[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/master/user_service)
+[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/master/ExperimentoSeguridad)
 
 # Refinamiento estrategia de pruebas
 ## Aplicación Bajo Pruebas
@@ -389,6 +389,12 @@ Las pruebas unitarias se ejecutan de manera cíclica durante los 3 sprints del p
 <hr>
 <br>
 
+# Historias de Usuario Detalladas
+[Enlace al Backlog en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MED/board?filter=type%20%3D%20%22Historia%22%20AND%20status%20%3D%20%22Historias%20Seleccionadas%22&groupBy=priority)
+
+<hr>
+<br>
+
 # Tablero de trabajo
 [Seguimiendo del proyecto](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
 
@@ -396,5 +402,4 @@ Las pruebas unitarias se ejecutan de manera cíclica durante los 3 sprints del p
 <br>
 
 # Vídeo con evidencias
-
-# Video
+[Enlace a VoiceThread](https://voicethread.com/myvoice/thread/31532425)
