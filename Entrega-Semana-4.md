@@ -162,7 +162,14 @@ _Todavía en proceso, el primer avance de esta semana se basó en construir el s
 | |Rotación de claves sin indisponibilidad (gracia ≤ 60 s). |
 | |Sin fuga de secretos (no se loguean claves ni tokens completos). |
 | |Auditoría completa de intentos (éxito/fallo). |
-
+| Recursos requeridos | Python + FastAPI, Uvicorn |
+|  | PyJWT (o equivalente) RS256, bcrypt |
+|  | Redis (para blacklist) o tabla SQL de respaldo |
+|  | pytest + httpx (tests), Postman/Swagger (demo) |
+|  | Docker (opcional para reproducibilidad) |
+| Elementos de arquitectura involucrados | Autenticación (emisión de tokens), Autorización (RBAC por roles/scopes), Middleware de validación, Auditoría mínima. |
+| Puntos de sensibilidad a probar |Validación criptográfica RS256 por kid, expiración con clock skew, revocación por jti, verificación de roles/scopes, latencia del middleware. |
+| Esfuerzo estimado |24 horas. |
 
 ### Casos a probar (automatizados)
 
