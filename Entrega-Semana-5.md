@@ -37,14 +37,19 @@
 
 | Integrante | Tareas a realizar | Esfuerzo Estimado |
 |------------|-------------------|-------------------|
-| Margarita Forero | **Migrar a RS256**: Implementar algoritmo asimétrico con soporte para kid   | 1.5 horas |
-| Margarita Forero | **Refresh Tokens**: Crear endpoint /auth/refresh con tokens de larga duración    | 1 hora |
-| Margarita Forero | **Blacklist de Revocación**: Implementar jti en tokens y blacklist en Redis/SQL    | 1.5 horas |
-| Margarita Forero | **Clock Skew**: Configurar tolerancia de ±60 segundos                  | 3 horas |
-| Andersen Castañeda | **Métricas de Latencia**: Implementar medición de p95/p99 en validación                  | 1 horas |
-| Andersen Castañeda | **Auditoría Detallada**: Logs estructurados de todos los intentos de acceso           | 1 hora |
-| Andersen Castañeda | **Tests Automatizados**: pytest + httpx para validar todos los casos        | 1 hora |
-| Andersen Castañeda | **Documentación**: Swagger/OpenAPI actualizado con nuevos endpoints        | 1 hora |
+| Margarita Forero | Implementar emisión de JWT RS256 con kid estático   | 2 horas |
+| Margarita Forero | Crear endpoint de login con generación de access token    | 1 hora |
+| Margarita Forero | Middleware de validación JWT con roles (admin, user)    | 2 horas |
+| Margarita Forero | Endpoint sensible protegido (DELETE /users/{id} solo admin)                 | 1.5 horas |
+| Andersen Castañeda | Endpoint protegido simple (GET /users/{id} cualquier autenticado)                 | 1 horas |
+| Andersen Castañeda | Tests básicos: token válido, expirado, firma inválida, rol insuficiente           | 2 horas |
+| Andersen Castañeda | Diagramas simples (C4 nivel contenedor + secuencia login/validación)       | 2 horas |
+| Andersen Castañeda | Configurar Prometheus middleware en FastAPI para latencia JWT        | 2 horas |
+| Andersen Castañeda | Dashboard básico en Grafana con p95/p99 de validación        | 1.5 horas |
+| Publio | Redacción de informe breve (hipótesis → resultados → conclusiones)        | 2 horas |
+| Publio | Crear tabla users con rol y hash bcrypt        | 1 hora |
+| Publio | Docker Compose con app + Prometheus + Grafana        | 2.5 horas |
+| Publio | Semilla de usuarios (admin y user)       | 1 hora |
 
 ### Casos a probar
 
