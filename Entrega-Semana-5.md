@@ -33,6 +33,19 @@
 | Validación                         |  Pydantic 2.8.2                                                                                 |
 | Servidor                           |  Uvicorn 0.30.1                                                                                 |
 
+### Tareas especificas
+
+| Integrante | Tareas a realizar | Esfuerzo Estimado |
+|------------|-------------------|-------------------|
+| Margarita Forero | **Migrar a RS256**: Implementar algoritmo asimétrico con soporte para kid   | 1.5 horas |
+| Margarita Forero | **Refresh Tokens**: Crear endpoint /auth/refresh con tokens de larga duración    | 1 hora |
+| Margarita Forero | **Blacklist de Revocación**: Implementar jti en tokens y blacklist en Redis/SQL    | 1.5 horas |
+| Margarita Forero | **Clock Skew**: Configurar tolerancia de ±60 segundos                  | 3 horas |
+| Andersen Castañeda | **Métricas de Latencia**: Implementar medición de p95/p99 en validación                  | 1 horas |
+| Andersen Castañeda | **Auditoría Detallada**: Logs estructurados de todos los intentos de acceso           | 1 hora |
+| Andersen Castañeda | **Tests Automatizados**: pytest + httpx para validar todos los casos        | 1 hora |
+| Andersen Castañeda | **Documentación**: Swagger/OpenAPI actualizado con nuevos endpoints        | 1 hora |
+
 ### Casos a probar
 
 | Caso                               | Descripción                                                                                     |
