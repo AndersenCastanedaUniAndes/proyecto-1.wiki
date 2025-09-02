@@ -7,6 +7,7 @@
 ![Diagrama Funcional](https://github.com/user-attachments/assets/f42a4045-0132-4550-b59d-1830d33b36a2)
 
 <br>
+<hr>
 
 ## Seguridad de acceso (JWT + RBAC + Refresh + Revocación)
 
