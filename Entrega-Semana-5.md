@@ -21,6 +21,18 @@
 | Puntos de sensibilidad a probar |Validación criptográfica RS256 por kid, expiración con clock skew, revocación por jti, verificación de roles/scopes, latencia del middleware. |
 | Esfuerzo estimado |24 horas. |
 
+### Stack Tecnológico
+
+| Caso                               | Descripción                                                                                     |
+|------------------------------------|-------------------------------------------------------------------------------------------------|
+| Backend                            | FastAPI 0.111.0 (Python asíncrono)                                                              |
+| Autenticación                      |  JWT con python-jose[cryptography] 3.3.0                                                        |
+| Hashing                            |  bcrypt 4.0.1 + passlib 1.7.4                                                                   |
+| Base de Datos                      |   SQLite con SQLAlchemy 1.4.23                                                                  |
+| Token firma inválida               | (clave equivocada) → 401.                                                                       |
+| Validación                         |  Pydantic 2.8.2                                                                                 |
+| Servidor                           |  Uvicorn 0.30.1                                                                                 |
+
 ### Casos a probar
 
 | Caso                               | Descripción                                                                                     |
@@ -34,14 +46,4 @@
 | Refresh OK                         |  /auth/refresh → nuevo access válido.                                                           |
 | Refresh inválido/expirado          |  400/401.                                                                                       |
 | Clock skew ±60 s                   |  tolerancia configurable.                                                                       |
-
-## Código fuente
-[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/master/ExperimentoSeguridad)
-
-# Refinamiento estrategia de pruebas
-## Aplicación Bajo Pruebas
-
-- Nombre Aplicación: **MedySupply**
-- Versión: 1.0 
-- Entorno Web y móvil : (React, Flutter, Python, PostgreSQL).
 
