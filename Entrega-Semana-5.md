@@ -8,6 +8,9 @@
 
 ## Vista de secuencia
 
+![Diagrama Funcionalde secuencia](https://github.com/user-attachments/assets/77363412-159d-4fbc-962f-b9f453b83032)
+
+
 <br>
 <hr>
 
