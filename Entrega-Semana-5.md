@@ -4,7 +4,7 @@
 # Modelos de arquitectura
 
 ## Vista funcional
-![Diagrama Funcional (Arquitectura)](<img width="2873" height="1824" alt="Diagrama arquitectura" src="https://github.com/user-attachments/assets/ec91ec0b-daf4-4820-9a88-89c507a09b04" />)
+![Diagrama Funcional (Arquitectura)](https://uniandes-my.sharepoint.com/:i:/r/personal/e_foreros_uniandes_edu_co/Documents/Maestria/Semestre%205/PROYECTO%20DE%20GRADO%201/SEMANA5/Diagrama%20arquitectura.png?csf=1&web=1&e=3HmGn0)
 
 ## Seguridad de acceso (JWT + RBAC + Refresh + Revocación)
 
