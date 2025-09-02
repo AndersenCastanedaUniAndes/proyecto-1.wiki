@@ -31,7 +31,9 @@
 ![Tabla # 7](https://github.com/user-attachments/assets/c7700122-016d-4b1c-9a28-51174d984358)
 ![Tabla # 8](https://github.com/user-attachments/assets/c9bfa77b-bc35-4c3a-bf48-5249dd1dc68f)
 
+# Como debe quedar las hisotria en la redacción
 ![Como debe quedar las hisotria en la redacción](https://github.com/user-attachments/assets/1faff979-9bad-4264-b5d5-32b79f1bed10)
+![Como debe quedar las hisotria en la redacción]https://github.com/user-attachments/assets/fc112bc2-79d2-4482-868e-ae96d2a0b32a)
 
 
 # Diseño del experimento 2 de arquitectura
