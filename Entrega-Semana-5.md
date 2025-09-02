@@ -1,4 +1,22 @@
 
+- Diseño avanzado de modelos de arquitectura:
+    - Vista funcional.
+      - Modelos de componentes.
+      - Flujo de control.
+      - Conectores con responsabilidades bien definidas.
+    - Vista de despliegue
+      - Todos los modelos de despliegues de todos los sistemas.
+    - Vista de Información
+      - Modelos de datos.
+      - Cual es el flujo de control
+- Patrones de diseño:
+   - Explicando como solventas los ASR
+- Experimentos terminados:
+    - proposito del experimento
+    - resultados
+    - Tecnologías asociadas
+    - Esfuerzos asociados
+
 # Diseño del experimento 2 de arquitectura
 
 # Modelos de arquitectura
