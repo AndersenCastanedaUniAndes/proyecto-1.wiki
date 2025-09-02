@@ -19,10 +19,9 @@
 
 - Experimentos:
     - Evaluar la viabilidad, miminizar la incertidumbre
-    - Evaluar la viabilidad, miminizar la incertidumbre
 
 ![Ejemplo # 1](https://github.com/user-attachments/assets/4d8d0720-b2a1-430b-9516-eabe93921ceb)
-![Ejemplo # 2]("https://github.com/user-attachments/assets/c2a1234f-cbcc-4791-8101-2a20eb43ea25)
+![Ejemplo # 2](https://github.com/user-attachments/assets/c2a1234f-cbcc-4791-8101-2a20eb43ea25)
 
 
 
