@@ -9,11 +9,7 @@
 ![MediSupply - Despliegue](https://github.com/user-attachments/assets/9960d224-1558-48fc-b268-57374cb6cceb)
 
 <br>
-
-## Vista de información 
-![Modelo Datos](https://github.com/user-attachments/assets/6c5c1ee8-ae62-44cc-b14a-a079e4874a4b)
-
-<br>
+<hr>
 
 # Diseño detallado de Arquitectura
 ##  Componente de Inventario
