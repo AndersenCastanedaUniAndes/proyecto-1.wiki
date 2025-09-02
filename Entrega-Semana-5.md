@@ -27,10 +27,11 @@
 |------------------------------------|-------------------------------------------------------------------------------------------------|
 |Backend-FastAPI(Servicio Auth & Users)|Exponer endpoints y aplicar seguridad Routers /auth/login, /users/{id}(GET/DELETE)             |
 |Middleware JWT + RBAC | Validar token y autorizar por rol - RS256, kid, claims  (sub,role,exp,iss,aud); role,exp,iss,aud); guards por rol          |
-| Autenticación                      |  JWT con python-jose[cryptography] 3.3.0                                                        |
+| Autenticación  JWT                    |  Emitir/validar tokens firmados                                                        |
 | Hashing                            |  bcrypt 4.0.1 + passlib 1.7.4                                                                   |
-| Base de Datos                      |   SQLite con SQLAlchemy 1.4.23                                                                  |
-| Token firma inválida               | (clave equivocada) → 401.                                                                       |
+| Base de Datos SQL (SQLite) |Persistir usuarios, hash y rol - Accesos autorizados según rol almacenado                                |
+| Prometheus               | Raspar /metrics del servicio                                                                       |
+| Grafana              | Visualizar resultados del experimento                                                                      |
 | Validación                         |  Pydantic 2.8.2                                                                                 |
 | Servidor                           |  Uvicorn 0.30.1                                                                                 |
 
