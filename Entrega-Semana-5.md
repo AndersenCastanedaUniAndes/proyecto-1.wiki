@@ -29,6 +29,9 @@
 | Puntos de sensibilidad a probar |Validación criptográfica RS256 por kid, expiración con clock skew, revocación por jti, verificación de roles/scopes, latencia del middleware. |
 | Esfuerzo estimado |24 horas. |
 
+<br>
+<hr>
+
 ### Stack Tecnológico
 
 | Caso                               | Descripción                                                                                     |
@@ -42,6 +45,9 @@
 | Grafana              | Visualizar resultados del experimento                                                                      |
 | Validación                         |  Pydantic 2.8.2                                                                                 |
 | Servidor                           |  Uvicorn 0.30.1                                                                                 |
+
+<br>
+<hr>
 
 ### Tareas especificas
 
@@ -60,6 +66,9 @@
 | Publio | Crear tabla users con rol y hash bcrypt        | 1 hora |
 | Publio | Docker Compose con app + Prometheus + Grafana        | 2.5 horas |
 | Publio | Semilla de usuarios (admin y user)       | 1 hora |
+
+<br>
+<hr>
 
 ### Casos a probar
 
