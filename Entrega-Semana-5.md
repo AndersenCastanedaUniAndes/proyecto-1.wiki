@@ -4,7 +4,7 @@
 # Modelos de arquitectura
 
 ## Vista funcional
-https://uniandes-my.sharepoint.com/:i:/r/personal/e_foreros_uniandes_edu_co/Documents/Maestria/Semestre%205/PROYECTO%20DE%20GRADO%201/SEMANA5/Diagrama%20arquitectura.png?csf=1&web=1&e=3HmGn0
+![Diagrama Funcional](https://uniandes-my.sharepoint.com/:i:/r/personal/e_foreros_uniandes_edu_co/Documents/Maestria/Semestre%205/PROYECTO%20DE%20GRADO%201/SEMANA5/Diagrama%20arquitectura.png?csf=1&web=1&e=WgxSwt)
 
 ## Seguridad de acceso (JWT + RBAC + Refresh + Revocación)
 
