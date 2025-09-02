@@ -25,7 +25,8 @@
 
 | Caso                               | Descripción                                                                                     |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
-| Backend                            | FastAPI 0.111.0 (Python asíncrono)                                                              |
+|Backend-FastAPI(Servicio Auth & Users)|Exponer endpoints y aplicar seguridad Routers /auth/login, /users/{id}(GET/DELETE)             |
+|Middleware JWT + RBAC | Validar token y autorizar por rol - RS256, kid, claims  (sub,role,exp,iss,aud); role,exp,iss,aud); guards por rol          |
 | Autenticación                      |  JWT con python-jose[cryptography] 3.3.0                                                        |
 | Hashing                            |  bcrypt 4.0.1 + passlib 1.7.4                                                                   |
 | Base de Datos                      |   SQLite con SQLAlchemy 1.4.23                                                                  |
