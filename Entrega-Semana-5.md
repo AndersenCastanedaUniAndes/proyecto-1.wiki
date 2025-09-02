@@ -41,7 +41,7 @@
 # Modelos de arquitectura
 
 ## Vista funcional
-![Diagrama Funcional](https://github.com/user-attachments/assets/f42a4045-0132-4550-b59d-1830d33b36a2)
+![Diagrama Funcional](https://github.com/user-attachments/assets/cb6f4393-868e-4dd6-a3b8-fddd79ef5109)
 
 ## Vista de secuencia
 
