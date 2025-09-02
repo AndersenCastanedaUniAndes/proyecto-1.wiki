@@ -1,6 +1,11 @@
 
 # Diseño del experimento 2 de arquitectura
 
+# Modelos de arquitectura
+
+## Vista funcional
+![Diagrama Funcional (Arquitectura)](<img width="2873" height="1824" alt="Diagrama arquitectura" src="https://github.com/user-attachments/assets/ec91ec0b-daf4-4820-9a88-89c507a09b04" />)
+
 ## Seguridad de acceso (JWT + RBAC + Refresh + Revocación)
 
 | Título del experimento | Disponibilidad bajo carga |
