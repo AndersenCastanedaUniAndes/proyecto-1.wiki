@@ -79,20 +79,28 @@
 
 <br>
 <hr>
+### Hipótesis de diseño
 
-### Stack Tecnológico
-
-| Caso                               | Descripción                                                                                     |
+| Hipótesis de diseño                               |                                                                                      |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
-|Backend-FastAPI(Servicio Auth & Users)|Exponer endpoints y aplicar seguridad Routers /auth/login, /users/{id}(GET/DELETE)             |
-|Middleware JWT + RBAC | Validar token y autorizar por rol - RS256, kid, claims  (sub,role,exp,iss,aud); role,exp,iss,aud); guards por rol          |
-| Autenticación  JWT                    |  Emitir/validar tokens firmados                                                        |
-| Hashing                            |  bcrypt 4.0.1 + passlib 1.7.4                                                                   |
-| Base de Datos SQL (SQLite) |Persistir usuarios, hash y rol - Accesos autorizados según rol almacenado                                |
-| Prometheus               | Raspar /metrics del servicio                                                                       |
-| Grafana              | Visualizar resultados del experimento                                                                      |
-| Validación                         |  Pydantic 2.8.2                                                                                 |
-| Servidor                           |  Uvicorn 0.30.1                                                                                 |
+|Puntos de sencibilidad|            |
+|Historia de arquitectura asociada | alidar token y autorizar por rol - RS256, kid, claims  (sub,role,exp,iss,aud); role,exp,iss,aud); guards por rol          |
+| Nivel de incertidumbre                    |  Emitir/validar tokens firmados                                                       |
+
+### Hipótesis de diseño
+
+| Hipótesis de diseño                               |                                                                                      |
+|------------------------------------|-------------------------------------------------------------------------------------------------|
+|Puntos de sencibilidad|            |
+|Historia de arquitectura asociada | alidar token y autorizar por rol - RS256, kid, claims  (sub,role,exp,iss,aud); role,exp,iss,aud); guards por rol          |
+| Nivel de incertidumbre                    |  Emitir/validar tokens firmados                                                       |
+
+### Patrones de arquitectura
+
+| Patrones de arquitectura asociadas al experimento| Descripción                                                                       |
+|------------------------------------|-------------------------------------------------------------------------------------------------|
+|Chain of Responsibility (pipeline de middleware) | Middleware JWT + RBAC - pasos encadenados y desacoplados: Extracción → Decodificación/RS256(kid) → Revocación(jti) → Guard de rol/scope → Continuar. Cada eslabón falla temprano (401/403) sin tocar la lógica de negocio.          |
+
 
 <br>
 <hr>
