@@ -85,7 +85,7 @@
 | Hipótesis de diseño                               |                                                                                      |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
 |Puntos de sencibilidad|            |
-|Historia de arquitectura asociada | alidar token y autorizar por rol - RS256, kid, claims  (sub,role,exp,iss,aud); role,exp,iss,aud); guards por rol          |
+|Historia de arquitectura asociada | Validar token y autorizar por rol - RS256, kid, claims  (sub,role,exp,iss,aud); role,exp,iss,aud); guards por rol          |
 | Nivel de incertidumbre                    |  Emitir/validar tokens firmados                                                       |
 
 ### Hipótesis de diseño
