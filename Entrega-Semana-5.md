@@ -47,6 +47,10 @@
 
 ![Diagrama Funcionalde secuencia](https://github.com/user-attachments/assets/77363412-159d-4fbc-962f-b9f453b83032)
 
+## Vista de infromación
+
+![Diagrama datos](https://github.com/user-attachments/assets/9749ecee-069f-4332-b611-f3af89bee9b4)
+
 
 <br>
 <hr>
