@@ -1,7 +1,6 @@
 
 ![Tabla # 1](https://github.com/user-attachments/assets/370b059d-eddf-4763-9fe2-a9cd03429685)
 ![Tabla # 2](https://github.com/user-attachments/assets/c7700122-016d-4b1c-9a28-51174d984358)
-![Tabla # 3](https://github.com/user-attachments/assets/c7700122-016d-4b1c-9a28-51174d984358)
 
 # Como debe quedar las hisotria en la redacción
 ![Como debe quedar las hisotria en la redacción](https://github.com/user-attachments/assets/1faff979-9bad-4264-b5d5-32b79f1bed10)
