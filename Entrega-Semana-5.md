@@ -60,7 +60,9 @@
 
 | Hipótesis de diseño                               |                                                                                      |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
-|Puntos de sencibilidad|            |
+|Puntos de sencibilidad| **RBAC real por claims:** verificar que roles/permisos efectivamente queden en el payload o derivables, y que el guard por ruta consuma esos claims (matriz path → scopes/roles).            |
+| | **Observabilidad:** No elevar cardinalidad de métricas; nunca loguear tokens.           |
+| | **Expiración/clock skew:** Tolerancia ±60 s en iat/exp.         |
 |Historia de arquitectura asociada |           |
 | Nivel de incertidumbre                    |                                                         |
 
