@@ -4,7 +4,6 @@
 ![Tabla # 1](https://github.com/user-attachments/assets/4d8d0720-b2a1-430b-9516-eabe93921ceb)
 <br>
 <br>
-![Tabla # 3](https://github.com/user-attachments/assets/afe4c794-f844-4732-b128-e902996401d4)
 ![Tabla # 4](https://github.com/user-attachments/assets/97867f66-a3f3-4c18-ade3-cfcaba8c1c24)
 ![Tabla # 5](https://github.com/user-attachments/assets/370b059d-eddf-4763-9fe2-a9cd03429685)
 ![Tabla # 6](https://github.com/user-attachments/assets/c7700122-016d-4b1c-9a28-51174d984358)
