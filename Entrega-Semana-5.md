@@ -1,22 +1,3 @@
-
-- Diseño avanzado de modelos de arquitectura:
-    - Vista funcional.
-      - Modelos de componentes.
-      - Flujo de control.
-      - Conectores con responsabilidades bien definidas.
-    - Vista de despliegue
-      - Todos los modelos de despliegues de todos los sistemas.
-    - Vista de Información
-      - Modelos de datos.
-      - Cual es el flujo de control
-- Patrones de diseño:
-   - Explicando como solventas los ASR
-- Experimentos terminados:
-    - proposito del experimento
-    - resultados
-    - Tecnologías asociadas
-    - Esfuerzos asociados
-
 - Experimentos:
     - Evaluar la viabilidad, miminizar la incertidumbre
 
@@ -102,7 +83,7 @@
 |Repository + Hashing (bcrypt) | Protege credenciales y desacopla acceso a datos; jamás persistes contraseñas en claro. |
 |DTO / Schema Validation (Pydantic) | Reduce superficies de ataque y normaliza qué expones. |
 
-#### Rendimiento (p95 < 5 ms en validación)
+####  ASR (Rendimiento) p95 < 5 ms en validación
 
 | Patrones de arquitectura asociadas al experimento| Descripción                                                                       |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
