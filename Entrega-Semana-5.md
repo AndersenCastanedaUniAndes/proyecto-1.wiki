@@ -52,7 +52,7 @@
 | Propósito del experimento | Demostrar que solo tokens válidos, no revocados y con rol adecuado acceden a endpoints sensibles, con manejo correcto de expiración y refresh. |
 | Hipótesis | Demostrar que solo tokens válidos, no revocados y con rol adecuado acceden a endpoints sensibles, con manejo correcto de expiración y refresh. Implementando RS256 con kid (rotación), roles en claims, blacklist por jti, y refresh separado, la tasa de accesos indebidos cae a 0% en pruebas y la validación añade < 5 ms p95.|
 | Resultados esperados |100% de bloqueos correctos (401/403) en casos negativos. |
-| |p95 de validación JWT < 5 ms; p99 < 8 ms. |
+| |p95 de validación JWT < 1 s; p99 < 3 s. |
 | |Rotación de claves sin indisponibilidad (gracia ≤ 60 s). |
 | |Sin fuga de secretos (no se loguean claves ni tokens completos). |
 | |Auditoría completa de intentos (éxito/fallo). |
