@@ -1,8 +1,7 @@
 
-![Tabla # 4](https://github.com/user-attachments/assets/97867f66-a3f3-4c18-ade3-cfcaba8c1c24)
-![Tabla # 5](https://github.com/user-attachments/assets/370b059d-eddf-4763-9fe2-a9cd03429685)
-![Tabla # 6](https://github.com/user-attachments/assets/c7700122-016d-4b1c-9a28-51174d984358)
-![Tabla # 7](https://github.com/user-attachments/assets/c7700122-016d-4b1c-9a28-51174d984358)
+![Tabla # 1](https://github.com/user-attachments/assets/370b059d-eddf-4763-9fe2-a9cd03429685)
+![Tabla # 2](https://github.com/user-attachments/assets/c7700122-016d-4b1c-9a28-51174d984358)
+![Tabla # 3](https://github.com/user-attachments/assets/c7700122-016d-4b1c-9a28-51174d984358)
 
 # Como debe quedar las hisotria en la redacción
 ![Como debe quedar las hisotria en la redacción](https://github.com/user-attachments/assets/1faff979-9bad-4264-b5d5-32b79f1bed10)
@@ -69,6 +68,8 @@
 
 
 
+<br>
+<hr>
 ### Patrones de arquitectura
 
 #### ASR (Seguridad) Solo accesos con tokens válidos, no revocados y con rol adecuado; 0 fugas de secretos.
@@ -82,6 +83,8 @@
 |Repository + Hashing (bcrypt) | Protege credenciales y desacopla acceso a datos; jamás persistes contraseñas en claro. |
 |DTO / Schema Validation (Pydantic) | Reduce superficies de ataque y normaliza qué expones. |
 
+<br>
+<hr>
 ####  ASR (Rendimiento) p95 < 5 ms en validación
 
 | Patrones de arquitectura asociadas al experimento| Descripción                                                                       |
@@ -89,7 +92,10 @@
 |Stateless access path | Para endpoints protegidos NO consultas BD; validas solo criptografía + claims + RBAC sobre el access token. |
 |Claves en memoria del proceso: | Cargas al arranque las públicas/privadas por kid (archivo/env). No hace falta Redis ni disco en cada request.  |
 
-| Listado de componentes (Microservicio) involucrados en el experimento                                                                |
+<br>
+<hr>
+
+| Listado de componentes (Microservicio) involucrados en el experimento           |                              |                             |
 |Microservicio|Propósito y comportamiento esperado | Tecnología asociada|
 |------------------------------------|--------------------------------------------|------------------------------------|
 |Experimento Seguridad (Auth Service)| Generar token del usuario | Python - jwt -RBAC |
