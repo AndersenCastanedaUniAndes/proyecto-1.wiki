@@ -70,6 +70,7 @@
 
 <br>
 <hr>
+
 ### Patrones de arquitectura
 
 #### ASR (Seguridad) Solo accesos con tokens válidos, no revocados y con rol adecuado; 0 fugas de secretos.
@@ -85,6 +86,7 @@
 
 <br>
 <hr>
+
 ####  ASR (Rendimiento) p95 < 5 ms en validación
 
 | Patrones de arquitectura asociadas al experimento| Descripción                                                                       |
@@ -96,6 +98,7 @@
 <hr>
 
 #### Listado de componentes (Microservicio) involucrados en el experimento
+
 |Microservicio|Propósito y comportamiento esperado | Tecnología asociada|
 |------------------------------------|--------------------------------------------|------------------------------------|
 |Experimento Seguridad (Auth Service)| Generar token del usuario | Python - jwt -RBAC |
