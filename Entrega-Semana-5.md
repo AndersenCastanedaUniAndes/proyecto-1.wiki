@@ -1,5 +1,3 @@
-- Experimentos:
-    - Evaluar la viabilidad, miminizar la incertidumbre
 
 ![Tabla # 4](https://github.com/user-attachments/assets/97867f66-a3f3-4c18-ade3-cfcaba8c1c24)
 ![Tabla # 5](https://github.com/user-attachments/assets/370b059d-eddf-4763-9fe2-a9cd03429685)
@@ -90,6 +88,12 @@
 |------------------------------------|-------------------------------------------------------------------------------------------------|
 |Stateless access path | Para endpoints protegidos NO consultas BD; validas solo criptografía + claims + RBAC sobre el access token. |
 |Claves en memoria del proceso: | Cargas al arranque las públicas/privadas por kid (archivo/env). No hace falta Redis ni disco en cada request.  |
+
+| Listado de componentes (Microservicio) involucrados en el experimento                                                                |
+|Microservicio|Propósito y comportamiento esperado | Tecnología asociada|
+|------------------------------------|--------------------------------------------|------------------------------------|
+|Experimento Seguridad (Auth Service)| Generar token del usuario | Python - jwt -RBAC |
+
 <br>
 <hr>
 
