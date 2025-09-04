@@ -95,7 +95,7 @@
 <br>
 <hr>
 
-|Listado de componentes (Microservicio) involucrados en el experimento|   | |   
+|Listado de componentes (Microservicio) involucrados en el experimento|Propósito y comportamiento esperado | Tecnología asociada|
 |Microservicio|Propósito y comportamiento esperado | Tecnología asociada|
 |------------------------------------|--------------------------------------------|------------------------------------|
 |Experimento Seguridad (Auth Service)| Generar token del usuario | Python - jwt -RBAC |
