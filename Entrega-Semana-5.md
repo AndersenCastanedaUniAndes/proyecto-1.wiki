@@ -91,6 +91,8 @@
 
 ### Patrones de arquitectura
 
+#### ASR (Seguridad) Solo accesos con tokens válidos, no revocados y con rol adecuado; 0 fugas de secretos.
+
 | Patrones de arquitectura asociadas al experimento| Descripción                                                                       |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
 |Chain of Responsibility (pipeline de middleware) | Middleware JWT + RBAC - pasos encadenados y desacoplados: Extracción → Decodificación/RS256(kid) → Revocación(jti) → Guard de rol/scope → Continuar. Cada eslabón falla temprano (401/403) sin tocar la lógica de negocio.          |
@@ -100,6 +102,12 @@
 |Repository + Hashing (bcrypt) | Protege credenciales y desacopla acceso a datos; jamás persistes contraseñas en claro. |
 |DTO / Schema Validation (Pydantic) | Reduce superficies de ataque y normaliza qué expones. |
 
+#### Rendimiento (p95 < 5 ms en validación)
+
+| Patrones de arquitectura asociadas al experimento| Descripción                                                                       |
+|------------------------------------|-------------------------------------------------------------------------------------------------|
+|Stateless access path | Para endpoints protegidos NO consultas BD; validas solo criptografía + claims + RBAC sobre el access token. |
+|Claves en memoria del proceso: | Cargas al arranque las públicas/privadas por kid (archivo/env). No hace falta Redis ni disco en cada request.  |
 <br>
 <hr>
 
