@@ -1,5 +1,10 @@
 
-
+| Conector         | Comportamiento deseado en el experimento                | Tecnología Asociada      |
+|------------------|--------------------------------------------------------|--------------------------|
+| API REST         | Autenticación y autorización de usuarios mediante JWT   | FastAPI, python-jose     |
+| Base de datos    | Almacenamiento seguro de credenciales y registros      | Postgresql       |
+| Cliente HTTP     | Consumo de endpoints para pruebas y validación         | Postman, requests        |
+| Contenedor       | Despliegue aislado y reproducible del servicio  |Docker|
 
 | Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento) | Justificación |
 |-------------------------------------------------------------------------------------|--------------|
