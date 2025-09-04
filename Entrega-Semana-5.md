@@ -58,13 +58,18 @@
 
 ### Hipótesis de diseño
 
-| Hipótesis de diseño                               |                                                                                      |
+| Hipótesis de diseño                               |        Descripción                                                               |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
 |Puntos de sencibilidad| **RBAC real por claims:** verificar que roles/permisos efectivamente queden en el payload o derivables, y que el guard por ruta consuma esos claims (matriz path → scopes/roles).            |
 | | **Observabilidad:** No elevar cardinalidad de métricas; nunca loguear tokens.           |
 | | **Expiración/clock skew:** Tolerancia ±60 s en iat/exp.         |
-|Historia de arquitectura asociada |           |
-| Nivel de incertidumbre                    |                                                         |
+|Historia de arquitectura asociada | MED-220 — HU Seguridad: Acceso administrativo          |
+| | MED-198 — HU Seguridad: Validación de token en operaciones sensibles          |
+| | MED-197 — HU Seguridad: Emisión de token JWT          |
+| Nivel de incertidumbre : Medio    |   **RBAC por claims (MED-220):** riesgo de omisiones al mapear path → permisos. Mitigación: “policy-as-data” JSON + tests contractuales rol × acción.      |
+|                    |   **Revocación/refresh (MED-197/198):** concurrencia y replay al refrescar. Mitigación: uso único por jti y marca de consumo.                                                      |
+| |   **Revocación/refresh (MED-197/198):** concurrencia y replay al refrescar. Mitigación: uso único por jti y marca de consumo.                                                      |
+
 
 
 ### Patrones de arquitectura
