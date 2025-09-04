@@ -1,4 +1,16 @@
 
+
+
+| Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento) | Justificación |
+|-------------------------------------------------------------------------------------|--------------|
+| **Lenguajes de programación**   | Python                                            | Permite desarrollo rápido, gran soporte para APIs y seguridad, integración con FastAPI y SQLAlchemy. |
+| **Plataforma de despliegue**    | Docker, Kubernetes                                | Facilita la contenerización, despliegue reproducible y escalabilidad del microservicio. |
+| **Bases de datos**              | PostgreSQL                                            | Suficiente para persistencia  en el experimento. |
+| **Herramientas de análisis**    | Postman, pytest                                   | Postman para pruebas de endpoints y JWT, pytest para pruebas unitarias y de integración. |
+| **Librerías**                   | FastAPI, SQLAlchemy, python-jose, passlib, bcrypt | FastAPI para APIs, SQLAlchemy para ORM, python-jose para JWT, passlib/bcrypt para hashing seguro de contraseñas. |
+| **Frameworks de desarrollo**    | FastAPI                                           | Framework moderno y eficiente para
+
+
 ![Tabla # 1](https://github.com/user-attachments/assets/370b059d-eddf-4763-9fe2-a9cd03429685)
 ![Tabla # 2](https://github.com/user-attachments/assets/c7700122-016d-4b1c-9a28-51174d984358)
 
