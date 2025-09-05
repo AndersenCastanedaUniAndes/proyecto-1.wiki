@@ -36,9 +36,9 @@
 |  | Docker (opcional para reproducibilidad) |
 | Elementos de arquitectura involucrados | Autenticación (emisión de tokens), Autorización (RBAC por roles/scopes), Middleware de validación, Auditoría mínima. |
 | Puntos de sensibilidad a probar |Impacto de la rotación de claves RS256 con kid en latencia y disponibilidad|
-||Expiración con clock skew|
-||Revocación por jti|
-||Verificación de roles/scopes|
+||Tolerancia del sistema a desincronización de relojes ±60s|
+||Disponibilidad del mecanismo de revocación (Redis caído, fallback activo|
+||Eficiencia de la aplicación de RBAC en middleware bajo carga|
 ||Latencia del middleware|
 | Esfuerzo estimado |24 horas. |
 
