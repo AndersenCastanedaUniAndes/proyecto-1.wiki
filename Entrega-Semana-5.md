@@ -24,11 +24,10 @@
 | Título del experimento |Disponibilidad y resiliencia de validación JWT + RBAC bajo carga y fallas de infraestructura |
 |------------------------|---------------------------|
 | Propósito del experimento | Medir la disponibilidad, latencia y resiliencia del microservicio de seguridad basado en JWT + RBAC bajo escenarios de carga, rotación de claves y fallas en la infraestructura de soporte (Redis para revocación). |
-| Hipótesis | Con validación JWT RS256 (con rotación de claves), RBAC en claims y mecanismo de revocación con fallback, el microservicio mantiene p95 < 8 ms, ≥99.5% de disponibilidad y 0 accesos indebidos incluso bajo 500 req/s, rotación de claves o caída de Redis.|
-| Resultados esperados |Latencia p95 < 8 ms, p99 < 12 ms.|
+| Hipótesis | La arquitectura de validación JWT + RBAC mantiene la seguridad y el rendimiento aún en escenarios adversos (carga, rotación de claves y fallas de Redis), garantizando disponibilidad ≥99.5%, latencia p95 < 8 ms y ausencia de accesos indebidos|
 | | ≤0.5% de errores espurios en rotación de claves. |
 | | 0 accesos indebidos con Redis caído (fallback efectivo). |
-| | p95 < 8ms, p99 < 12ms en validación de JWT. |
+| | p95 < 8 ms y p99 < 12 ms en el flujo de autorización completo (middleware + RBAC + revocación). |
 | | Logs de auditoría completos sin exponer secretos. |
 | Recursos requeridos | Python + FastAPI, Uvicorn |
 |  | PyJWT (o equivalente) RS256, bcrypt |
@@ -36,7 +35,11 @@
 |  | pytest + httpx (tests), Postman/Swagger (demo) |
 |  | Docker (opcional para reproducibilidad) |
 | Elementos de arquitectura involucrados | Autenticación (emisión de tokens), Autorización (RBAC por roles/scopes), Middleware de validación, Auditoría mínima. |
-| Puntos de sensibilidad a probar |Validación criptográfica RS256 por kid, expiración con clock skew, revocación por jti, verificación de roles/scopes, latencia del middleware. |
+| Puntos de sensibilidad a probar |Impacto de la rotación de claves RS256 con kid en latencia y disponibilidad|
+||Expiración con clock skew|
+||Revocación por jti|
+||Verificación de roles/scopes|
+||Latencia del middleware|
 | Esfuerzo estimado |24 horas. |
 
 <br>
