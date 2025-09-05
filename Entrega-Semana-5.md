@@ -23,12 +23,12 @@
 
 | Título del experimento |Disponibilidad y resiliencia de validación JWT + RBAC bajo carga y fallas de infraestructura |
 |------------------------|---------------------------|
-| Propósito del experimento | Medir el impacto en latencia, disponibilidad y consistencia de seguridad cuando: Se rota la clave RS256 (kid) con tráfico en curso. Redis (revocación por jti) se cae y entra un fallback. El servicio recibe carga concurrente (>200 rps). Existe desfase de reloj (±60s). |
-| Hipótesis | Con caché de JWKS y ventana de gracia, la rotación de claves no genera más de 0.5% de errores espurios (401/403). Con Redis caído, el fallback a access tokens de corta vida evita accesos indebidos (=0) en ≤30s. La validación JWT en middleware mantiene latencia p95 < 8ms y p99 < 12ms incluso bajo 500 rps.|
-| Resultados esperados |≥99.5% de disponibilidad de endpoints protegidos durante carga.|
-| |≤0.5% de errores espurios en rotación de claves. |
+| Propósito del experimento | Medir la disponibilidad, latencia y resiliencia del microservicio de seguridad basado en JWT + RBAC bajo escenarios de carga, rotación de claves y fallas en la infraestructura de soporte (Redis para revocación). |
+| Hipótesis | Con validación JWT RS256 (con rotación de claves), RBAC en claims y mecanismo de revocación con fallback, el microservicio mantiene p95 < 8 ms, ≥99.5% de disponibilidad y 0 accesos indebidos incluso bajo 500 req/s, rotación de claves o caída de Redis.|
+| Resultados esperados |Latencia p95 < 8 ms, p99 < 12 ms.|
+| | ≤0.5% de errores espurios en rotación de claves. |
 | | 0 accesos indebidos con Redis caído (fallback efectivo). |
-| |p95 < 8ms, p99 < 12ms en validación de JWT. |
+| | p95 < 8ms, p99 < 12ms en validación de JWT. |
 | | Logs de auditoría completos sin exponer secretos. |
 | Recursos requeridos | Python + FastAPI, Uvicorn |
 |  | PyJWT (o equivalente) RS256, bcrypt |
