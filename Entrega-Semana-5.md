@@ -154,11 +154,14 @@
 | Clock skew ±60 s                   |  tolerancia configurable.                                                                       |
 
 
-### Casos funcionales (Sanity check)
+### Casos de experimento arquitectónico
 (Estos son los que evalúan atributos de calidad bajo condiciones adversas)
 
 | Caso                               | Descripción                                 | Métrica clave                                     |
 |------------------------------------|---------------------------------------------|---------------------------------------------------|
 | Carga concurrente                  | 200–500 req/s sobre /users/{id}             |Latencia p95/p99, % errores                        |
 | Rotación de clave RS256            | Cambio de kid en JWKS con tráfico en curso  |% errores espurios, continuidad                    |
+| Redis caído                        | Inaccesibilidad de blacklist jti            |Accesos indebidos (=0), tiempo de recuperación     |
+| Desfase de reloj                   | Cliente con ±60 s de diferencia             |% falsos 401                                       |
+| JWKS no disponible                 | Endpoint de claves inaccesible temporalmente|Continuidad con claves cacheadas                                      |
 
