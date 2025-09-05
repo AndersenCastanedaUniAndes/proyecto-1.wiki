@@ -21,7 +21,7 @@
 
 ## Seguridad de acceso (JWT + RBAC + Refresh + Revocación)
 
-| Título del experimento | Disponibilidad bajo carga |
+| Título del experimento |Disponibilidad y resiliencia de validación JWT + RBAC bajo carga y fallas de infraestructura |
 |------------------------|---------------------------|
 | Propósito del experimento | Demostrar que solo tokens válidos, no revocados y con rol adecuado acceden a endpoints sensibles, con manejo correcto de expiración y refresh. |
 | Hipótesis | Demostrar que solo tokens válidos, no revocados y con rol adecuado acceden a endpoints sensibles, con manejo correcto de expiración y refresh. Implementando RS256 con kid (rotación), roles en claims, blacklist por jti, y refresh separado, la tasa de accesos indebidos cae a 0% en pruebas y la validación añade < 5 ms p95.|
