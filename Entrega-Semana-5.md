@@ -1,8 +1,3 @@
-# Como debe quedar las hisotria en la redacción
-![Como debe quedar las hisotria en la redacción](https://github.com/user-attachments/assets/1faff979-9bad-4264-b5d5-32b79f1bed10)
-![Como debe quedar las hisotria en la redacción](https://github.com/user-attachments/assets/fc112bc2-79d2-4482-868e-ae96d2a0b32a)
-
-
 # Diseño del experimento 2 de arquitectura
 
 # Modelos de arquitectura
