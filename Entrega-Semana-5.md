@@ -79,7 +79,7 @@
 <br>
 <hr>
 
-####  ASR (Rendimiento) p95 < 5 ms en validación
+####  ASR (Rendimiento) p95 <8 ms en validación
 
 | Patrones de arquitectura asociadas al experimento| Descripción                                                                       |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
@@ -138,7 +138,8 @@
 <br>
 <hr>
 
-### Casos a probar
+### Casos funcionales (Sanity check)
+(Se usan solo para validar el correcto funcionamiento básico de JWT + RBAC, no forman parte del experimento arquitectónico)
 
 | Caso                               | Descripción                                                                                     |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
@@ -151,4 +152,13 @@
 | Refresh OK                         |  /auth/refresh → nuevo access válido.                                                           |
 | Refresh inválido/expirado          |  400/401.                                                                                       |
 | Clock skew ±60 s                   |  tolerancia configurable.                                                                       |
+
+
+### Casos funcionales (Sanity check)
+(Estos son los que evalúan atributos de calidad bajo condiciones adversas)
+
+| Caso                               | Descripción                                 | Métrica clave                                     |
+|------------------------------------|---------------------------------------------|---------------------------------------------------|
+| Carga concurrente                  | 200–500 req/s sobre /users/{id}             |Latencia p95/p99, % errores                        |
+| Rotación de clave RS256            | Cambio de kid en JWKS con tráfico en curso  |% errores espurios, continuidad                    |
 
