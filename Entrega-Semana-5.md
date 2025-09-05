@@ -1,24 +1,3 @@
-
-| Conector         | Comportamiento deseado en el experimento                | Tecnología Asociada      |
-|------------------|--------------------------------------------------------|--------------------------|
-| API REST         | Autenticación y autorización de usuarios mediante JWT   | FastAPI, python-jose     |
-| Base de datos    | Almacenamiento seguro de credenciales y registros      | Postgresql       |
-| Cliente HTTP     | Consumo de endpoints para pruebas y validación         | Postman, requests        |
-| Contenedor       | Despliegue aislado y reproducible del servicio  |Docker|
-
-| Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento) | Justificación |
-|-------------------------------------------------------------------------------------|--------------|
-| **Lenguajes de programación**   | Python                                            | Permite desarrollo rápido, gran soporte para APIs y seguridad, integración con FastAPI y SQLAlchemy. |
-| **Plataforma de despliegue**    | Docker, Kubernetes                                | Facilita la contenerización, despliegue reproducible y escalabilidad del microservicio. |
-| **Bases de datos**              | PostgreSQL                                            | Suficiente para persistencia  en el experimento. |
-| **Herramientas de análisis**    | Postman, pytest                                   | Postman para pruebas de endpoints y JWT, pytest para pruebas unitarias y de integración. |
-| **Librerías**                   | FastAPI, SQLAlchemy, python-jose, passlib, bcrypt | FastAPI para APIs, SQLAlchemy para ORM, python-jose para JWT, passlib/bcrypt para hashing seguro de contraseñas. |
-| **Frameworks de desarrollo**    | FastAPI                                           | Framework moderno y eficiente para
-
-
-![Tabla # 1](https://github.com/user-attachments/assets/370b059d-eddf-4763-9fe2-a9cd03429685)
-![Tabla # 2](https://github.com/user-attachments/assets/c7700122-016d-4b1c-9a28-51174d984358)
-
 # Como debe quedar las hisotria en la redacción
 ![Como debe quedar las hisotria en la redacción](https://github.com/user-attachments/assets/1faff979-9bad-4264-b5d5-32b79f1bed10)
 ![Como debe quedar las hisotria en la redacción](https://github.com/user-attachments/assets/fc112bc2-79d2-4482-868e-ae96d2a0b32a)
@@ -121,6 +100,25 @@
 
 <br>
 <hr>
+
+
+
+| Conector         | Comportamiento deseado en el experimento                | Tecnología Asociada      |
+|------------------|--------------------------------------------------------|--------------------------|
+| API REST         | Autenticación y autorización de usuarios mediante JWT   | FastAPI, python-jose     |
+| Base de datos    | Almacenamiento seguro de credenciales y registros      | Postgresql       |
+| Cliente HTTP     | Consumo de endpoints para pruebas y validación         | Postman, requests        |
+| Contenedor       | Despliegue aislado y reproducible del servicio  |Docker|
+
+| Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento) | Justificación |
+|-------------------------------------------------------------------------------------|--------------|
+| **Lenguajes de programación**   | Python                                            | Permite desarrollo rápido, gran soporte para APIs y seguridad, integración con FastAPI y SQLAlchemy. |
+| **Plataforma de despliegue**    | Docker, Kubernetes                                | Facilita la contenerización, despliegue reproducible y escalabilidad del microservicio. |
+| **Bases de datos**              | PostgreSQL                                            | Suficiente para persistencia  en el experimento. |
+| **Herramientas de análisis**    | Postman, pytest                                   | Postman para pruebas de endpoints y JWT, pytest para pruebas unitarias y de integración. |
+| **Librerías**                   | FastAPI, SQLAlchemy, python-jose, passlib, bcrypt | FastAPI para APIs, SQLAlchemy para ORM, python-jose para JWT, passlib/bcrypt para hashing seguro de contraseñas. |
+| **Frameworks de desarrollo**    | FastAPI                                           | Framework moderno y eficiente para
+
 
 ### Tareas especificas
 
