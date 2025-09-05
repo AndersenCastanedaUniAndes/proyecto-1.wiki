@@ -24,7 +24,7 @@
 | Título del experimento |Disponibilidad y resiliencia de validación JWT + RBAC bajo carga y fallas de infraestructura |
 |------------------------|---------------------------|
 | Propósito del experimento | Medir el impacto en latencia, disponibilidad y consistencia de seguridad cuando: Se rota la clave RS256 (kid) con tráfico en curso. Redis (revocación por jti) se cae y entra un fallback. El servicio recibe carga concurrente (>200 rps). Existe desfase de reloj (±60s). |
-| Hipótesis | Demostrar que solo tokens válidos, no revocados y con rol adecuado acceden a endpoints sensibles, con manejo correcto de expiración y refresh. Implementando RS256 con kid (rotación), roles en claims, blacklist por jti, y refresh separado, la tasa de accesos indebidos cae a 0% en pruebas y la validación añade < 5 ms p95.|
+| Hipótesis | Con caché de JWKS y ventana de gracia, la rotación de claves no genera más de 0.5% de errores espurios (401/403). Con Redis caído, el fallback a access tokens de corta vida evita accesos indebidos (=0) en ≤30s. La validación JWT en middleware mantiene latencia p95 < 8ms y p99 < 12ms incluso bajo 500 rps.|
 | Resultados esperados |100% de bloqueos correctos (401/403) en casos negativos. |
 | |p95 de validación JWT < 1 s; p99 < 3 s. |
 | |Rotación de claves sin indisponibilidad (gracia ≤ 60 s). |
