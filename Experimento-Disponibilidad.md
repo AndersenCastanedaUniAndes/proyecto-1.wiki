@@ -48,7 +48,7 @@
 
 <br>
 
-| Hipótesis de diseño | Si usamos CQRS + Redis Streams podemos asegurar la disponibilidad del sistema de inventario bajo una carga de trabajo alta |
+| Hipótesis de diseño | El sistema de inventario basado en CQRS + Redis Streams puede sostener un volumen ≥ 20 transacciones por segundo manteniendo una tasa de éxito del 99,9% y una latencia de proyección inferior a 2000 ms en el 99% de los casos. |
 |-|-|
 | Puntos de sensibilidad | Latencia en el procesamiento de eventos |
 | | Gestión de consumidores |
@@ -135,11 +135,90 @@
 ## Código Fuente
 [Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/master/ExperimentoDisponibilidad)
 
-## Resultados
-### Pruebas de Lectura
-![Pruebas de Lectura](https://github.com/user-attachments/assets/a27c14a8-c8ad-4d2f-b5e8-0485003f2cf5)
+<hr>
+<br>
+
+## Hipótesis vs Resultados
+Pruebas in situ (red interna)
+
+### Pruebas de Escritura
+![Pruebas de Escritura](https://github.com/user-attachments/assets/f003ef5c-fff0-4732-b09c-88e1c2abed66)
+
+**Tasa de éxito**
+- Total de iteraciones: 139,667
+- Checks exitosos (status is 200): 139,667 (100%)
+- Errores (http_req_failed): 0%
+- Conclusión: Cumple con la tasa de éxito ≥ 99.9%
+
+**Rendimiento y volumen**
+- Iteraciones por segundo: ≥ 400/segundos
+- Duración pico de carga: 5 minutos
+- Virtual Users (VUs): 50 constantes
+- Conclusión: Supera el umbral de 20 transacciones por segundo
 
 <br>
 
-### Pruebas de Escritura y Lectura (Sincronización)
-![Pruebas de Escritura y Lectura](https://github.com/user-attachments/assets/4cbe2bdc-c540-4fde-9927-a32d50638cd9)
+### Pruebas de Escritura y Lectura (Latencia de proyección)
+![Pruebas de Escritura y Lectura](https://github.com/user-attachments/assets/80e2df7d-c375-4ab9-8c89-91741c4d788a)
+
+**Tasa de éxito**
+- Total de iteraciones: 139,667
+- Checks exitosos (status is 200): 139,667 (100%)
+- Errores (http_req_failed): 0%
+- Conclusión: Cumple con la tasa de éxito ≥ 99.9%
+
+**Rendimiento y volumen** (Actualizar producto y verificar proyección con 1 solo consumer)
+- Iteraciones por segundo: 15.37/s
+- Virtual Users: 50 constantes
+- Conclusión: No alcanza el umbral de 20 transacciones por segundo)
+
+<br>
+
+### Pruebas de Lectura
+![Pruebas de Lectura](https://github.com/user-attachments/assets/a27c14a8-c8ad-4d2f-b5e8-0485003f2cf5)
+
+**Tasa de éxito**
+- Total de iteraciones: 143,712
+- Checks exitosos (status is 200): 143,712 (100%)
+- Errores (http_req_failed): 0.00%
+- Conclusión: Supera el umbral de 20 transacciones por segundo
+
+**Rendimiento y volumen**
+- Iteraciones por segundo: ≥ 400/segundos
+- Duración pico de carga: 5 minutos
+- Virtual Users (VUs): 50 constantes
+- Conclusión: Supera el umbral de 20 transacciones por segundo
+
+<hr>
+<br>
+
+## Posibles Decisiones de Arquitectura
+### Opción 1
+- Usar la tabla de lectura para consultas que toleren ≤1s de latencia en la proyección
+- Usar la tabla de escritura para consultas que necesiten consistencia al 100%. ej. Validar la disponibilidad de un producto al momento de confirmar el envío y pagar.
+
+### Opción 2
+Usar tabla única con UnitOfWork, sin cola de mensajes para evitar latencia de proyección
+![Inventario UoW](https://github.com/user-attachments/assets/996e68e7-aa66-4130-ae10-ccf61b1b8032)
+
+
+## Pruebas de Escritura y Lectura con tabla única (Opción 2)
+![Pruebas de Escritura y Lectura con tabla única](https://github.com/user-attachments/assets/20f334a2-3f32-43dd-a53e-12d9df610b3a)
+
+**Tasa de éxito**
+- Total de iteraciones: 137,723
+- Checks exitosos (status is 200): 137,723 → 100%
+- Errores (http_req_failed): 0.00%
+- Conclusión: Cumple con la tasa de éxito ≥ 99.9%
+
+**Rendimiento y volumen**
+- Iteraciones por segundo: 458/s
+- Virtual Users: 50 constantes
+- Conclusión: Supera el umbral de 20 transacciones por segundo
+
+<br>
+
+## Conclusiones finales
+Para la carga de trabajo esperada de 400r/m en picos durante eventos sanitarios durante 1 hora, el componente de inventario pasa la prueba de disponibilidad en ambas versiones:
+- Event Driven + CQRS + UnitOfWork
+- CQRS + Tabla única
