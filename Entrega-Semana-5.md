@@ -132,7 +132,7 @@
 | Andersen Castañeda | Implementar pruebas de carga con grafana k6    | 2 horas |
 
 ## Código Fuente
-[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/master/ExperimentoDisponibilidad)
+[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/ExperimentoDisponibilidad)
 
 <hr>
 <br>
@@ -202,6 +202,9 @@ Usar tabla única con UnitOfWork, sin cola de mensajes para evitar latencia de p
 
 
 ## Pruebas de Escritura y Lectura con tabla única (Opción 2)
+### Código Fuente
+[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/ExperimentoDisponibilidadSinEventos)
+
 ![Pruebas de Escritura y Lectura con tabla única](https://github.com/user-attachments/assets/20f334a2-3f32-43dd-a53e-12d9df610b3a)
 
 **Tasa de éxito**
