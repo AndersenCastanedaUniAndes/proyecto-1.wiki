@@ -322,7 +322,7 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
 |-----|----------|-----------------------|----------------------------------|
 | Líder de Pruebas | 1 | 1 año en pruebas de software, experiencia en pruebas de rendimiento y seguridad. | 80 |
 | Analista de Pruebas Funcionales | 2 | 1 año en pruebas funcionales, experiencia en herramientas como Selenium y JIRA. | 80 |
-| Analista de Pruebas de Rendimiento | 1 | 1 año en pruebas de rendimiento, experiencia con JMeter y LoadRunner. | 80 |
+| Analista de Pruebas de Rendimiento | 1 | 1 año en pruebas de rendimiento, experiencia con grafana k6 y LoadRunner. | 80 |
 | Analista de Seguridad | 1 | 1 año en pruebas de seguridad, experiencia en OWASP ZAP y Burp Suite. | 80 |
 
 
@@ -349,7 +349,7 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
     - Pytest: Para pruebas unitarias y de integración en Python (backend).
     - Flutter driver: Para pruebas de integración en aplicaciones móviles desarrolladas con Flutter.
 - Herramientas de Rendimiento:
-    - JMeter: Para pruebas de carga y estrés en APIs y servicios backend.
+    - Grafana K6: Para pruebas de carga y estrés en APIs y servicios backend.
 - Herramientas de Accesibilidad:
     - i18n: Para pruebas de internacionalización y accesibilidad en aplicaciones web y móviles.
 
@@ -401,7 +401,7 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
 |-------|------|---------|---------------|
 | Pruebas Unitarias | Funcionales | Pruebas automatizadas con pytest | OB1, OB2 |
 | Pruebas de Integración | Funcionales | Pruebas de APIs con Postman | OB5 |
-| Pruebas de Sistema | Rendimiento | Pruebas de carga con JMeter | OB1, OB2 |
+| Pruebas de Sistema | Rendimiento | Pruebas de carga con Grafana K6 | OB1, OB2 |
 | Pruebas de Sistema | Seguridad | Pruebas de penetración con OWASP ZAP | OB4, OB9 |
 | Pruebas de Sistema | Usabilidad | Pruebas con usuarios reales | OB6 |
 | Pruebas de Aceptación | Funcionales | Pruebas manuales con clientes | OB3, OB7 |
