@@ -200,10 +200,10 @@ Pruebas in situ (red interna)
 Usar tabla única con UnitOfWork, sin cola de mensajes para evitar latencia de proyección
 ![Inventario UoW](https://github.com/user-attachments/assets/996e68e7-aa66-4130-ae10-ccf61b1b8032)
 
-
-## Pruebas de Escritura y Lectura con tabla única (Opción 2)
 ### Código Fuente
 [Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/ExperimentoDisponibilidadSinEventos)
+
+## Pruebas de Escritura y Lectura con tabla única (Opción 2)
 
 ![Pruebas de Escritura y Lectura con tabla única](https://github.com/user-attachments/assets/20f334a2-3f32-43dd-a53e-12d9df610b3a)
 
