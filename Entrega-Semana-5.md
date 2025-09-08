@@ -218,7 +218,7 @@ Usar tabla única con UnitOfWork, sin cola de mensajes para evitar latencia de p
 <br>
 
 ## Conclusiones finales
-Para la carga de trabajo esperada de 400r/m en picos durante eventos sanitarios durante 1 hora, el componente de inventario pasa la prueba de disponibilidad en ambas versiones:
+Para la carga de trabajo esperada de 400r/m en picos durante eventos sanitarios durante 1 hora, el componente de inventario pasa la prueba de disponibilidad en ambas versiones y se valida la hipótesis:
 - Event Driven + CQRS + UnitOfWork
 - CQRS + Tabla única
 
@@ -267,7 +267,7 @@ Para la carga de trabajo esperada de 400r/m en picos durante eventos sanitarios 
 ||Disponibilidad del mecanismo de revocación (Redis caído, fallback activo|
 ||Eficiencia de la aplicación de RBAC en middleware bajo carga|
 ||Latencia del middleware|
-| Esfuerzo estimado |24 horas. |
+| Esfuerzo estimado | 24 horas. |
 
 <br>
 <hr>
@@ -277,7 +277,7 @@ Para la carga de trabajo esperada de 400r/m en picos durante eventos sanitarios 
 | Hipótesis de diseño                               |        Descripción                                                               |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
 |Puntos de sensibilidad| **RBAC real por claims:** verificar que roles/permisos efectivamente queden en el payload o derivables, y que el guard por ruta consuma esos claims (matriz path → scopes/roles).            |
-| | **Observabilidad:** No elevar cardinalidad de métricas; Medir métricas de latencia y errores sin exponer datos sensibles; usar IDs correlativos en lugar de claims.           |
+| | **Observabilidad:** No elevar cardinalidad de métricas; medir métricas de latencia y errores sin exponer datos sensibles; usar IDs correlativos en lugar de claims.           |
 | | **Expiración/clock skew:** Tolerancia ±60 s en iat/exp.         |
 |Historia de arquitectura asociada | MED-220 — HU Seguridad: Acceso administrativo          |
 | | MED-198 — HU Seguridad: Validación de token en operaciones sensibles          |
@@ -292,7 +292,7 @@ Para la carga de trabajo esperada de 400r/m en picos durante eventos sanitarios 
 
 ### Patrones de arquitectura
 
-#### ASR (Seguridad) Solo accesos con tokens válidos, no revocados y con rol adecuado; 0 fugas de secretos.
+#### ASR (Seguridad): Solo accesos con tokens válidos, no revocados y con rol adecuado; 0 fugas de secretos.
 
 | Patrones de arquitectura asociadas al experimento| Descripción                                                                       |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
@@ -376,7 +376,7 @@ Para la carga de trabajo esperada de 400r/m en picos durante eventos sanitarios 
 | Token expirado                     |  401                                                                                            |
 | Token firma inválida               | (clave equivocada) → 401.                                                                       |
 | Token revocado (jti en blacklist)  |  401                                                                                            |
-| Refresh OK                         |  /auth/refresh → nuevo access válido.                                                           |
+| Refresh OK                         |  /auth/refresh → nuevo acceso válido.                                                           |
 | Refresh inválido/expirado          |  400/401.                                                                                       |
 | Clock skew ±60 s                   |  tolerancia configurable.                                                                       |
 
