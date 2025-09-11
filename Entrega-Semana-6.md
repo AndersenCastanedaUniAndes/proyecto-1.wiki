@@ -15,6 +15,10 @@ Avance de la versión web que incluye navegación a la funcionalidad definida
 
 [Prototipo Web](http://54.165.84.27:3000/MediSupply/)
 
+# Avance prototipo versión Movil
+
+[Prototipo Movil](https://www.figma.com/proto/2114YnvlbQu5V9DModYqlC/Mockup-Mobile?t=XwS8ip7Mo9tjkbeQ-1)
+
 
 Avance de la versión móvil que incluye navegación sobre la funcionalidad definida
 
