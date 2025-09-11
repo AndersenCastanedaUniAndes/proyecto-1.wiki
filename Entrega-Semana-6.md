@@ -10,6 +10,12 @@ Avance del análisis de resultados y justificación de las decisiones de diseño
  2. Avances del prototipo versión web/móvil
 
 Avance de la versión web que incluye navegación a la funcionalidad definida
+
+# Avance prototipo versión web  
+
+[Prototipo Web](http://54.165.84.27:3000/MediSupply/)
+
+
 Avance de la versión móvil que incluye navegación sobre la funcionalidad definida
 
 Implementación de condiciones de usabilidad (Accesibilidad, Localización, Internacionalización) <br>
