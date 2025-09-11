@@ -12,7 +12,13 @@ Avance del análisis de resultados y justificación de las decisiones de diseño
 Avance de la versión web que incluye navegación a la funcionalidad definida
 Avance de la versión móvil que incluye navegación sobre la funcionalidad definida
 
-Implementación de condiciones de usabilidad (Accesibilidad, Localización, Internacionalización)
+Implementación de condiciones de usabilidad (Accesibilidad, Localización, Internacionalización) <br>
+
+# Mapa de navegación:
+
+<img width="1879" height="755" alt="Mapa de navegacion" src="https://github.com/user-attachments/assets/bfd39951-938e-4836-a8ff-54b7c7b8afc4" />
+
+<br>
 
 Design System Aplicacion Web [Design System](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Design-System-Web)
 
