@@ -16,7 +16,7 @@ Implementación de condiciones de usabilidad (Accesibilidad, Localización, Inte
 
 # Mapa de navegación:
 
-<img width="1879" height="755" alt="Mapa de navegacion" src="https://github.com/user-attachments/assets/bfd39951-938e-4836-a8ff-54b7c7b8afc4" />
+<img width="1879" height="755" alt="Mapa de navegación" src="https://github.com/user-attachments/assets/bfd39951-938e-4836-a8ff-54b7c7b8afc4" />
 
 <br>
 
