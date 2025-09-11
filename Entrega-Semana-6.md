@@ -1,1 +1,29 @@
 # Entrega Semana 6
+
+Plan de trabajo
+
+1. Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR
+Avance en la ejecución de los experimentos que se realizaron para la validación de los ASR 
+
+Avance del análisis de resultados y justificación de las decisiones de diseño frente a los ASR, indicando aquellas decisiones que merecen ser corregidas y/o revisadas. (15 puntos)
+
+ 2. Avances del prototipo versión web/móvil
+
+Avance de la versión web que incluye navegación a la funcionalidad definida
+Avance de la versión móvil que incluye navegación sobre la funcionalidad definida
+
+Implementación de condiciones de usabilidad (Accesibilidad, Localización, Internacionalización)
+
+Design System Aplicacion Web Link
+
+ 3. Documento de arquitectura ajustado
+
+Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación (10 puntos)
+
+ 4. Plan de trabajo y tablero
+
+Se evidencia actualización del plan de trabajo y tablero en la plataforma seleccionada por el equipo (Azure DevOps, Jira, Otro)
+
+ 5. Video con evidencias 
+
+Se entrega video con evidencias (10 puntos) 
