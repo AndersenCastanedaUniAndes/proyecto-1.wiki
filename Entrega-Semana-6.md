@@ -14,7 +14,7 @@ Avance de la versión móvil que incluye navegación sobre la funcionalidad defi
 
 Implementación de condiciones de usabilidad (Accesibilidad, Localización, Internacionalización)
 
-Design System Aplicacion Web Link
+Design System Aplicacion Web [Design System](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Design-System-Web)
 
  3. Documento de arquitectura ajustado
 
