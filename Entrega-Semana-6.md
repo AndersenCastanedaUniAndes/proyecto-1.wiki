@@ -5,7 +5,7 @@ Plan de trabajo
 1. Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR
 Avance en la ejecución de los experimentos que se realizaron para la validación de los ASR 
 
-Avance del análisis de resultados y justificación de las decisiones de diseño frente a los ASR, indicando aquellas decisiones que merecen ser corregidas y/o revisadas. (15 puntos)
+Avance del análisis de resultados y justificación de las decisiones de diseño frente a los ASR, indicando aquellas decisiones que merecen ser corregidas y/o revisadas. 
 
  2. Avances del prototipo versión web/móvil
 
@@ -16,7 +16,7 @@ Implementación de condiciones de usabilidad (Accesibilidad, Localización, Inte
 
 # Mapa de navegación:
 
-<img width="1879" height="755" alt="Mapa de navegación" src="https://github.com/user-attachments/assets/bfd39951-938e-4836-a8ff-54b7c7b8afc4" />
+<img  alt="Mapa de navegación" src="https://github.com/user-attachments/assets/bfd39951-938e-4836-a8ff-54b7c7b8afc4" />
 
 <br>
 
@@ -32,4 +32,4 @@ Se evidencia actualización del plan de trabajo y tablero en la plataforma selec
 
  5. Video con evidencias 
 
-Se entrega video con evidencias (10 puntos) 
+Se entrega video con evidencias 
