@@ -26,7 +26,26 @@ Implementación de condiciones de usabilidad (Accesibilidad, Localización, Inte
 
 # Mapa de navegación:
 
-<img  alt="Mapa de navegación" src="https://github.com/user-attachments/assets/bfd39951-938e-4836-a8ff-54b7c7b8afc4" />
+El flujo de navegación parte desde el **Login → Dashboard** y se organiza según las secciones del menú:
+
+- **Login**
+  - **Dashboard**
+    - **Envíos**
+      - Generar rutas de entrega
+    - **Inventario**
+      - Consultar y localizar productos en bodegas
+    - **Proveedores**
+      - Registrar proveedor
+      - Cargar productos del proveedor
+        - Carga Individual
+        - Carga Masiva
+    - **Vendedores**
+      - Registrar vendedor
+      - Crear planes de venta
+      - Consultar reportes de vendedor
+
+
+<img width="1889" height="328" alt="Mapa_Navegacion" src="https://github.com/user-attachments/assets/335c41f3-5374-470f-8c87-bd444df325b7" />
 
 <br>
 
