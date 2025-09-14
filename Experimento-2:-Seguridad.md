@@ -178,3 +178,7 @@
 ####  Metricas redis:
 
 ![Postman](https://github.com/user-attachments/assets/ecc2e869-7bd1-44e2-9327-ce3c35e38f6a)
+
+####  Crear usuarios y logins (Admin y user):
+
+![Postman](https://github.com/user-attachments/assets/ed89e020-239a-4bd1-8a87-561957a93e26)
