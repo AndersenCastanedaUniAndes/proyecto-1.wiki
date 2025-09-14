@@ -11,14 +11,13 @@ Avance del análisis de resultados y justificación de las decisiones de diseño
 
 Avance de la versión web que incluye navegación a la funcionalidad definida
 
-# Avance prototipo versión web  
-
-[Prototipo Web](https://www.figma.com/make/NgcXkFFVN2eZMDDUZ1Qsrl/MediSupply?node-id=0-1&p=f&t=AitGYbhpS5voZeHo-0&fullscreen=1)
-
 # Avance prototipo versión Movil
 
 [Prototipo Movil](https://www.figma.com/proto/2114YnvlbQu5V9DModYqlC/Mockup-Mobile?t=XwS8ip7Mo9tjkbeQ-1)
 
+# Avance prototipo versión web  
+
+[Prototipo Web](https://www.figma.com/make/NgcXkFFVN2eZMDDUZ1Qsrl/MediSupply?node-id=0-1&p=f&t=AitGYbhpS5voZeHo-0&fullscreen=1)
 
 Avance de la versión móvil que incluye navegación sobre la funcionalidad definida
 
