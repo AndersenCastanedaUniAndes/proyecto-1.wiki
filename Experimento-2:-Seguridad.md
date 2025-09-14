@@ -181,4 +181,6 @@
 
 ####  Crear usuarios y logins (Admin y user):
 
-![Postman](https://github.com/user-attachments/assets/ed89e020-239a-4bd1-8a87-561957a93e26)
+![Crear admin](https://github.com/user-attachments/assets/ed89e020-239a-4bd1-8a87-561957a93e26)
+
+![Login admin](https://github.com/user-attachments/assets/952f035d-06d8-4b34-9d83-31607a978d0b)
