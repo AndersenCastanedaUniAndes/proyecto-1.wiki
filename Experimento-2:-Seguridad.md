@@ -212,6 +212,9 @@
 
 #### Access token vigente (admin o user) comprueba que funciona: GET /users/{id}
 
-![Access token vigente](https://github.com/user-attachments/assets/d454a89b-aecd-41ee-89a8-d45c899ae73)
+![Access token vigente](https://github.com/user-attachments/assets/5b5c593c-06bb-4f66-892e-0d1bd7866ffd)
 
 #### Revoca el refresh token correspondiente
+
+
+![Logs del contenedor](https://github.com/user-attachments/assets/6970890b-838f-4f35-80f1-0fc795aba80d)
