@@ -220,5 +220,7 @@
 
 ![Revocar token User](https://github.com/user-attachments/assets/66f2dd79-69ef-4a81-b37f-2d725fc429c5)
 
+![Obtener usuario con token revocado](https://github.com/user-attachments/assets/f4b7ec53-5f91-4b18-8721-1161850251e3)
+
 
 ![Logs del contenedor](https://github.com/user-attachments/assets/6970890b-838f-4f35-80f1-0fc795aba80d)
