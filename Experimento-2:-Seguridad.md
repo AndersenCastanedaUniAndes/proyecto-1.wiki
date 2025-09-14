@@ -229,3 +229,12 @@
 
 ####  Conclusión parcial del experimento:
 
+| Caso                               | Descripción                                                                                     |
+|------------------------------------|-------------------------------------------------------------------------------------------------|
+| RBAC fail-closed                   | Las rutas protegidas exigen Bearer; con rol insuficiente devuelven 403, con rol correcto 200. No hay “bypass” por ruta.                                |
+| Revocación efectiva por jti        | El flujo POST /auth/revoke (con Authorization: Bearer <access> y body { "token": "<token_a_revocar>" }) invalida el token y los usos posteriores responden 401. |
+| Observabilidad útil y segura.        | /metrics expone latencias y errores del middleware sin PII/secretos. Prometheus y Grafana levantan y consumen métricas.                                                                                |
+| Despliegue reproducible        | docker compose levanta app + Postgres + Redis + Prometheus + Grafana + Nginx. El acceso vía http://localhost:<puerto> es correcto porque los puertos de los contenedores están mapeados al host.                                                                           |
+
+
+####  Qué falta para cerrar la hipótesis completa:
