@@ -165,3 +165,6 @@
 | Desfase de reloj                   | Cliente con ±60 s de diferencia             |% falsos 401                                       |
 | JWKS no disponible                 | Endpoint de claves inaccesible temporalmente|Continuidad con claves cacheadas                                      |
 
+###  Ejecución del experimento:
+
+![Diagrama datos](https://github.com/user-attachments/assets/fa40b243-5d31-4f4a-8955-82b24e381794)
