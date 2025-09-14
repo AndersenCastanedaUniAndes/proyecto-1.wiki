@@ -216,5 +216,7 @@
 
 #### Revoca el refresh token correspondiente
 
+![Revocar token](https://github.com/user-attachments/assets/35cca04c-f04c-4b9f-8f76-30b3de230c2d)
+
 
 ![Logs del contenedor](https://github.com/user-attachments/assets/6970890b-838f-4f35-80f1-0fc795aba80d)
