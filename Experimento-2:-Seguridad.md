@@ -193,4 +193,17 @@
 
 ![Login usuario regular](https://github.com/user-attachments/assets/eb5bcab9-c985-4a39-b372-e97539950045)
 
+####  Prueba RBAC (fail-closed)
+
+##### Admin lee su usuario
+
+![Admin lee su usuario](https://github.com/user-attachments/assets/b8935f51-30b2-4974-a54c-25e6a455b88f)
+
+##### User regular intenta borrar
+
+![User intenta borrar](https://github.com/user-attachments/assets/d2f8d133-5e62-44e7-aa65-a4645877365a)
+
+##### Admin borra
+
+![Admin borra](https://github.com/user-attachments/assets/6a38ab00-03b7-4b5d-8422-fbb347558312)
 
