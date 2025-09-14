@@ -207,3 +207,11 @@
 
 ![Admin borra](https://github.com/user-attachments/assets/6a38ab00-03b7-4b5d-8422-fbb347558312)
 
+
+#### Revocación de token (lista negra)
+
+#### Access token vigente (admin o user) comprueba que funciona: GET /users/{id}
+
+![Access token vigente](https://github.com/user-attachments/assets/d454a89b-aecd-41ee-89a8-d45c899ae73)
+
+#### Revoca el refresh token correspondiente
