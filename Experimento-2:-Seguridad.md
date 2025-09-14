@@ -238,3 +238,11 @@
 
 
 ####  Qué falta para cerrar la hipótesis completa:
+
+| Caso                               | Descripción                                                                                     |
+|------------------------------------|-------------------------------------------------------------------------------------------------|
+| Resiliencia con Redis caído (fallback SQLite)                   | validar 0 accesos indebidos y revocación operativa sin Redis.                                |
+| Revocación efectiva por jti        | El flujo POST /auth/revoke (con Authorization: Bearer <access> y body { "token": "<token_a_revocar>" }) invalida el token y los usos posteriores responden 401. |
+| Rotación de claves bajo tráfico        | continuidad de servicio y errores espurios ≤ 0.5%.                                                                                |
+| Rendimiento        | Medir p95 < 8 ms / p99 < 12 ms en 200–500 rps.                                                                           |
+| Clock skew ±60 s| sin falsos 401 dentro de la tolerancia.                                                                        |
