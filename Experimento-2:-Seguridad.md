@@ -3,15 +3,15 @@
 # Modelos de arquitectura
 
 ## Vista funcional
-![Diagrama Funcional](https://github.com/user-attachments/assets/cb6f4393-868e-4dd6-a3b8-fddd79ef5109)
+![Diagrama Funcional](https://github.com/user-attachments/assets/7f193047-78ae-4d6e-b59e-342a466c2b0a)
 
 ## Vista de secuencia
 
-![Diagrama Funcionalde secuencia](https://github.com/user-attachments/assets/77363412-159d-4fbc-962f-b9f453b83032)
+![Diagrama Funcionalde secuencia](https://github.com/user-attachments/assets/e35173af-7b25-42d6-a208-20fbf425420b)
 
 ## Vista de infromación
 
-![Diagrama datos](https://github.com/user-attachments/assets/9749ecee-069f-4332-b611-f3af89bee9b4)
+![Diagrama datos](https://github.com/user-attachments/assets/a02319fd-2b5c-4557-890d-dc47bba0405c)
 
 
 <br>
