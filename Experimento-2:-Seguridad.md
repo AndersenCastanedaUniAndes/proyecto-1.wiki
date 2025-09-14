@@ -171,7 +171,10 @@
 
 ![Contenedores](https://github.com/user-attachments/assets/fa40b243-5d31-4f4a-8955-82b24e381794)
 
-####  Contenedores:
+####  Salud del microservicio:
 
 ![Postman](https://github.com/user-attachments/assets/e7d71934-e475-40f5-afc8-69bc30e86c79)
 
+####  Metricas redis:
+
+![Postman](https://github.com/user-attachments/assets/ecc2e869-7bd1-44e2-9327-ce3c35e38f6a)
