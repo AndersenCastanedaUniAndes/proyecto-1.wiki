@@ -21,14 +21,12 @@
 
 ## Seguridad de acceso (JWT + RBAC + Refresh + Revocación)
 
-| Título del experimento |Disponibilidad y resiliencia de validación JWT + RBAC bajo carga y fallas de infraestructura |
+| Título del experimento | Validación operativa de la ruta de acceso stateless (JWT + RBAC + Revocación + Rotación de claves) bajo carga ligera y fallas de soporte |
 |------------------------|---------------------------|
-| Propósito del experimento | Medir la disponibilidad, latencia y resiliencia del microservicio de seguridad basado en JWT + RBAC bajo escenarios de carga, rotación de claves y fallas en la infraestructura de soporte (Redis para revocación). |
-| Hipótesis | La arquitectura de validación JWT + RBAC mantiene la seguridad y el rendimiento aún en escenarios adversos (carga, rotación de claves y fallas de Redis), garantizando disponibilidad ≥99.5%, latencia p95 < 8 ms y ausencia de accesos indebidos|
-| | ≤0.5% de errores espurios en rotación de claves. |
-| | 0 accesos indebidos con Redis caído (fallback efectivo). |
-| | p95 < 8 ms y p99 < 12 ms en el flujo de autorización completo (middleware + RBAC + revocación). |
-| | Logs de auditoría completos sin exponer secretos. |
+| Propósito del experimento | No validamos el estándar JWT. Validamos nuestra integración operativa (middleware, política de roles, revocación por jti, rotación de claves por kid, observabilidad) frente a atributos de calidad: disponibilidad, latencia y continuidad ante fallas (p. ej., Redis caído). |
+|Fuera de alcance | No se valida la criptografía de JWT como estándar. |
+|| No se evalúan amenazas L7 avanzadas (CSRF, SSRF, etc.). |
+|| No se prueba escalado horizontal ni caos de red (se deja como trabajo futuro). |
 | Recursos requeridos | Python + FastAPI, Uvicorn |
 |  | PyJWT (o equivalente) RS256, bcrypt |
 |  | Redis (para blacklist) o tabla SQL de respaldo |
@@ -49,9 +47,9 @@
 
 | Hipótesis de diseño                               |        Descripción                                                               |
 |------------------------------------|-------------------------------------------------------------------------------------------------|
-|Puntos de sensibilidad| **RBAC real por claims:** verificar que roles/permisos efectivamente queden en el payload o derivables, y que el guard por ruta consuma esos claims (matriz path → scopes/roles).            |
-| | **Observabilidad:** No elevar cardinalidad de métricas; medir métricas de latencia y errores sin exponer datos sensibles; usar IDs correlativos en lugar de claims.           |
-| | **Expiración/clock skew:** Tolerancia ±60 s en iat/exp.         |
+|Continuidad ante rotación:| con tráfico sostenido, la rotación de claves no interrumpe el servicio; errores espurios ≤ 0.5% durante la ventana de rotación. |
+| Resiliencia sin Redis | si Redis (blacklist) falla, el fallback SQLite evita accesos indebidos (=0) con tokens revocados.|
+| Desempeño del middleware | la validación (JWT + RBAC + revocación) cumple p95 ≤ 0.05 s y p99 ≤ 0.10 s |
 |Historia de arquitectura asociada | MED-220 — HU Seguridad: Acceso administrativo          |
 | | MED-198 — HU Seguridad: Validación de token en operaciones sensibles          |
 | | MED-197 — HU Seguridad: Emisión de token JWT          |
