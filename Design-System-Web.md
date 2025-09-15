@@ -2,21 +2,21 @@
 
 ## 🎨 Paleta de Colores
 - **Primario (Acciones principales):**
-  - Azul: `#1976d2` (botones principales, enlaces destacados).
+  - Azul: `4682b4` (botones principales).
 - **Secundario (Acciones alternativas):**
-  - Verde: `#2e7d32` (confirmaciones, “Guardar”).
-  - Amarillo: `#fbc02d` (advertencias, “Inactivar”).
-  - Rojo: `#d32f2f` (errores, “Eliminar”).
+  - Verde: `#00c951` (confirmaciones, stock disponible).
+  - Naranja: `#f54a00` (advertencias, stock en reservas).
+  - Rojo: `#e7000b` (errores, stock agotado).
 - **Neutros (fondo y texto):**
   - Blanco: `#ffffff` (fondo principal).
-  - Gris claro: `#f5f5f5` (tablas, secciones).
-  - Gris medio: `#9e9e9e` (texto secundario).
-  - Negro: `#212121` (texto principal).
+  - Gris claro: `#f3f4f6` (tablas, secciones).
+  - Gris medio: `#6a7282` (texto secundario).
+  - Negro: `#000000` (texto principal).
 
 ---
 
 ## 🖋 Tipografía
-- **Fuente base:** `Roboto, Arial, sans-serif`.
+- **Fuente base:** `Apple Color Emoji, Segoe UI Emoji`.
 - **Jerarquía de títulos:**
   - `h1`: 2rem – títulos principales.
   - `h2`: 1.5rem – títulos de sección.
@@ -67,9 +67,7 @@
 - **Layout:**
   - `Header` fijo arriba.
   - `Sidebar` o menú (según necesidades).
-  - `Footer` abajo.
 - **Accesibilidad:**
-  - Uso de `barraAccesibilidad.js`.
   - Texto alternativo en imágenes.
   - Contraste alto en botones importantes.
 
@@ -84,13 +82,7 @@
 ---
 
 ## 📊 Iconografía
-- Usar **Material Icons** (`@mui/icons-material` o `<span class="material-icons">`).
-- Estándares:
-  - PDF → `picture_as_pdf`.
-  - Editar → `edit`.
-  - Eliminar → `delete`.
-  - Inactivar → `block`.
-  - Guardar → `save`.
+- Usar **Icons** (`https://lucide.dev/icons/`).
 
 ---
 
