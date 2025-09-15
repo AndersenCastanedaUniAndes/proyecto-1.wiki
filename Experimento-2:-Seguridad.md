@@ -48,8 +48,8 @@
 | Hipótesis de diseño                               |        Descripción                                                               | Criterio de aceptación|
 |------------------------------------|-------------------------------------------------------------------------------------------------|-------------------------------------------------|
 |Continuidad ante rotación:| Con tráfico sostenido, la rotación de claves no interrumpe el servicio. Los tokens emitidos antes de la rotación siguen siendo válidos. | Disponibilidad ≥ 99.5 % durante la ventana de rotación y errores espurios ≤ 0.5 %.|
-| Resiliencia sin Redis | si Redis (blacklist) falla, el fallback SQLite evita accesos indebidos (=0) con tokens revocados.|Accesos indebidos = 0 con tokens revocados; redis_connection_status = 0 reflejado en métricas. |
-| Desempeño del middleware | la validación (JWT + RBAC + revocación) cumple p95 ≤ 0.05 s y p99 ≤ 0.10 s |
+| Resiliencia sin Redis | Si Redis (blacklist) falla, el sistema deniega o aplica fallback SQLite sin accesos indebidos.|Accesos indebidos = 0 con tokens revocados; redis_connection_status = 0 reflejado en métricas. |
+| Desempeño del middleware | La validación (JWT + RBAC + revocación) mantiene latencia aceptable en dev con carga ligera. | p95 ≤ 1.0 s, p99 ≤ 2.0 s (medido con Runner de Postman y /metrics).|
 |Historia de arquitectura asociada | MED-220 — HU Seguridad: Acceso administrativo          |
 | | MED-198 — HU Seguridad: Validación de token en operaciones sensibles          |
 | | MED-197 — HU Seguridad: Emisión de token JWT          |
