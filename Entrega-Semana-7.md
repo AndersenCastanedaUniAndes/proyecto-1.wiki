@@ -31,3 +31,8 @@
 
 - Video con evidencias (10 puntos) 
 
+
+| Asignación| Responsable | Fecha entrega |
+|-----------|-------------|---------------|
+|          | Middleware JWT + RBAC - pasos encadenados y desacoplados: Extracción → Decodificación/RS256(kid) → Revocación(jti) → Guard de rol/scope → Continuar. Cada eslabón falla temprano (401/403) sin tocar la lógica de negocio.          |
+
