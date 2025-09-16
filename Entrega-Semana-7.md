@@ -12,8 +12,8 @@
 
 ## Versión inicial del plan de trabajo Proyecto Final 2
 
-### Idea clara de lo que se va a realizar, Asignar historias de usuario
-### Primer spring de 2 semanas, segundo spring de 2 semanas y tercer spring de 3 semanas.
+- Idea clara de lo que se va a realizar, Asignar historias de usuario
+- Primer spring de 2 semanas, segundo spring de 2 semanas y tercer spring de 3 semanas.
  
 ## Plan de trabajo y tablero 
 
