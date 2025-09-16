@@ -2,11 +2,11 @@
 
 ## Versión final del prototipo
 
-### Terminar la navegación.
+- Terminar la navegación.
 
 ## Resultados finales de experimentación
 
-### La hipotesís se debe haber refutado o probado, pero en caso de ser refutada, se debe ajustar los diagramas. 
+- La hipotesís se debe haber refutado o probado, pero en caso de ser refutada, se debe ajustar los diagramas. 
 
 ## Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación
 
