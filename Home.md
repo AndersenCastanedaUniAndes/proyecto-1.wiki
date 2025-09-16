@@ -25,3 +25,4 @@
 
 [Semana 6](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Entrega-Semana-6)
 
+[Semana 7](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Entrega-Semana-7)
