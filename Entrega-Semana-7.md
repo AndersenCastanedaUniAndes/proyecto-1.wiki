@@ -32,7 +32,12 @@
 - Video con evidencias (10 puntos) 
 
 
-| Asignación| Responsable | Fecha entrega |
-|-----------|-------------|---------------|
-|          | Middleware JWT + RBAC - pasos encadenados y desacoplados: Extracción → Decodificación/RS256(kid) → Revocación(jti) → Guard de rol/scope → Continuar. Cada eslabón falla temprano (401/403) sin tocar la lógica de negocio.          |
+| Asignación                    | Responsable | Revisor              | Fecha entrega |
+|-------------------------------|-------------|----------------------|---------------|
+|Terminar la navegación Web     | Andersen    | Publio - Margarita   |  Viernes 7 pm |
+|Terminar la navegación Movil   | Margarita   | Andersen - Publio    |  Viernes 7 pm |
+|Modelos de arquitectura        | Publio      | Andersen - Margarita |  Viernes 7 pm |
+|Versión inicial plan de trabajo| Publio      | Andersen - Margarita |  Viernes 7 pm |
+|Experimento 1                  | Andersen    | Publio - Margarita   |  Viernes 7 pm |
+|Experimento 2                  | Margarita   | Andersen - Publio    |  Viernes 7 pm |
 
