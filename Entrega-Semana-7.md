@@ -2,11 +2,11 @@
 
 ## Versión final del prototipo
 
-- Terminar la navegación.
 - Versión web que incluye navegación a la funcionalidad definida (10 puntos)
    - https://www.figma.com/make/r2WNbHQ5oZVt5sUhx6bUcL/MediSupply--Movil-?node-id=0-1&p=f&fullscreen=1
 
 - Versión móvil que incluye navegación sobre la funcionalidad definida (10 puntos)
+   - https://www.figma.com/make/r2WNbHQ5oZVt5sUhx6bUcL/MediSupply--Movil-?node-id=0-1&p=f&fullscreen=1
 
 ## Resultados finales de experimentación
 
@@ -34,12 +34,12 @@
 - Video con evidencias (10 puntos) 
 
 
-| Asignación                    | Responsable | Revisor              | Fecha entrega |
-|-------------------------------|-------------|----------------------|---------------|
-|Terminar la navegación Web     | Andersen    | Publio - Margarita   |  Viernes 7 pm | 
-|Terminar la navegación Movil   | Margarita   | Andersen - Publio    |  Viernes 7 pm |
-|Modelos de arquitectura        | Publio      | Andersen - Margarita |  Viernes 7 pm |
-|Versión inicial plan de trabajo| Publio      | Andersen - Margarita |  Viernes 7 pm |
-|Experimento 1                  | Andersen    | Publio - Margarita   |  Viernes 7 pm |
-|Experimento 2                  | Margarita   | Andersen - Publio    |  Viernes 7 pm |
+| Asignación                    | Responsable | Revisor              | Fecha entrega | Puntos |
+|-------------------------------|-------------|----------------------|---------------|--------|
+|Terminar la navegación Web     | Andersen    | Publio - Margarita   |  Viernes 7 pm |  10    | 
+|Terminar la navegación Movil   | Margarita   | Andersen - Publio    |  Viernes 7 pm |        |
+|Modelos de arquitectura        | Publio      | Andersen - Margarita |  Viernes 7 pm |        |
+|Versión inicial plan de trabajo| Publio      | Andersen - Margarita |  Viernes 7 pm |        |
+|Experimento 1                  | Andersen    | Publio - Margarita   |  Viernes 7 pm |        |
+|Experimento 2                  | Margarita   | Andersen - Publio    |  Viernes 7 pm |        |
 
