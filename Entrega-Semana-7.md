@@ -3,7 +3,7 @@
 ## Versión final del prototipo
 
 - Versión web que incluye navegación a la funcionalidad definida (10 puntos)
-   - https://www.figma.com/make/r2WNbHQ5oZVt5sUhx6bUcL/MediSupply--Movil-?node-id=0-1&p=f&fullscreen=1
+   - https://www.figma.com/make/NgcXkFFVN2eZMDDUZ1Qsrl/MediSupply--Web-?node-id=0-1&p=f&t=gPlClahbz2WtVhDR-0&fullscreen=1
 
 - Versión móvil que incluye navegación sobre la funcionalidad definida (10 puntos)
    - https://www.figma.com/make/r2WNbHQ5oZVt5sUhx6bUcL/MediSupply--Movil-?node-id=0-1&p=f&fullscreen=1
