@@ -111,6 +111,11 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
 <hr>
 <br>
 
+## Tecnologías a Utilizar
+
+<img width="571" height="804" alt="DependenciasYTecnologias" src="https://github.com/user-attachments/assets/b520d16e-0944-4df7-b8d2-a08916721ed8" />
+
+
 ## Herramientas de Pruebas
 - Frameworks para Pruebas:
     - Cypress: Para pruebas end-to-end en aplicaciones web.
@@ -126,8 +131,6 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
 <br>
 
 ## Entorno de Desarrollo
-
-<img width="571" height="804" alt="DependenciasYTecnologias" src="https://github.com/user-attachments/assets/b520d16e-0944-4df7-b8d2-a08916721ed8" />
 
 - Lenguajes de Programación:
     - Python: Para el desarrollo del backend.
