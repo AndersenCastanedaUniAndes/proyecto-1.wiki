@@ -54,6 +54,10 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
 <hr>
 <br>
 
+### Diagrama de clases
+
+[Diagramas de clase](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Diagramas-de-clase)
+
 ## Contexto de la estrategia de pruebas
 
 ### Objetivos
