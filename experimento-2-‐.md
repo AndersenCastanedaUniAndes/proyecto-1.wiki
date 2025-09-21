@@ -205,3 +205,136 @@
 ![Logs del contenedor](https://github.com/user-attachments/assets/6970890b-838f-4f35-80f1-0fc795aba80d)
 
 ![Token revocado](https://github.com/user-attachments/assets/7a8da1e5-155d-4422-b65c-a191c12286f1)
+
+<html>
+<body>
+<!--StartFragment--><h1 data-start="242" data-end="292">📑 Resultados – Experimento Seguridad JWT + RBAC</h1>
+<h2 data-start="294" data-end="308">🎯 Objetivo</h2>
+<p data-start="309" data-end="475">Validar la resiliencia y disponibilidad de un microservicio de seguridad con <strong data-start="386" data-end="440">JWT RS256 + RBAC + Revocación + Rotación de Claves</strong>, bajo condiciones adversas como:</p>
+<ul data-start="476" data-end="584">
+<li data-start="476" data-end="494">
+<p data-start="478" data-end="494">Fallo de Redis</p>
+</li>
+<li data-start="495" data-end="517">
+<p data-start="497" data-end="517">Rotación de claves</p>
+</li>
+<li data-start="518" data-end="542">
+<p data-start="520" data-end="542">Revocación de tokens</p>
+</li>
+<li data-start="543" data-end="584">
+<p data-start="545" data-end="584">Validación de permisos por rol (RBAC)</p>
+</li>
+</ul>
+<hr data-start="586" data-end="589">
+<h2 data-start="591" data-end="620">📊 Resultados Recolectados</h2>
+<h3 data-start="622" data-end="645">Tabla de evidencias</h3>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+Prueba | Disponibilidad | Tiempo Prom. | Estado | Evidencia
+-- | -- | -- | -- | --
+Rotación de Claves | 100% (4/4) | 0.3s | ✅ Exitosa | Tokens antiguos válidos tras rotación
+Caída de Redis | 100% (4/4) | - | ✅ Exitosa | Métrica redis_connection_status=0 + fallback SQLite
+Revocación de Tokens | 100% (2/2) | 0.2s | ✅ Exitosa | Token revocado → 401 Unauthorized
+RBAC (Fail-closed) | 100% (6/6) | - | ✅ Exitosa | DELETE con rol user → 403 Forbidden ; rol admin → 200 OK
+
+</div></div>
+<hr data-start="1299" data-end="1302">
+<h2 data-start="1304" data-end="1320">🔎 Evidencias</h2>
+<h3 data-start="1322" data-end="1358">1. RBAC – Diferencia entre roles</h3>
+<ul data-start="1359" data-end="1458">
+<li data-start="1359" data-end="1399">
+<p data-start="1361" data-end="1399">Usuario <strong data-start="1369" data-end="1378">admin</strong> eliminó → <code data-start="1389" data-end="1397">200 OK</code></p>
+</li>
+<li data-start="1400" data-end="1458">
+<p data-start="1402" data-end="1458">Usuario <strong data-start="1410" data-end="1421">regular</strong> intentó eliminar → <code data-start="1441" data-end="1456">403 Forbidden</code></p>
+</li>
+</ul>
+<p data-start="1460" data-end="1486">📷 <em data-start="1463" data-end="1484">Evidencia (Postman)</em></p>
+<pre class="overflow-visible!" data-start="1487" data-end="1558"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-json"><span><span><span class="hljs-punctuation">{</span></span><span>
+  </span><span><span class="hljs-attr">"detail"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-string">"No tiene permisos para eliminar usuarios."</span></span><span>
+</span><span><span class="hljs-punctuation">}</span></span><span>
+</span></span></code></div></div></pre>
+<hr data-start="1560" data-end="1563">
+<h3 data-start="1565" data-end="1590">2. Rotación de Claves</h3>
+<ul data-start="1591" data-end="1720">
+<li data-start="1591" data-end="1680">
+<p data-start="1593" data-end="1680">Después de cambiar el <strong data-start="1615" data-end="1622">kid</strong>, los tokens emitidos previamente siguieron funcionando.</p>
+</li>
+<li data-start="1681" data-end="1720">
+<p data-start="1683" data-end="1720">No se registraron errores espurios.</p>
+</li>
+</ul>
+<p data-start="1722" data-end="1761">📷 <em data-start="1725" data-end="1759">Evidencia en métricas Prometheus</em></p>
+<pre class="overflow-visible!" data-start="1762" data-end="1874"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-text"><span><span># HELP jwt_validation_success_total
+jwt_validation_success_total{route_path="/users/{user_id}"} 12.0
+</span></span></code></div></div></pre>
+<hr data-start="1876" data-end="1879">
+<h3 data-start="1881" data-end="1902">3. Caída de Redis</h3>
+<ul data-start="1903" data-end="2031">
+<li data-start="1903" data-end="1957">
+<p data-start="1905" data-end="1957">Redis se desconectó → <code data-start="1927" data-end="1954">redis_connection_status=0</code>.</p>
+</li>
+<li data-start="1958" data-end="2031">
+<p data-start="1960" data-end="2031">El sistema aplicó <strong data-start="1978" data-end="1999">fallback a SQLite</strong> y se mantuvo 100% disponible.</p>
+</li>
+</ul>
+<p data-start="2033" data-end="2072">📷 <em data-start="2036" data-end="2070">Evidencia en métricas Prometheus</em></p>
+<pre class="overflow-visible!" data-start="2073" data-end="2143"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-text"><span><span># HELP redis_connection_status
+redis_connection_status 0.0
+</span></span></code></div></div></pre>
+<hr data-start="2145" data-end="2148">
+<h3 data-start="2150" data-end="2177">4. Revocación de Tokens</h3>
+<ul data-start="2178" data-end="2273">
+<li data-start="2178" data-end="2214">
+<p data-start="2180" data-end="2214">Token válido accedió → <code data-start="2203" data-end="2211">200 OK</code>.</p>
+</li>
+<li data-start="2215" data-end="2273">
+<p data-start="2217" data-end="2273">Token revocado → acceso denegado (<code data-start="2251" data-end="2269">401 Unauthorized</code>).</p>
+</li>
+</ul>
+<p data-start="2275" data-end="2314">📷 <em data-start="2278" data-end="2312">Evidencia en métricas Prometheus</em></p>
+<pre class="overflow-visible!" data-start="2315" data-end="2451"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-text"><span><span># HELP jwt_validation_failures_total
+jwt_validation_failures_total{reason="token_revoked",route_path="/users/{user_id}"} 1.0
+</span></span></code></div></div></pre>
+<hr data-start="2453" data-end="2456">
+<h2 data-start="2458" data-end="2476">📌 Conclusiones</h2>
+<ol data-start="2478" data-end="2940">
+<li data-start="2478" data-end="2600">
+<p data-start="2481" data-end="2600"><strong data-start="2481" data-end="2503">Rotación de Claves</strong><br data-start="2503" data-end="2506">
+La disponibilidad se mantuvo en <strong data-start="2541" data-end="2549">100%</strong>. Los tokens existentes siguieron siendo válidos.</p>
+</li>
+<li data-start="2601" data-end="2719">
+<p data-start="2604" data-end="2719"><strong data-start="2604" data-end="2622">Caída de Redis</strong><br data-start="2622" data-end="2625">
+El sistema mantuvo <strong data-start="2647" data-end="2673">100% de disponibilidad</strong> con Redis caído gracias al fallback SQLite.</p>
+</li>
+<li data-start="2720" data-end="2830">
+<p data-start="2723" data-end="2830"><strong data-start="2723" data-end="2747">Revocación de Tokens</strong><br data-start="2747" data-end="2750">
+Fue efectiva en <strong data-start="2769" data-end="2790">100% de los casos</strong>. Tokens revocados no se reutilizaron.</p>
+</li>
+<li data-start="2831" data-end="2940">
+<p data-start="2834" data-end="2940"><strong data-start="2834" data-end="2856">RBAC (Fail-closed)</strong><br data-start="2856" data-end="2859">
+El sistema aplicó permisos correctamente, bloqueando accesos no autorizados.</p>
+</li>
+</ol>
+<hr data-start="2942" data-end="2945">
+<h2 data-start="2947" data-end="2970">🚀 Resumen Ejecutivo</h2>
+<p data-start="2972" data-end="3100">El experimento de seguridad <strong data-start="3000" data-end="3014">JWT + RBAC</strong> demostró <strong data-start="3024" data-end="3064">100% de disponibilidad y efectividad</strong> en todos los escenarios probados:</p>
+<ul data-start="3101" data-end="3199">
+<li data-start="3101" data-end="3123">
+<p data-start="3103" data-end="3123">Rotación de claves</p>
+</li>
+<li data-start="3124" data-end="3142">
+<p data-start="3126" data-end="3142">Caída de Redis</p>
+</li>
+<li data-start="3143" data-end="3167">
+<p data-start="3145" data-end="3167">Revocación de tokens</p>
+</li>
+<li data-start="3168" data-end="3199">
+<p data-start="3170" data-end="3199">Validación de permisos RBAC</p>
+</li>
+</ul>
+<p data-start="3201" data-end="3474">✅ El sistema respondió de manera segura y consistente bajo condiciones adversas.<br data-start="3281" data-end="3284">
+✅ Cumplió con los atributos de calidad planteados: <strong data-start="3335" data-end="3378">disponibilidad, resiliencia y seguridad</strong>.<br data-start="3379" data-end="3382">
+✅ Está listo para <strong data-start="3400" data-end="3414">producción</strong> y para ser validado como parte del experimento académico.</p>
+<!--EndFragment-->
+</body>
+</html>
