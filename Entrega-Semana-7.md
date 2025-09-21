@@ -11,6 +11,7 @@
 ## Resultados finales de experimentación
 
 - La hipotesís se debe haber refutado o probado, pero en caso de ser refutada, se debe ajustar los diagramas. 
+- https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/experimento-2-%E2%80%90
 - Evidencias de la experimentación. (10 puntos)
 - Análisis de resultados indicando si se cumplieron o no las hipótesis de diseño  (10 puntos)
 
