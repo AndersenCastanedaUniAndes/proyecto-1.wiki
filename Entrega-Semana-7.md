@@ -26,13 +26,28 @@
 - Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto Final 2 (10 puntos)
 - Versión inicial del detalle de historias de usuario (funcional y arquitectura) refinadas para el Sprint 1 del Proyecto II 
  
-## Plan de trabajo y tablero 
+## Plan de trabajo 
 
 - [Plan de trabajo](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Plan-de-trabajo)
-- Plan de trabajo y tablero semanal
+
+## Tablero de trabajo Semanal
+- [Seguimiendo del proyecto](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
+
+<br>
+
+## Historias de Usuario Detalladas
+- [Enlace al Backlog en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MED/board?filter=type%20%3D%20%22Historia%22%20AND%20status%20%3D%20%22Historias%20Seleccionadas%22&groupBy=priority)
+
+<br>
+
+### Design System Aplicacion Web 
+
+- [Design System](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Design-System-Web)
+
+<br>
 
 ## Video con evidencias
-[Enlace a VoiceThread](https://voicethread.com/myvoice/thread/31637591)
+- [Enlace a VoiceThread](https://voicethread.com/myvoice/thread/31637591)
 
 
 
