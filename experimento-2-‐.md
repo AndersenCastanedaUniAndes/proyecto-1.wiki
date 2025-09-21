@@ -206,15 +206,11 @@
 
 ![Token revocado](https://github.com/user-attachments/assets/7a8da1e5-155d-4422-b65c-a191c12286f1)
 
-<html>
-<body>
-<!--StartFragment--><h1 data-start="242" data-end="292">📑 Resultados – Experimento Seguridad JWT + RBAC</h1>
-<h2 data-start="294" data-end="308">🎯 Objetivo</h2>
-<p data-start="309" data-end="475">Validar la resiliencia y disponibilidad de un microservicio de seguridad con <strong data-start="386" data-end="440">JWT RS256 + RBAC + Revocación + Rotación de Claves</strong>, bajo condiciones adversas como:</p>
-<ul data-start="476" data-end="584">
-<li data-start="476" data-end="494">
-<p data-start="478" data-end="494">Fallo de Redis</p>
-</li>
+📑 Resultados – Experimento Seguridad JWT + RBAC
+🎯 Objetivo
+Validar la resiliencia y disponibilidad de un microservicio de seguridad con JWT RS256 + RBAC + Revocación + Rotación de Claves, bajo condiciones adversas como:
+
+Fallo de Redis
 <li data-start="495" data-end="517">
 <p data-start="497" data-end="517">Rotación de claves</p>
 </li>
