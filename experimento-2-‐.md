@@ -206,25 +206,18 @@
 
 ![Token revocado](https://github.com/user-attachments/assets/7a8da1e5-155d-4422-b65c-a191c12286f1)
 
-📑 Resultados – Experimento Seguridad JWT + RBAC
-🎯 Objetivo
-Validar la resiliencia y disponibilidad de un microservicio de seguridad con JWT RS256 + RBAC + Revocación + Rotación de Claves, bajo condiciones adversas como:
+# 📑 Resultados – Experimento Seguridad JWT + RBAC
+## 🎯 Objetivo
+### Validar la resiliencia y disponibilidad de un microservicio de seguridad con JWT RS256 + RBAC + Revocación + Rotación de Claves, bajo condiciones adversas como:
 
-Fallo de Redis
-<li data-start="495" data-end="517">
-<p data-start="497" data-end="517">Rotación de claves</p>
-</li>
-<li data-start="518" data-end="542">
-<p data-start="520" data-end="542">Revocación de tokens</p>
-</li>
-<li data-start="543" data-end="584">
-<p data-start="545" data-end="584">Validación de permisos por rol (RBAC)</p>
-</li>
-</ul>
-<hr data-start="586" data-end="589">
-<h2 data-start="591" data-end="620">📊 Resultados Recolectados</h2>
-<h3 data-start="622" data-end="645">Tabla de evidencias</h3>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+- Fallo de Redis
+- Rotación de claves
+- Revocación de tokens
+- Validación de permisos por rol (RBAC)
+
+## 📊 Resultados Recolectados</h2>
+### Tabla de evidencias
+
 Prueba | Disponibilidad | Tiempo Prom. | Estado | Evidencia
 -- | -- | -- | -- | --
 Rotación de Claves | 100% (4/4) | 0.3s | ✅ Exitosa | Tokens antiguos válidos tras rotación
