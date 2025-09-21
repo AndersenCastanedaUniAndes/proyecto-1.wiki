@@ -46,6 +46,10 @@
 
 <br>
 
+### Plan de pruebas
+
+- [Plan de pruebas](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Plan-de-pruebas)
+
 ## Video con evidencias
 - [Enlace a VoiceThread](https://voicethread.com/myvoice/thread/31637591)
 
