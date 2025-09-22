@@ -452,7 +452,71 @@ El sistema aplicó permisos correctamente, bloqueando accesos no autorizados.</p
  
 ## Plan de trabajo 
 
-- [Plan de trabajo](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Plan-de-trabajo)
+# Plan de Proyecto  – MediSupply
+
+## Datos de capacidad
+- **Equipo:** 3 desarrolladores × 12h/semana = **36h/semana**
+- **Velocidad del equipo:** ~15 puntos de historia / semana
+- **Total HU estimadas:** 96 HUs
+- **Inicio:** 1 octubre 2025
+- **Fin:** 30 noviembre 2025
+
+---
+
+## Cronograma por Sprint
+
+### Sprint 0 (1–7 oct 2025) – 1 semana – Capacidad: 15 pts
+**Objetivo:** Preparación de infraestructura.
+- Configuración de ambientes en **GCP** (dev, test).
+- Creación de **pipelines CI/CD**.
+- Ajustes de seguridad en la nube.
+- Refinamiento de Infraestructura y temas técnicos.
+
+---
+
+### Sprint 1 (8–21 oct 2025) – 2 semanas – Capacidad: ~35 pts
+**Objetivo:** Funcionalidades críticas (Highest).
+- HU Highest:
+  - MED-54, MED-61, MED-66, MED-67, MED-90, MED-142, MED-176, MED-177, MED-188.
+- Backend crítico de inventario, logística y pedidos.
+- Integración inicial con frontend web.
+- Módulo móvil Vendedor: clientes y pedidos básicos.
+- Pruebas unitarias e integración inicial.
+
+---
+
+### Sprint 2 (22 oct–6 nov 2025) – 2 semanas – Capacidad: ~35 pts
+**Objetivo:** Funcionalidades High.
+- HU High:
+  - MED-197, MED-204, MED-205, MED-56, MED-64, MED-65, MED-132, MED-143.
+- Módulos Web: **Proveedores, Productos, Vendedores, Planes de venta, Reportes**.
+- Módulo móvil Cliente: pedidos y entregas.
+- Optimización de pipelines CI/CD.
+- Despliegue en ambiente de pruebas (GCP).
+
+---
+
+### Sprint 3 (7–25 nov 2025) – 3 semanas – Capacidad: ~50 pts
+**Objetivo:** Estabilización + valor agregado.
+- HU High:
+- MED-179, MED-180, MED-181, MED-190, MED-195, MED-92, MED-94, MED-63, MED-116, 
+- HU Medium seleccionadas de mayor impacto (ej. informes, consultas adicionales, mejoras móviles).
+- Pruebas funcionales, de rendimiento y carga.
+- Seguridad, trazabilidad y monitoreo.
+- Documentación técnica y de usuario.
+- Preparación y entrega de demo final.
+
+---
+
+## Resumen de entregables por sprint
+
+| Sprint   | Fechas             | Capacidad (pts) | HU incluidas | Otros entregables |
+|----------|-------------------|-----------------|--------------|-------------------|
+| Sprint 0 | 1–7 oct 2025      | ~15             | No aplica    | Pipelines, GCP, ambientes |
+| Sprint 1 | 8–21 oct 2025     | ~35            | Highest      | Backend crítico, móvil vendedor básico |
+| Sprint 2 | 22 oct–6 nov 2025 | ~35           | High         | Web: proveedores, productos, reportes; móvil cliente |
+| Sprint 3 | 7–25 nov 2025     | ~50           | Medium       | Estabilización, pruebas, documentación, demo final |
+
 
 ## Tablero de trabajo Semanal
 - [Seguimiendo del proyecto](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
@@ -477,14 +541,4 @@ El sistema aplicó permisos correctamente, bloqueando accesos no autorizados.</p
 ## Video con evidencias
 - [Enlace a VoiceThread](https://voicethread.com/myvoice/thread/31637591)
 
-
-
-| Asignación                    | Responsable | Revisor              | Fecha entrega | Puntos |
-|-------------------------------|-------------|----------------------|---------------|--------|
-|Terminar la navegación Web     | Andersen    | Publio - Margarita   |  Viernes 7 pm |  10    | 
-|Terminar la navegación Movil   | Margarita   | Andersen - Publio    |  Viernes 7 pm |        |
-|Modelos de arquitectura        | Publio      | Andersen - Margarita |  Viernes 7 pm |        |
-|Versión inicial plan de trabajo| Publio      | Andersen - Margarita |  Viernes 7 pm |        |
-|Experimento 1                  | Andersen    | Publio - Margarita   |  Viernes 7 pm |        |
-|Experimento 2                  | Margarita   | Andersen - Publio    |  Viernes 7 pm |        |
 
