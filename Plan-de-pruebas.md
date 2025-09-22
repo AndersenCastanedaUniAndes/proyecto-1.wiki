@@ -28,7 +28,7 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
     - Validación de cadena de frío.
 
 - Ventas:
-    - Creación y seguimiento de pedidos.
+    - Creación y consulta de estados de pedidos.
     - Recomendaciones de productos basadas en datos históricos.
     - Gestión de clientes institucionales.
 
