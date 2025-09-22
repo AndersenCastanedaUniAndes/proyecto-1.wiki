@@ -106,6 +106,7 @@ Usar tabla única con UnitOfWork, sin cola de mensajes para evitar latencia de p
 Para la carga de trabajo esperada de 400r/m en picos durante eventos sanitarios durante 1 hora, el componente de inventario pasa la prueba de disponibilidad en ambas versiones y se valida la hipótesis:
 - Event Driven + CQRS + UnitOfWork
 - CQRS + Tabla única
+- Se mantiene el diseño inicial.
 
 <hr>
 <br>
