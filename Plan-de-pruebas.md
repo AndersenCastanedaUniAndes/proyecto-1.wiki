@@ -15,7 +15,7 @@ Actualmente, MediSupply enfrenta retos importantes en la administración de su c
 - Compras:
     - Registro de proveedores y productos.
     - Optimización de compras mediante algoritmos.
-    - Gestión de certificaciones sanitarias y condiciones tributarias.
+    - Gestión de certificaciones sanitarias.
 
 - Inventarios:
     - Consulta en tiempo real de inventario.
