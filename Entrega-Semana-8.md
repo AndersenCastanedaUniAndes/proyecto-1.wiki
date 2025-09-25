@@ -36,6 +36,8 @@ Se incluye la guía de usuario
 
 * Estamos convencidos de que el éxito del próximo semestre dependerá en gran medida de nuestra capacidad para trabajar en equipo, apoyándonos mutuamente y aprovechando las fortalezas individuales de cada integrante. La complementariedad de habilidades es nuestra mayor ventaja, y al unir esfuerzos podremos superar los retos y cumplir con las metas propuestas de manera más sólida y efectiva.
 
+* La resiliencia y el enfoque en el propósito común fueron claves para afrontar la desintegración inicial del equipo. Aunque tomar decisiones difíciles representó un reto complejo, priorizar el avance permitió superar la situación y convertirla en una oportunidad de crecimiento y éxito
+
 * Finalmente, identificamos que la semana de receso se debe aprovecharse para adelantar tareas operativas que consumen tiempo y son indispensables para mantener la cadencia del proyecto. En particular, el aprovisionamiento de infraestructura y la configuración de los pipelines de integración y despliegue deben quedar listos para no retrasar las entregas.
 
 
