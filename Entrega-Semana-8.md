@@ -40,6 +40,10 @@ Se incluye la guía de usuario
 
 * Finalmente, identificamos que la semana de receso se debe aprovecharse para adelantar tareas operativas que consumen tiempo y son indispensables para mantener la cadencia del proyecto. En particular, el aprovisionamiento de infraestructura y la configuración de los pipelines de integración y despliegue deben quedar listos para no retrasar las entregas.
 
+## Video retrospectiva
+
+[Retrospectiva](https://voicethread.com/myvoice/thread/31689237.)
+
 
 ## Plan de trabajo y tablero
 - [Seguimiento del proyecto](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
@@ -52,6 +56,7 @@ Se incluye la guía de usuario
 <br>
 
 ### Plan de pruebas
+
 
 - [Plan de pruebas](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Plan-de-pruebas)
 
