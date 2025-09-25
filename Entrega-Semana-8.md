@@ -1,8 +1,8 @@
 ## Plan de trabajo
 
-Documento final de arquitectura Proyecto I (20 puntos) 
+Documento final de arquitectura Proyecto I 
 
-## Historias de usuario detalladas del Sprint 1 del Proyecto 2 (20 puntos) 
+## Historias de usuario detalladas del Sprint 1 del Proyecto 2 
 
 
 
@@ -16,14 +16,14 @@ Documento final de arquitectura Proyecto I (20 puntos)
 - [Figma Versión Mobil](https://www.figma.com/make/r2WNbHQ5oZVt5sUhx6bUcL/MediSupply--Movil-?node-id=0-1&p=f&fullscreen=1)
 
 
-Se incluye la documentación técnica (5 puntos) 
+Se incluye la documentación técnica 
 
-Se incluye la guía de usuario (5 puntos) 
+Se incluye la guía de usuario 
 
-Documento de lecciones aprendidas Proyecto I (10 puntos) 
+Documento de lecciones aprendidas Proyecto I 
 
 ## Plan de trabajo y tablero
-- [Seguimiendo del proyecto](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
+- [Seguimiento del proyecto](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
 
 <br>
 
