@@ -11,7 +11,7 @@ Historias de usuario detalladas: <br>
 
 HU Highest:
 
-[MED-54](https://uniandes-team-2025.atlassian.net/browse/MED-54), [MED-61](https://uniandes-team-2025.atlassian.net/browse/MED-61), [MED-66](https://uniandes-team-2025.atlassian.net/browse/MED-66), [MED-54](https://uniandes-team-2025.atlassian.net/browse/MED-67), [MED-90](https://uniandes-team-2025.atlassian.net/browse/MED-90), [MED-142](https://uniandes-team-2025.atlassian.net/browse/MED-142), [MED-176](https://uniandes-team-2025.atlassian.net/browse/MED-176), [MED-177](https://uniandes-team-2025.atlassian.net/browse/MED-177), [MED-188](https://uniandes-team-2025.atlassian.net/browse/MED-188).
+[MED-54](https://uniandes-team-2025.atlassian.net/browse/MED-54), [MED-61](https://uniandes-team-2025.atlassian.net/browse/MED-61), [MED-66](https://uniandes-team-2025.atlassian.net/browse/MED-66), [MED-67](https://uniandes-team-2025.atlassian.net/browse/MED-67), [MED-90](https://uniandes-team-2025.atlassian.net/browse/MED-90), [MED-142](https://uniandes-team-2025.atlassian.net/browse/MED-142), [MED-176](https://uniandes-team-2025.atlassian.net/browse/MED-176), [MED-177](https://uniandes-team-2025.atlassian.net/browse/MED-177), [MED-188](https://uniandes-team-2025.atlassian.net/browse/MED-188).
 
 
 
