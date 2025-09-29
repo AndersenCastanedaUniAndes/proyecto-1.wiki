@@ -442,7 +442,29 @@ El sistema aplicó permisos correctamente, bloqueando accesos no autorizados.</p
 
 ## Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación
 
-- Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación (20 puntos)
+## Diagrama de Contexto
+![MediSupply - Diagrama de contexto](https://github.com/user-attachments/assets/3125d5da-e486-4816-bb59-e23d9b6ebf87)
+
+## Diagrama de Arquitectura
+![Diagrama de Arquitectura](https://github.com/user-attachments/assets/8d4f315c-54ae-4769-a4ca-7bd7fd134762)
+
+![MediSupply - Vista Funcional Inventario](https://github.com/user-attachments/assets/3d1d904b-e22a-4d64-96bc-4bd6eae58e8b)
+
+![Pedidos](https://github.com/user-attachments/assets/f4f01e14-fc3e-425d-a080-9890dfc88837)
+
+![Ventas](https://github.com/user-attachments/assets/1e46db2a-80d1-4033-8afa-5f1b994a88ec)
+
+![Envíos](https://github.com/user-attachments/assets/30d464d8-a9e8-4a44-9374-de5c6a750260)
+
+## Vista despliegue
+![WBS MediSupply - Despliegue](https://github.com/user-attachments/assets/e967c85f-f971-42b2-b972-6e3048cc2894)
+
+
+## Modelo de Datos
+![Modelo Datos](https://github.com/user-attachments/assets/6c5c1ee8-ae62-44cc-b14a-a079e4874a4b)
+
+<hr>
+<br>
 
 ## Versión inicial del plan de trabajo Proyecto Final 2
 
