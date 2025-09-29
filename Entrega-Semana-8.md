@@ -232,15 +232,6 @@ HU Highest:
 
 <br>
 
-## Historias de Usuario Detalladas
-- [Enlace al Backlog en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MED/board?filter=type%20%3D%20%22Historia%22%20AND%20status%20%3D%20%22Historias%20Seleccionadas%22&groupBy=priority)
-
-<br>
-
-### Plan de pruebas
-
-- [Plan de pruebas](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Plan-de-pruebas)
-
 ## Video con evidencias
 - [Enlace a VoiceThread]()
 
