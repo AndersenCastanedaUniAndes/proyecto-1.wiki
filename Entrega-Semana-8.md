@@ -42,7 +42,7 @@ El desarrollo completo de la solución se estima en 16 semanas, divididas en fas
 
 - Equipo estimado:
     - 1 Arquitecto
-    - 4 Desarrolladores Backend
+    - 3 Desarrolladores Backend
     - 2 Frontend
     - 2 Mobile,
     - 2 QA
