@@ -69,6 +69,5 @@ El desarrollo completo de la solución se estima en 16 semanas, divididas en fas
 ## Vista despliegue
 ![WBS MediSupply - Despliegue](https://github.com/user-attachments/assets/e967c85f-f971-42b2-b972-6e3048cc2894)
 
-
 ## Modelo de Datos
 ![Modelo Datos](https://github.com/user-attachments/assets/6c5c1ee8-ae62-44cc-b14a-a079e4874a4b)
