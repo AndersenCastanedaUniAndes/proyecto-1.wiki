@@ -233,7 +233,7 @@ HU Highest:
 <br>
 
 ## Video con evidencias
-- [Enlace a VoiceThread]()
+- [Enlace a VoiceThread](https://voicethread.com/myvoice/thread/31700922)
 
 
 
