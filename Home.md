@@ -10,7 +10,7 @@
 ### Tutor asignado
 |Nombre|Correo|
 |--|--|
-|Germán González Montero | g.gonzalez10@uniandes.edu.co|
+|Francisco Javier Gómez Suanca | f.gomezs@uniandes.edu.co|
 
 ## Entregables
 [Semana 1](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Entrega-Semana-1)
