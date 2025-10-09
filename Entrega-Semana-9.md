@@ -15,7 +15,7 @@
 ## Flujo de trabajo y estrategia de versionamiento (10 puntos)
 Como flujo de trabajo usamos GitFlow, con las ramas:
 ```
-- main
+- master
    |___develop
          |______featureX
          |______featureY
