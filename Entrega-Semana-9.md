@@ -1,18 +1,18 @@
-# Configuración del ambiente de trabajo DevOps (55 puntos) 
+# Configuración del ambiente de trabajo DevOps
+
+## Parametrización de integración continua / despliegue continuo
+[Github Actions](https://github.com/AndersenCastanedaUniAndes/proyecto-1/actions)
+
+## Sprint Backlog y asignación por integrante
+[Enlace al tablero del sprint](https://uniandes-team-2025.atlassian.net/jira/software/projects/MS/boards/100/backlog)
 
 
-## Parametrización de integración continua / despliegue continuo (10 puntos)
-[Enlaces a Github actions yml]
-
-## Sprint Backlog y asignación por integrante (10 puntos) 
-[Enlace al tablero](https://uniandes-team-2025.atlassian.net/jira/software/projects/MS/boards/100/backlog)
-
-## Commits / pullrequest (15 puntos)
+## Commits / Pull Request
 [Commits](https://github.com/AndersenCastanedaUniAndes/proyecto-1/graphs/commit-activity)
 
 [PR](https://github.com/AndersenCastanedaUniAndes/proyecto-1/pulls?q=is%3Apr+is%3Aopen%26%26closed+)
 
-## Flujo de trabajo y estrategia de versionamiento (10 puntos)
+## Flujo de trabajo y estrategia de versionamiento 
 
 ### Flujo de Trabajo GitFlow:
 
@@ -20,11 +20,8 @@
 |------|-------------|-----|
 | master | Esta es la rama de producción. Contiene versiones estables, releases y listas para ser lanzadas de la aplicación móvil. | Solo se hace merge en esta rama de las funcionalidades completas después de haber sido probadas y revisadas. Cada commit en esta rama debe corresponder a una nueva versión de la aplicación que se puede liberar al público. Se recomienda proteger esta rama para evitar cambios accidentales. Esto puede incluir requerir revisiones de código antes de realizar merges. |
 | develop | Esta rama es la cola de integración y desarrollo. Aquí se integran todas las funcionalidades en desarrollo y se preparan para su lanzamiento en la próxima versión. | Todas las ramas de características (feature/{ID_TAREA}) se mergean en esta rama una vez que están completas y probadas. Se realizan pruebas de integración en esta rama para asegurar que las nuevas funcionalidades funcionan bien juntas. Se debe mantener esta rama actualizada y las características deben ser fusionadas frecuentemente para evitar conflictos.|
-| feature/{ID_TAREA} | Estas son las ramas de características específicas. Cada nueva funcionalidad o tarea se desarrolla en su propia rama, nombrada con el prefijo feature/ seguido de un identificador de tarea. | Una vez que la funcionalidad esté completa, se realiza un pull request (PR) hacia la rama dev para su revisión e integración. Es importante mantener estas ramas actualizadas con dev para evitar conflictos antes de fusionar.|
+| feature/{nombre-del-feature} | Estas son las ramas de características específicas. Cada nueva funcionalidad o tarea se desarrolla en su propia rama, nombrada con el prefijo feature/ seguido de un identificador de tarea. | Una vez que la funcionalidad esté completa, se realiza un pull request (PR) hacia la rama dev para su revisión e integración. Es importante mantener estas ramas actualizadas con dev para evitar conflictos antes de fusionar.|
 
-
-
-Como flujo de trabajo usamos GitFlow, con las ramas:
 ```
 - master
    |___develop
@@ -32,32 +29,43 @@ Como flujo de trabajo usamos GitFlow, con las ramas:
          |______featureY
 ```
 
+Los features se integran por:
+- Feature PR a develop (corre el pipeline del feature): Una vez que el pipeline pasa, se hace review y merge.
+- PR de develop a master (corre el pipeline): Una vez que el pipeline pasa, se hace merge.
+
 Como estrategia de versionamiento se usan tags y release
 
-## Ejecución de pruebas  (10 puntos)
-[]()
+## Ejecución de pruebas
+### Web App
+#### Unit Test
+[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/develop/MediSupply%20Web/src/tests)
+
+#### Coverage
+![Web App Coverage](https://github.com/user-attachments/assets/0f6839ba-bc01-400f-8abf-db3c97a507f2)
+
+---
 
 <hr>
 <br>
 
-# Evidencias de avance semanal (15 puntos) 
+# Evidencias de avance semanal
 
-## Burndown chart (5 puntos)
-
-
-## Velocity chart (5 puntos) 
+## Burndown chart
 
 
-## Value chart (5 puntos) 
+## Velocity chart
+
+
+## Value chart
 
 <hr>
 <br>
 
-# Tablero del Proyecto (15 puntos) 
+# Tablero del Proyecto
 [Enlace al tablero en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
 
 <hr>
 <br>
 
-# Video con evidencias (15 puntos)
+# Video con evidencias
 [Enlace al video en VoirceThread]()
