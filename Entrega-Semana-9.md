@@ -173,4 +173,4 @@ Como estrategia de versionamiento se usan tags y release
 <br>
 
 # Video con evidencias
-[Enlace al video en VoirceThread]()
+[Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31772639)
