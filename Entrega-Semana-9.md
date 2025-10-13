@@ -50,6 +50,14 @@ Como estrategia de versionamiento se usan tags y release
 
 # Evidencias de avance semanal
 
+## Calendario
+![Calendario](https://github.com/user-attachments/assets/24bf3d81-a3b8-4141-a95c-1499f186f29b)
+
+## Resumen
+![Resumen](https://github.com/user-attachments/assets/f6bdf78b-1747-486b-9212-9d24dc47e09a)
+
+
+
 ## Burndown chart
 
 
