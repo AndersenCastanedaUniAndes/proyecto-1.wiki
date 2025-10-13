@@ -62,18 +62,15 @@ Como estrategia de versionamiento se usan tags y release
 
 <img width="1535" height="507" alt="image" src="https://github.com/user-attachments/assets/af502656-7398-438f-a0c9-b7f84cae71ac" />
 
-[Link](https://uniandes-my.sharepoint.com/:x:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/[Book.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/Book.xlsx?d=w7ecff9ed4d324c3a9b172397fad2132d&csf=1&web=1&e=Ur3aWg)?d=w7ecff9ed4d324c3a9b172397fad2132d&csf=1&web=1&e=Ur3aWg)
 
 ## Velocity chart
 
 <img width="1466" height="552" alt="image" src="https://github.com/user-attachments/assets/5b592d5d-5622-4e1a-955e-73cb5ace9a03" />
 
 
-[Link](https://uniandes-my.sharepoint.com/:x:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/[Book.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/Book.xlsx?d=w7ecff9ed4d324c3a9b172397fad2132d&csf=1&web=1&e=Ur3aWg)?d=w7ecff9ed4d324c3a9b172397fad2132d&csf=1&web=1&e=Ur3aWg)
 
 ## Value chart
 
-[Link](https://uniandes-my.sharepoint.com/:x:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/[Book.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/Book.xlsx?d=w7ecff9ed4d324c3a9b172397fad2132d&csf=1&web=1&e=Ur3aWg)?d=w7ecff9ed4d324c3a9b172397fad2132d&csf=1&web=1&e=Ur3aWg)
 
 <hr>
 <br>
