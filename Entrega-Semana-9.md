@@ -71,6 +71,97 @@ Como estrategia de versionamiento se usan tags y release
 
 ## Value chart
 
+<img width="935" height="425" alt="image" src="https://github.com/user-attachments/assets/f0798d04-fdfb-4675-a7b3-fa0ecfa86199" />
+
+<img width="901" height="407" alt="image" src="https://github.com/user-attachments/assets/9522b286-fc3d-4f7e-9f53-9a359ab232ec" />
+
+| HU      | Puntos de Historia | Valor de Negocio |
+|---------|-------------------|------------------|
+| MED-138 | 3 | 1 |
+| MED-135 | 3 | 1 |
+| MED-147 | 8 | 1 |
+| MED-140 | 5 | 1 |
+| MED-216 | 5 | 1 |
+| MED-215 | 5 | 1 |
+| MED-136 | 3 | 1 |
+| MED-132 | 3 | 1 |
+| MED-149 | 13 | 1 |
+| MED-148 | 3 | 1 |
+| MED-133 | 3 | 1 |
+| MED-76 | 3 | 1 |
+| MED-150 | 5 | 1 |
+| MED-137 | 5 | 1 |
+| MED-61 | 3 | 1 |
+| MED-65 | 5 | 2 |
+| MED-139 | 13 | 1 |
+| MED-134 | 5 | 1 |
+| MED-60 | 13 | 1 |
+| MED-217 | 8 | 2 |
+| MED-80 | 3 | 2 |
+| MED-198 | 5 | 1 |
+| MED-199 | 13 | 1 |
+| MED-212 | 8 | 1 |
+| MED-197 | 8 | 1 |
+| MED-119 | 5 | 1 |
+| MED-116 | 5 | 2 |
+| MED-220 | 8 | 1 |
+| MED-222 | 3 | 1 |
+| MED-204 | 3 | 1 |
+| MED-219 | 13 | 2 |
+| MED-56 | 3 | 1 |
+| MED-208 | 8 | 1 |
+| MED-202 | 8 | 2 |
+| MED-205 | 8 | 1 |
+| MED-121 | 3 | 1 |
+| MED-122 | 13 | 1 |
+| MED-130 | 3 | 1 |
+| MED-129 | 13 | 1 |
+| MED-123 | 3 | 2 |
+| MED-126 | 8 | 1 |
+| MED-118 | 8 | 1 |
+| MED-86 | 5 | 1 |
+| MED-120 | 3 | 1 |
+| MED-124 | 3 | 1 |
+| MED-221 | 5 | 1 |
+| MED-84 | 8 | 1 |
+| MED-58 | 3 | 1 |
+| MED-64 | 5 | 1 |
+| MED-57 | 3 | 1 |
+| MED-218 | 13 | 2 |
+| MED-142 | 8 | 1 |
+| MED-143 | 13 | 1 |
+| MED-146 | 8 | 1 |
+| MED-145 | 5 | 1 |
+| MED-144 | 8 | 1 |
+| MED-131 | 8 | 2 |
+| MED-128 | 5 | 2 |
+| MED-125 | 8 | 1 |
+| MED-127 | 3 | 1 |
+| MED-101 | 5 | 1 |
+| MED-88 | 5 | 2 |
+| MED-90 | 5 | 2 |
+| MED-54 | 13 | 1 |
+| MED-66 | 13 | 1 |
+| MED-94 | 8 | 2 |
+| MED-78 | 5 | 1 |
+| MED-174 | 8 | 1 |
+| MED-185 | 3 | 1 |
+| MED-175 | 5 | 1 |
+| MED-179 | 3 | 1 |
+| MED-141 | 8 | 1 |
+| MED-187 | 13 | 2 |
+| MED-184 | 8 | 2 |
+| MED-186 | 3 | 1 |
+| MED-181 | 5 | 1 |
+| MED-177 | 8 | 1 |
+| MED-183 | 5 | 1 |
+| MED-171 | 13 | 1 |
+| MED-178 | 13 | 2 |
+| MED-176 | 13 | 1 |
+| MED-173 | 5 | 1 |
+| MED-172 | 8 | 1 |
+| MED-180 | 5 | 1 |
+
 
 <hr>
 <br>
