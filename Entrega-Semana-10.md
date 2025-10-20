@@ -229,6 +229,51 @@ Enpoint realizados para inventario
 <hr>
 <br>
 
+
+#  Retrospectiva – Sprint 1
+
+## Resumen general  
+El equipo completó **84 puntos de historia** enfocados en **seguridad, autenticación y alta disponibilidad**.  
+Se fortaleció la **colaboración técnica**, se consolidaron prácticas de **CI/CD** y se alcanzaron entregables claves de **arquitectura**.
+
+---
+
+##  Lo que salió bien  
+- Comunicación constante entre **desarrolladores, QA y Product Owner**.  
+- Implementación exitosa del **login seguro** y validación de credenciales.  
+- Mejora notable en **tiempos de despliegue continuo (CI/CD)**.  
+- Avance significativo en la **arquitectura de alta disponibilidad** (Inventario y Productos).  
+- Integración fluida de **nuevas historias** sin bloqueos críticos.
+
+---
+
+##  Lo que no salió bien  
+- **Sobrecarga de tareas paralelas** y tickets clonados dificultaron la trazabilidad.  
+- Faltaron **pruebas unitarias** y métricas de cobertura en algunos módulos.  
+- **Retrasos por dependencias externas** en configuración de pipelines.  
+- Falta de **alineación entre QA y backend** durante la ejecución.
+
+---
+
+##  Acciones de mejora  
+
+| Acción | Responsable | Sprint objetivo |
+|--------|--------------|----------------|
+| Consolidar backlog y eliminar duplicados | PO / Equipo Técnico | Sprint 2 |
+| Establecer cobertura mínima del 70 % y reportarla en CI/CD | DevOps / QA | Sprint 2 |
+| Implementar dashboard de métricas de rendimiento | Arquitectura | Sprint 2 |
+| Balancear esfuerzo técnico y funcional durante la planificación | Scrum Master | Sprint 2 |
+| Documentar flujo de despliegue y versionamiento | DevOps | Sprint 2 |
+
+---
+
+##  Próximos pasos  
+- Planificación del **Sprint 2** con foco en **observabilidad y calidad**.  
+- Activar **métricas de cobertura y disponibilidad automáticas**.  
+- Integrar **dashboard de monitoreo y alertas**.  
+- Realizar **cierre formal del Sprint 1** con informe de valor entregado.
+
+
 # Tablero del Proyecto
 [Enlace al tablero en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
 
