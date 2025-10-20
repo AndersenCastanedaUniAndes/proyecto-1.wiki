@@ -41,14 +41,41 @@ Como estrategia de versionamiento se usan tags y release
 #### Unit Test Productos
 [Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/develop/productos/tests)
 
+#### Coverage
+
+<img width="1447" height="330" alt="image" src="https://github.com/user-attachments/assets/c6044537-0578-4fea-bc66-4f45fe257120" />
+
+
 #### Unit Test Autenticación
 [Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/develop/user_service/tests)
 
+#### Coverage
+
+<img width="1466" height="737" alt="image" src="https://github.com/user-attachments/assets/fb5b6f0a-dcff-4b37-b109-61d500e43c98" />
+
+
+#### Unit Test Inventario
+[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/feature/inventario/productos/tests)
+
+#### Coverage
+
+<img width="1466" height="737" alt="image" src="https://github.com/user-attachments/assets/fb5b6f0a-dcff-4b37-b109-61d500e43c98" />
 
 --
 
 ## Evidencias cierre de sprint
 
+Enpoint realizados de autenticación
+
+<img width="1841" height="892" alt="image" src="https://github.com/user-attachments/assets/a82e7e14-aea7-4697-aa4b-a6492c184f57" />
+
+Enpoint realizados de productos
+
+<img width="1731" height="890" alt="image" src="https://github.com/user-attachments/assets/cdb8eaf6-6e2a-44b5-adf7-cc9d086ae204" />
+
+Enpoint realizados para inventario
+
+<img width="1341" height="846" alt="image" src="https://github.com/user-attachments/assets/47c06d45-bb3f-456c-8139-b3636cf8d026" />
 
 
 
