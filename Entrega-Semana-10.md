@@ -96,6 +96,9 @@ Enpoint realizados para inventario
 ![Calendario](https://github.com/user-attachments/assets/24bf3d81-a3b8-4141-a95c-1499f186f29b)
 
 ## Resumen
+
+<img width="1500" height="782" alt="image" src="https://github.com/user-attachments/assets/f969fb6d-cecd-4289-b149-679498aaf879" />
+
 ![Resumen](https://github.com/user-attachments/assets/f6bdf78b-1747-486b-9212-9d24dc47e09a)
 
 
