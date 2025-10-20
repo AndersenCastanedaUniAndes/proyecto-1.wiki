@@ -281,4 +281,4 @@ Se fortaleció la **colaboración técnica**, se consolidaron prácticas de **CI
 <br>
 
 # Video con evidencias
-[Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31772639)
+[Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31802588/179994933)
