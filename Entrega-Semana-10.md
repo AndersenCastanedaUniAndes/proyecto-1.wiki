@@ -124,6 +124,14 @@ Enpoint realizados para inventario
 <img width="1156" height="441" alt="image (1)" src="https://github.com/user-attachments/assets/2466ed18-b1d6-49ea-946b-3e247e470ccc" />
 
 
+## Release Burndown  chart
+
+<img width="980" height="613" alt="image (2)" src="https://github.com/user-attachments/assets/9253b99a-17de-48d3-9da9-eaa58502db11" />
+
+## Code Coverage chart
+<img width="981" height="621" alt="image (3)" src="https://github.com/user-attachments/assets/9d290fa8-2344-4e1d-aa14-761020861e84" />
+
+
 ## Value chart
 
 <img width="935" height="425" alt="image" src="https://github.com/user-attachments/assets/f0798d04-fdfb-4675-a7b3-fa0ecfa86199" />
