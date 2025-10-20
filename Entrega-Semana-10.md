@@ -63,6 +63,21 @@ Como estrategia de versionamiento se usan tags y release
 
 --
 
+### Avances Cypress
+
+<img width="1477" height="988" alt="Cypress" src="https://github.com/user-attachments/assets/49514d6e-d0df-4899-94f2-e0d417abb218" />
+
+<img width="1480" height="987" alt="Cypress2" src="https://github.com/user-attachments/assets/ab22638b-a45b-4d89-9826-c904f310801c" />
+
+<img width="1915" height="967" alt="Cypress3" src="https://github.com/user-attachments/assets/edf78bf5-f241-4148-9b5f-d39e038dd4f3" />
+
+<img width="1917" height="952" alt="Cypress4" src="https://github.com/user-attachments/assets/936741b8-58fa-4862-a42e-3d32283335e3" />
+
+<img width="1908" height="1000" alt="Cypress5" src="https://github.com/user-attachments/assets/0d22a5cd-f802-4162-99f4-fb662940da6b" />
+
+<img width="1897" height="972" alt="Cypress6" src="https://github.com/user-attachments/assets/e3cec28f-52e7-4a4b-a77b-8657e265ca72" />
+
+
 ## Evidencias cierre de sprint
 
 Enpoint realizados de autenticación
@@ -105,13 +120,11 @@ Enpoint realizados para inventario
 
 ## Burndown chart
 
-<img width="1535" height="507" alt="image" src="https://github.com/user-attachments/assets/af502656-7398-438f-a0c9-b7f84cae71ac" />
-
+<img width="1697" height="488" alt="image" src="https://github.com/user-attachments/assets/2afabd81-e5cf-4b25-8de6-9567ee853fe5" />
 
 ## Velocity chart
 
-<img width="1466" height="552" alt="image" src="https://github.com/user-attachments/assets/5b592d5d-5622-4e1a-955e-73cb5ace9a03" />
-
+<img width="1156" height="441" alt="image (1)" src="https://github.com/user-attachments/assets/2466ed18-b1d6-49ea-946b-3e247e470ccc" />
 
 
 ## Value chart
