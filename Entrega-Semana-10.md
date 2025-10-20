@@ -1,1 +1,182 @@
-Entrega Semana 10
+# Evidencias de avances DevOps
+
+## Commits / Pull Request
+[Commits](https://github.com/AndersenCastanedaUniAndes/proyecto-1/graphs/commit-activity)
+
+[PR](https://github.com/AndersenCastanedaUniAndes/proyecto-1/pulls?q=is%3Apr+is%3Aopen%26%26closed+)
+
+## Flujo de trabajo y estrategia de versionamiento 
+
+### Flujo de Trabajo GitFlow:
+
+| RAMA | DESCRIPCIÓN | USO |
+|------|-------------|-----|
+| master | Esta es la rama de producción. Contiene versiones estables, releases y listas para ser lanzadas de la aplicación móvil. | Solo se hace merge en esta rama de las funcionalidades completas después de haber sido probadas y revisadas. Cada commit en esta rama debe corresponder a una nueva versión de la aplicación que se puede liberar al público. Se recomienda proteger esta rama para evitar cambios accidentales. Esto puede incluir requerir revisiones de código antes de realizar merges. |
+| develop | Esta rama es la cola de integración y desarrollo. Aquí se integran todas las funcionalidades en desarrollo y se preparan para su lanzamiento en la próxima versión. | Todas las ramas de características (feature/{ID_TAREA}) se mergean en esta rama una vez que están completas y probadas. Se realizan pruebas de integración en esta rama para asegurar que las nuevas funcionalidades funcionan bien juntas. Se debe mantener esta rama actualizada y las características deben ser fusionadas frecuentemente para evitar conflictos.|
+| feature/{nombre-del-feature} | Estas son las ramas de características específicas. Cada nueva funcionalidad o tarea se desarrolla en su propia rama, nombrada con el prefijo feature/ seguido de un identificador de tarea. | Una vez que la funcionalidad esté completa, se realiza un pull request (PR) hacia la rama dev para su revisión e integración. Es importante mantener estas ramas actualizadas con dev para evitar conflictos antes de fusionar.|
+
+```
+- master
+   |___develop
+         |______featureX
+         |______featureY
+```
+
+Los features se integran por:
+- Feature PR a develop (corre el pipeline del feature): Una vez que el pipeline pasa, se hace review y merge.
+- PR de develop a master (corre el pipeline): Una vez que el pipeline pasa, se hace merge.
+
+Como estrategia de versionamiento se usan tags y release
+
+## Ejecución de pruebas
+### Web App
+#### Unit Test
+[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/develop/MediSupply%20Web/src/tests)
+
+#### Coverage
+![Web App Coverage](https://github.com/user-attachments/assets/0f6839ba-bc01-400f-8abf-db3c97a507f2)
+
+--
+
+## Evidencias cierre de sprint
+
+
+
+
+## Parametrización de integración continua / despliegue continuo
+[Github Actions](https://github.com/AndersenCastanedaUniAndes/proyecto-1/actions)
+
+## Sprint Backlog y asignación por integrante
+[Enlace al tablero del sprint](https://uniandes-team-2025.atlassian.net/jira/software/projects/MS/boards/100/backlog)
+
+---
+
+<hr>
+<br>
+
+# Evidencias de avance semanal
+
+## Calendario
+![Calendario](https://github.com/user-attachments/assets/24bf3d81-a3b8-4141-a95c-1499f186f29b)
+
+## Resumen
+![Resumen](https://github.com/user-attachments/assets/f6bdf78b-1747-486b-9212-9d24dc47e09a)
+
+
+
+## Burndown chart
+
+<img width="1535" height="507" alt="image" src="https://github.com/user-attachments/assets/af502656-7398-438f-a0c9-b7f84cae71ac" />
+
+
+## Velocity chart
+
+<img width="1466" height="552" alt="image" src="https://github.com/user-attachments/assets/5b592d5d-5622-4e1a-955e-73cb5ace9a03" />
+
+
+
+## Value chart
+
+<img width="935" height="425" alt="image" src="https://github.com/user-attachments/assets/f0798d04-fdfb-4675-a7b3-fa0ecfa86199" />
+
+<img width="901" height="407" alt="image" src="https://github.com/user-attachments/assets/9522b286-fc3d-4f7e-9f53-9a359ab232ec" />
+
+| HU      | Puntos de Historia | Valor de Negocio |
+|---------|-------------------|------------------|
+| MED-138 | 3 | 1 |
+| MED-135 | 3 | 1 |
+| MED-147 | 8 | 1 |
+| MED-140 | 5 | 1 |
+| MED-216 | 5 | 1 |
+| MED-215 | 5 | 1 |
+| MED-136 | 3 | 1 |
+| MED-132 | 3 | 1 |
+| MED-149 | 13 | 1 |
+| MED-148 | 3 | 1 |
+| MED-133 | 3 | 1 |
+| MED-76 | 3 | 1 |
+| MED-150 | 5 | 1 |
+| MED-137 | 5 | 1 |
+| MED-61 | 3 | 1 |
+| MED-65 | 5 | 2 |
+| MED-139 | 13 | 1 |
+| MED-134 | 5 | 1 |
+| MED-60 | 13 | 1 |
+| MED-217 | 8 | 2 |
+| MED-80 | 3 | 2 |
+| MED-198 | 5 | 1 |
+| MED-199 | 13 | 1 |
+| MED-212 | 8 | 1 |
+| MED-197 | 8 | 1 |
+| MED-119 | 5 | 1 |
+| MED-116 | 5 | 2 |
+| MED-220 | 8 | 1 |
+| MED-222 | 3 | 1 |
+| MED-204 | 3 | 1 |
+| MED-219 | 13 | 2 |
+| MED-56 | 3 | 1 |
+| MED-208 | 8 | 1 |
+| MED-202 | 8 | 2 |
+| MED-205 | 8 | 1 |
+| MED-121 | 3 | 1 |
+| MED-122 | 13 | 1 |
+| MED-130 | 3 | 1 |
+| MED-129 | 13 | 1 |
+| MED-123 | 3 | 2 |
+| MED-126 | 8 | 1 |
+| MED-118 | 8 | 1 |
+| MED-86 | 5 | 1 |
+| MED-120 | 3 | 1 |
+| MED-124 | 3 | 1 |
+| MED-221 | 5 | 1 |
+| MED-84 | 8 | 1 |
+| MED-58 | 3 | 1 |
+| MED-64 | 5 | 1 |
+| MED-57 | 3 | 1 |
+| MED-218 | 13 | 2 |
+| MED-142 | 8 | 1 |
+| MED-143 | 13 | 1 |
+| MED-146 | 8 | 1 |
+| MED-145 | 5 | 1 |
+| MED-144 | 8 | 1 |
+| MED-131 | 8 | 2 |
+| MED-128 | 5 | 2 |
+| MED-125 | 8 | 1 |
+| MED-127 | 3 | 1 |
+| MED-101 | 5 | 1 |
+| MED-88 | 5 | 2 |
+| MED-90 | 5 | 2 |
+| MED-54 | 13 | 1 |
+| MED-66 | 13 | 1 |
+| MED-94 | 8 | 2 |
+| MED-78 | 5 | 1 |
+| MED-174 | 8 | 1 |
+| MED-185 | 3 | 1 |
+| MED-175 | 5 | 1 |
+| MED-179 | 3 | 1 |
+| MED-141 | 8 | 1 |
+| MED-187 | 13 | 2 |
+| MED-184 | 8 | 2 |
+| MED-186 | 3 | 1 |
+| MED-181 | 5 | 1 |
+| MED-177 | 8 | 1 |
+| MED-183 | 5 | 1 |
+| MED-171 | 13 | 1 |
+| MED-178 | 13 | 2 |
+| MED-176 | 13 | 1 |
+| MED-173 | 5 | 1 |
+| MED-172 | 8 | 1 |
+| MED-180 | 5 | 1 |
+
+
+<hr>
+<br>
+
+# Tablero del Proyecto
+[Enlace al tablero en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
+
+<hr>
+<br>
+
+# Video con evidencias
+[Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31772639)
