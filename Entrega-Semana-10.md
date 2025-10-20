@@ -29,12 +29,21 @@ Los features se integran por:
 Como estrategia de versionamiento se usan tags y release
 
 ## Ejecución de pruebas
+
 ### Web App
 #### Unit Test
 [Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/develop/MediSupply%20Web/src/tests)
 
 #### Coverage
 ![Web App Coverage](https://github.com/user-attachments/assets/0f6839ba-bc01-400f-8abf-db3c97a507f2)
+
+
+#### Unit Test Productos
+[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/develop/productos/tests)
+
+#### Unit Test Autenticación
+[Enlace](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/develop/user_service/tests)
+
 
 --
 
