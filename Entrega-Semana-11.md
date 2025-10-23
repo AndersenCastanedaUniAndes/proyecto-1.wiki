@@ -10,14 +10,8 @@
 
 ### Pruebas automatizadas en cypress
 
-MediSupply Web/
-├── cypress/
-│   ├── e2e/                    # Pruebas E2E
-│   ├── fixtures/               # Datos de prueba
-│   ├── support/                # Comandos personalizados
-│   │   ├── commands.js
-│   │   └── e2e.js
-│   └── cypress.config.js       # Configuración
+<img width="1072" height="401" alt="image" src="https://github.com/user-attachments/assets/7ba21bda-f17f-4b03-be46-69963b5b0065" />
+
 
 | **Comando**        | **Descripción**    | 
 |:------------------:|:------------------:|
