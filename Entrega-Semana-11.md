@@ -31,6 +31,16 @@
 | **6** | `uvicorn app.main:app --reload --host 0.0.0.0 --port 8001` | Levantar el servicio de productos |
 
 
+## 🌐 Levantar servicio web (Frontend)
+
+| **Paso** | **Comando / Acción** | **Descripción** |
+|:----------|:---------------------|:----------------|
+| **1** | `cd "MediSupply Web"` | Ir al directorio del proyecto frontend |
+| **2** | `npm install` | Instalar las dependencias del proyecto |
+| **3** | `VITE_API_BASE_URL=http://localhost:8000` | Configurar variable de entorno en el archivo `.env` |
+| **4** | `npm run dev` | Levantar el servidor de desarrollo del frontend |
+
+
 ## Ejecución de pruebas  (10 puntos) 
 
 ### Pruebas automatizadas en cypress
