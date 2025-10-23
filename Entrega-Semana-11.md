@@ -6,7 +6,12 @@
 ## Flujo de trabajo y estrategia de versionamiento (10 puntos) 
 ## Ejecución de pruebas  (10 puntos) 
 
-# Evidencias de avance semanal (15 puntos) 
+## Ejecución de pruebas  (10 puntos) 
+
+### Pruebas automatizadas en cypress
+
+#### Login
+#### Proveedores
 
 ## Burndown chart (5 puntos) 
 ## Velocity chart (5 puntos)
