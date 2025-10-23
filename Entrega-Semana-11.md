@@ -4,7 +4,20 @@
 ## Sprint Backlog y asignación por integrante  (10 puntos)
 ## Commits / pullrequest (15 puntos) 
 ## Flujo de trabajo y estrategia de versionamiento (10 puntos) 
-## Ejecución de pruebas  (10 puntos) 
+
+
+## 🧱 Levantar servicio de seguridad
+
+| **Paso** | **Comando / Acción** | **Descripción** |
+|:----------|:---------------------|:----------------|
+| **1** | `cd ExperimentoSeguridad` | Ir al directorio del servicio de seguridad |
+| **2** | `python -m venv venv` | Crear el entorno virtual |
+| **3** | `venv\Scripts\activate` (Windows) <br> `source venv/bin/activate` (Linux/Mac) | Activar el entorno virtual |
+| **4** | `pip install -r requirements.txt` | Instalar las dependencias del proyecto |
+| **5** | `DATABASE_URL=postgresql://postgres:postgres123@localhost:5432/experimento_seguridad` <br> `REDIS_URL=redis://localhost:6379/0` | Configurar variables de entorno |
+| **6** | `python create_admin_user.py` | Crear el usuario administrador (solo la primera vez) |
+| **7** | `uvicorn app.main:app --reload --host 0.0.0.0 --port 8000` | Levantar el servicio de seguridad |
+
 
 ## Ejecución de pruebas  (10 puntos) 
 
