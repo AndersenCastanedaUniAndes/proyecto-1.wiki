@@ -10,11 +10,20 @@
 
 ### Pruebas automatizadas en cypress
 
-| **Comando**        | 
-|:------------------:|
-| cd "MediSupply Web"| 
-| cd "MediSupply Web"| 
-| npx cypress run    | 
+MediSupply Web/
+├── cypress/
+│   ├── e2e/                    # Pruebas E2E
+│   ├── fixtures/               # Datos de prueba
+│   ├── support/                # Comandos personalizados
+│   │   ├── commands.js
+│   │   └── e2e.js
+│   └── cypress.config.js       # Configuración
+
+| **Comando**        | **Descripción**    | 
+|:------------------:|:------------------:|
+| cd "MediSupply Web"|  Navegar al directorio del frontend |
+| npx cypress open   |  Abrir Cypress por primera vez (esto crea la estructura de carpetas) |
+| npx cypress run    |  O ejecutar en modo headless |
 
 
 #### Autenticación
