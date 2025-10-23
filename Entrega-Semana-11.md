@@ -11,6 +11,16 @@
 ### Pruebas automatizadas en cypress
 
 #### Login
+
+cd "MediSupply Web"
+
+
+| **Comando**        | 
+|:------------------:|
+| cd "MediSupply Web"| 
+
+
+
 #### Proveedores
 #### Pedidos
 
