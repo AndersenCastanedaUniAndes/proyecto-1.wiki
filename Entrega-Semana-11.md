@@ -10,20 +10,30 @@
 
 ### Pruebas automatizadas en cypress
 
-#### Autenticación
-
 | **Comando**        | 
 |:------------------:|
 | cd "MediSupply Web"| 
+| cd "MediSupply Web"| 
+| npx cypress run    | 
+
+
+#### Autenticación
 
 | **Frontend**       |  **Estado**       | 
 |:------------------:|:-----------------:|
 |LoginForm |    Completo| 
 
-
-
 #### Proveedores
+
+| **Frontend**       |  **Estado**       | 
+|:------------------:|:-----------------:|
+|ProveedoresView|    Parcial| 
+
 #### Pedidos
+
+| **Frontend**       |  **Estado**       | 
+|:------------------:|:-----------------:|
+|PedidosView|    Parcial| 
 
 ## Burndown chart (5 puntos) 
 ## Velocity chart (5 puntos)
