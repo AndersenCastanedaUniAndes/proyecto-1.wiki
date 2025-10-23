@@ -18,7 +18,7 @@
 
 | **Frontend**       |  **Estado**       | 
 |:------------------:|:-----------------:|
-|cd "MediSupply Web" |    Completo| 
+|LoginForm |    Completo| 
 
 
 
