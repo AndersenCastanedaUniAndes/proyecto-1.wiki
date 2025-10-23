@@ -10,7 +10,7 @@
 
 ### Pruebas automatizadas en cypress
 
-src="https://github.com/user-attachments/assets/7ba21bda-f17f-4b03-be46-69963b5b0065"
+<img src="https://github.com/user-attachments/assets/043bdd85-b949-49e0-882a-71f0de2d2e39" />
 
 
 | **Comando**        | **Descripción**    | 
