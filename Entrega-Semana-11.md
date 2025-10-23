@@ -12,6 +12,7 @@
 
 <img src="https://github.com/user-attachments/assets/043bdd85-b949-49e0-882a-71f0de2d2e39" />
 
+<br>
 
 | **Comando**        | **Descripción**    | 
 |:------------------:|:------------------:|
