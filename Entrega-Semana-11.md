@@ -10,14 +10,15 @@
 
 ### Pruebas automatizadas en cypress
 
-#### Login
-
-cd "MediSupply Web"
-
+#### Autenticación
 
 | **Comando**        | 
 |:------------------:|
 | cd "MediSupply Web"| 
+
+| **Frontend**       |  **Estado**       | 
+|:------------------:|:-----------------:|
+|cd "MediSupply Web" |    Completo| 
 
 
 
