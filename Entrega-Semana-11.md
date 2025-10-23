@@ -12,6 +12,7 @@
 
 #### Login
 #### Proveedores
+#### Pedidos
 
 ## Burndown chart (5 puntos) 
 ## Velocity chart (5 puntos)
