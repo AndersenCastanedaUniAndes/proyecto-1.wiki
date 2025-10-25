@@ -27,7 +27,6 @@
 | **2** | `python -m venv venv` | Crear el entorno virtual |
 | **3** | `venv\Scripts\activate` (Windows) <br> `source venv/bin/activate` (Linux/Mac) | Activar el entorno virtual |
 | **4** | `pip install -r requirements.txt` | Instalar las dependencias del proyecto |
-| **5** | `DATABASE_URL=postgresql://postgres:postgres@localhost:5432/products` <br> `JWT_SECRET=super-secret-change-me` <br> `JWT_ALGORITHM=HS256` <br> `ACCESS_TOKEN_EXPIRE_MINUTES=1440` | Configurar variables de entorno |
 | **6** | `uvicorn app.main:app --reload --host 0.0.0.0 --port 8001` | Levantar el servicio de productos |
 
 
