@@ -96,6 +96,11 @@ Paso | Comando / Acción | Descripción
 |:------------------:|:-----------------:|
 |PedidosView|    Parcial| 
 
+## Resumen de actividades
+
+<img width="1507" height="727" alt="image" src="https://github.com/user-attachments/assets/00869719-98d9-4126-a72b-81b87f01e0a3" />
+
+
 ## Burndown chart (5 puntos) 
 ## Velocity chart (5 puntos)
 ## Value chart (5 puntos) 
