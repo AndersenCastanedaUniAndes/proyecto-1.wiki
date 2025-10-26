@@ -6,10 +6,6 @@
 ## Flujo de trabajo y estrategia de versionamiento (10 puntos) 
 
 
-<html>
-<body>
-<!--StartFragment--><section id="markdown-section-974ec755-818b-4101-9b11-725a21f0d32a-50" class="markdown-section chat-fade-in" data-markdown-raw="
-
 ## 📊 **RESUMEN DE SERVICIOS**
 Servicio | Puerto | URL | Descripción
 -- | -- | -- | --
