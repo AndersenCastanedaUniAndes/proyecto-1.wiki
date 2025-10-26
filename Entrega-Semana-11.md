@@ -17,15 +17,26 @@ PostgreSQL | 5432 | localhost:5432 | Base de datos
 Redis | 6379 | localhost:6379 | Cache y sesiones
 
 
-## 📦 Levantar servicio de productos
+📦 Servicio de Productos
+Paso | Comando / Acción | Descripción
+-- | -- | --
+1 | cd productos | Ir al directorio del servicio de productos
+2 | python -m venv venv | Crear el entorno virtual
+3 | venv\Scripts\activate (Windows)source venv/bin/activate (Linux/Mac) | Activar el entorno virtual
+4 | pip install -r requirements.txt | Instalar las dependencias del proyecto
+5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@136.112.245.46:5432/productsJWT_SECRET=super-secret-change-me
+6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8001 | Levantar el servicio de productos
 
-| **Paso** | **Comando / Acción** | **Descripción** |
-|:----------|:---------------------|:----------------|
-| **1** | `cd productos` | Ir al directorio del servicio de productos |
-| **2** | `python -m venv venv` | Crear el entorno virtual |
-| **3** | `venv\Scripts\activate` (Windows) <br> `source venv/bin/activate` (Linux/Mac) | Activar el entorno virtual |
-| **4** | `pip install -r requirements.txt` | Instalar las dependencias del proyecto |
-| **6** | `uvicorn app.main:app --reload --host 0.0.0.0 --port 8001` | Levantar el servicio de productos |
+
+🧾 Servicio de Proveedores
+Paso | Comando / Acción | Descripción
+-- | -- | --
+1 | cd proveedores | Ir al directorio del servicio de proveedores
+2 | python -m venv venv | Crear el entorno virtual
+3 | venv\Scripts\activate (Windows)source venv/bin/activate (Linux/Mac) | Activar el entorno virtual
+4 | pip install -r requirements.txt | Instalar las dependencias del proyecto
+5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@136.112.245.46:5432/proveedoresJWT_SECRET=super-secret-change-me
+6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8002 | Levantar el servicio de proveedores
 
 
 ## 🌐 Levantar servicio web (Frontend)
