@@ -17,7 +17,7 @@ PostgreSQL | 5432 | localhost:5432 | Base de datos
 Redis | 6379 | localhost:6379 | Cache y sesiones
 
 
-📦 Servicio de Productos
+## 📦 Servicio de Productos
 Paso | Comando / Acción | Descripción
 -- | -- | --
 1 | cd productos | Ir al directorio del servicio de productos
@@ -28,7 +28,7 @@ Paso | Comando / Acción | Descripción
 6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8001 | Levantar el servicio de productos
 
 
-🧾 Servicio de Proveedores
+## 🧾 Servicio de Proveedores
 Paso | Comando / Acción | Descripción
 -- | -- | --
 1 | cd proveedores | Ir al directorio del servicio de proveedores
