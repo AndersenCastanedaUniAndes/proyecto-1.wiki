@@ -5,6 +5,8 @@
 
 [PR](https://github.com/AndersenCastanedaUniAndes/proyecto-1/pulls?q=is%3Apr+is%3Aopen%26%26closed+)
 
+[Actions](https://github.com/AndersenCastanedaUniAndes/proyecto-1/actions)
+
 ## Parametrización de integración continua / despliegue continuo 
 
 # Tablero del Proyecto
