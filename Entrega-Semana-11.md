@@ -6,6 +6,21 @@
 ## Flujo de trabajo y estrategia de versionamiento (10 puntos) 
 
 
+<html>
+<body>
+<!--StartFragment--><section id="markdown-section-974ec755-818b-4101-9b11-725a21f0d32a-50" class="markdown-section chat-fade-in" data-markdown-raw="
+
+## 📊 **RESUMEN DE SERVICIOS**
+Servicio | Puerto | URL | Descripción
+-- | -- | -- | --
+Frontend | 3000 | http://localhost:3000 | MediSupply Web (React)
+Seguridad | 8000 | http://localhost:8000 | Autenticación JWT + RBAC
+Productos | 8001 | http://localhost:8001 | CRUD de productos
+Proveedores | 8002 | http://localhost:8002 | CRUD de proveedores/usuarios
+PostgreSQL | 5432 | localhost:5432 | Base de datos
+Redis | 6379 | localhost:6379 | Cache y sesiones
+
+
 ## 📦 Levantar servicio de productos
 
 | **Paso** | **Comando / Acción** | **Descripción** |
