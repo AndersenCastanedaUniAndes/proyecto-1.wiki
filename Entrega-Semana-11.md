@@ -10,8 +10,8 @@
 Servicio | Puerto | URL | Descripción
 -- | -- | -- | --
 Frontend | 3000 | http://localhost:3000 | MediSupply Web (React)
-Seguridad | 8000 | http://localhost:8001 | Autenticación JWT + RBAC
-Productos | 8001 | http://localhost:8000 | CRUD de productos
+Seguridad | 8000 | http://localhost:8000 | Autenticación JWT + RBAC
+Productos | 8001 | http://localhost:8001 | CRUD de productos
 Proveedores | 8002 | http://localhost:8002 | CRUD de proveedores/usuarios
 Inventario| 8003 | http://localhost:8003 | CRUD de invetario/usuarios
 PostgreSQL | 5432 | localhost:5432 | Base de datos
@@ -26,7 +26,7 @@ Paso | Comando / Acción | Descripción
 3 | venv\Scripts\activate (Windows)source venv/bin/activate (Linux/Mac) | Activar el entorno virtual
 4 | pip install -r requirements.txt | Instalar las dependencias del proyecto
 5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@136.112.245.46:5432/productsJWT_SECRET=super-secret-change-me
-6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 | Levantar el servicio de productos
+6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8001 | Levantar el servicio de productos
 
 
 ## 🧾 Servicio de Proveedores
