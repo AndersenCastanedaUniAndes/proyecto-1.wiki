@@ -20,12 +20,11 @@
 Servicio | Puerto | URL | Descripción
 -- | -- | -- | --
 Frontend | 3000 | http://localhost:3000 | MediSupply Web (React)
-Seguridad | 8000 | http://localhost:8000 | Autenticación JWT + RBAC
-Productos | 8001 | http://localhost:8001 | CRUD de productos
-Proveedores | 8002 | http://localhost:8002 | CRUD de proveedores/usuarios
-Inventario| 8003 | http://localhost:8003 | CRUD de invetario/usuarios
+Seguridad | 8001 | http://localhost:8000 | Autenticación JWT + RBAC
+Productos | 8000 | http://localhost:8001 | CRUD de productos
+Proveedores | 8003 | http://localhost:8002 | CRUD de proveedores/usuarios
+Inventario| 8002 | http://localhost:8003 | CRUD de invetario/usuarios
 PostgreSQL | 5432 | localhost:5432 | Base de datos
-Redis | 6379 | localhost:6379 | Cache y sesiones
 
 
 ## 📦 Servicio de Productos
@@ -35,8 +34,8 @@ Paso | Comando / Acción | Descripción
 2 | python -m venv venv | Crear el entorno virtual
 3 | venv\Scripts\activate (Windows)source venv/bin/activate (Linux/Mac) | Activar el entorno virtual
 4 | pip install -r requirements.txt | Instalar las dependencias del proyecto
-5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@136.112.245.46:5432/productsJWT_SECRET=super-secret-change-me
-6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8001 | Levantar el servicio de productos
+5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@IP:5432/products
+6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 | Levantar el servicio de productos
 
 
 ## 🧾 Servicio de Proveedores
@@ -46,8 +45,8 @@ Paso | Comando / Acción | Descripción
 2 | python -m venv venv | Crear el entorno virtual
 3 | venv\Scripts\activate (Windows)source venv/bin/activate (Linux/Mac) | Activar el entorno virtual
 4 | pip install -r requirements.txt | Instalar las dependencias del proyecto
-5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@136.112.245.46:5432/proveedoresJWT_SECRET=super-secret-change-me
-6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8002 | Levantar el servicio de proveedores
+5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@IP:5432/proveedores
+6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8003 | Levantar el servicio de proveedores
 
 
 ## 🌐 Levantar servicio web (Frontend)
@@ -57,7 +56,9 @@ Paso | Comando / Acción | Descripción
 | **1** | `cd "MediSupply Web"` | Ir al directorio del proyecto frontend |
 | **2** | `npm install` | Instalar las dependencias del proyecto |
 | **3** | `VITE_API_BASE_URL=http://localhost:8000` | Configurar variable de entorno en el archivo `.env` |
-| **4** | `npm run dev` | Levantar el servidor de desarrollo del frontend |
+| **4** | `VITE_API_BASE_LOGIN_URL =http://localhost:8001,` | Configurar variable de entorno en el archivo `.env` |
+| **5** | `VITE_API_BASE_PROVEEDORES_URL =http://localhost:8003,` | Configurar variable de entorno en el archivo `.env` |
+| **6* | `npm run dev` | Levantar el servidor de desarrollo del frontend |
 
 
 ## Ejecución de pruebas  (10 puntos) 
