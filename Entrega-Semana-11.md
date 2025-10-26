@@ -12,6 +12,9 @@
 ## Sprint Backlog y asignación por integrante 
 [Enlace al tablero en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
 
+## Avances en funcionalidades
+[Funcionalidades web](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/Grabaciones/Avances%20Sprint%202-20251026_171038-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=N3aJxX)
+
 
 ## 📊 **RESUMEN DE SERVICIOS**
 Servicio | Puerto | URL | Descripción
