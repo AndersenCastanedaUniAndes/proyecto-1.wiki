@@ -10,9 +10,10 @@
 Servicio | Puerto | URL | Descripción
 -- | -- | -- | --
 Frontend | 3000 | http://localhost:3000 | MediSupply Web (React)
-Seguridad | 8000 | http://localhost:8000 | Autenticación JWT + RBAC
-Productos | 8001 | http://localhost:8001 | CRUD de productos
+Seguridad | 8000 | http://localhost:8001 | Autenticación JWT + RBAC
+Productos | 8001 | http://localhost:8000 | CRUD de productos
 Proveedores | 8002 | http://localhost:8002 | CRUD de proveedores/usuarios
+Inventario| 8003 | http://localhost:8003 | CRUD de invetario/usuarios
 PostgreSQL | 5432 | localhost:5432 | Base de datos
 Redis | 6379 | localhost:6379 | Cache y sesiones
 
