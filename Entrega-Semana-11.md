@@ -88,5 +88,11 @@ Paso | Comando / Acción | Descripción
 ## Value chart (5 puntos) 
 
 
-# Tablero del Proyecto (15 puntos) 
-# Video con evidencias (15 puntos)
+# Tablero del Proyecto
+[Enlace al tablero en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
+
+<hr>
+<br>
+
+# Video con evidencias
+[Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31802588/179994933)
