@@ -1,9 +1,16 @@
 # Evidencias de avances DevOps (55 puntos)
 
-## Parametrización de integración continua / despliegue continuo (10 puntos)
-## Sprint Backlog y asignación por integrante  (10 puntos)
-## Commits / pullrequest (15 puntos) 
-## Flujo de trabajo y estrategia de versionamiento (10 puntos) 
+## Commits / Pull Request
+[Commits](https://github.com/AndersenCastanedaUniAndes/proyecto-1/graphs/commit-activity)
+
+[PR](https://github.com/AndersenCastanedaUniAndes/proyecto-1/pulls?q=is%3Apr+is%3Aopen%26%26closed+)
+
+## Parametrización de integración continua / despliegue continuo 
+
+# Tablero del Proyecto
+
+## Sprint Backlog y asignación por integrante 
+[Enlace al tablero en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
 
 
 ## 📊 **RESUMEN DE SERVICIOS**
@@ -88,8 +95,6 @@ Paso | Comando / Acción | Descripción
 ## Value chart (5 puntos) 
 
 
-# Tablero del Proyecto
-[Enlace al tablero en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
 
 <hr>
 <br>
