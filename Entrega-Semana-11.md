@@ -19,61 +19,61 @@
 https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 
 
-## 📊 **RESUMEN DE SERVICIOS**
-Servicio | Puerto | URL | Descripción
--- | -- | -- | --
-Frontend | 3000 | http://localhost:3000 | MediSupply Web (React)
-Seguridad | 8001 | http://localhost:8000 | Autenticación JWT + RBAC
-Productos | 8000 | http://localhost:8001 | CRUD de productos
-Proveedores | 8003 | http://localhost:8002 | CRUD de proveedores/usuarios
-Inventario| 8002 | http://localhost:8003 | CRUD de invetario/usuarios
-PostgreSQL | 5432 | localhost:5432 | Base de datos
+## 📊 RESUMEN DE SERVICIOS
+| Servicio | Puerto | URL | Descripción |
+|----|-----|--------|-----|--------------|
+| Frontend | 3000 | http://localhost:3000 | MediSupply Web (React) |
+| Seguridad | 8001 | http://localhost:8000 | Autenticación JWT + RBAC |
+| Productos | 8000 | http://localhost:8001 | CRUD de productos |
+| Proveedores | 8003 | http://localhost:8002 | CRUD de proveedores/usuarios |
+| Inventario| 8002 | http://localhost:8003 | CRUD de invetario/usuarios |
+| PostgreSQL | 5432 | localhost:5432 | Base de datos |
 
 
 ## 📦 Servicio de Productos
-Paso | Comando / Acción | Descripción
--- | -- | --
-1 | cd productos | Ir al directorio del servicio de productos
-2 | python -m venv venv | Crear el entorno virtual
-3 | venv\Scripts\activate (Windows)source venv/bin/activate (Linux/Mac) | Activar el entorno virtual
-4 | pip install -r requirements.txt | Instalar las dependencias del proyecto
-5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@IP:5432/products
-6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 | Levantar el servicio de productos
+| Paso | Comando / Acción | Descripción |
+|------|------------------|-------------|
+| 1 | `cd productos` | Ir al directorio del servicio de productos |
+| 2 | `python -m venv venv` | Crear el entorno virtual |
+| 3 | `venv\Scripts\activate` (Windows) <br> `source venv/bin/activate` (Linux/Mac) | Activar el entorno virtual |
+| 4 | `pip install -r requirements.txt` | Instalar las dependencias del proyecto |
+| 5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@IP:5432/products |
+| 6 | `uvicorn app.main:app --reload --host 0.0.0.0 --port 8000` | Levantar el servicio de productos |
 
 
 ## 🧾 Servicio de Proveedores
-Paso | Comando / Acción | Descripción
--- | -- | --
-1 | cd proveedores | Ir al directorio del servicio de proveedores
-2 | python -m venv venv | Crear el entorno virtual
-3 | venv\Scripts\activate (Windows)source venv/bin/activate (Linux/Mac) | Activar el entorno virtual
-4 | pip install -r requirements.txt | Instalar las dependencias del proyecto
-5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@IP:5432/proveedores
-6 | uvicorn app.main:app --reload --host 0.0.0.0 --port 8003 | Levantar el servicio de proveedores
+| Paso | Comando / Acción | Descripción |
+|------|------------------|-------------|
+| 1 | `cd proveedores` | Ir al directorio del servicio de proveedores |
+| 2 | `python -m venv venv` | Crear el entorno virtual |
+| 3 | `venv\Scripts\activate` (Windows) <br> `source venv/bin/activate` (Linux/Mac) | Activar el entorno virtual |
+| 4 | `pip install -r requirements.txt` | Instalar las dependencias del proyecto |
+| 5 | (crear archivo .env) | Configurar las variables de entorno:DATABASE_URL=postgresql://postgres:postgres@IP:5432/proveedores |
+| 6 | `uvicorn app.main:app --reload --host 0.0.0.0 --port 8003` | Levantar el servicio de proveedores |
 
 
 ## 🌐 Levantar servicio web (Frontend)
 
-| **Paso** | **Comando / Acción** | **Descripción** |
+| Paso | Comando / Acción | Descripción |
 |:----------|:---------------------|:----------------|
-| **1** | `cd "MediSupply Web"` | Ir al directorio del proyecto frontend |
-| **2** | `npm install` | Instalar las dependencias del proyecto |
-| **3** | `VITE_API_BASE_URL=http://localhost:8000` | Configurar variable de entorno en el archivo `.env` |
-| **4** | `VITE_API_BASE_LOGIN_URL =http://localhost:8001,` | Configurar variable de entorno en el archivo `.env` |
-| **5** | `VITE_API_BASE_PROVEEDORES_URL =http://localhost:8003,` | Configurar variable de entorno en el archivo `.env` |
-| **6* | `npm run dev` | Levantar el servidor de desarrollo del frontend |
+| 1 | `cd "MediSupply Web"` | Ir al directorio del proyecto frontend |
+| 2 | `npm install` | Instalar las dependencias del proyecto |
+| 3 | `VITE_API_BASE_URL=http://localhost:8000` | Configurar variable de entorno en el archivo `.env` |
+| 4 | `VITE_API_BASE_LOGIN_URL =http://localhost:8001,` | Configurar variable de entorno en el archivo `.env` |
+| 5 | `VITE_API_BASE_PROVEEDORES_URL =http://localhost:8003,` | Configurar variable de entorno en el archivo `.env` |
+| 6 | `npm run dev` | Levantar el servidor de desarrollo del frontend |
 
 
 ## Ejecución de pruebas  (10 puntos) 
 
 ### Pruebas automatizadas en cypress
 
-<img src="https://github.com/user-attachments/assets/043bdd85-b949-49e0-882a-71f0de2d2e39" />
+![Image](https://github.com/user-attachments/assets/043bdd85-b949-49e0-882a-71f0de2d2e39)
 
 <br>
 
-| **Comando**        | **Descripción**    | 
-|:------------------:|:------------------:|
+| Comando        | Descripción    | 
+|----------------|----------------|
 | cd "MediSupply Web"|  Navegar al directorio del frontend |
 | npx cypress open   |  Abrir Cypress por primera vez (esto crea la estructura de carpetas) |
 | npx cypress run    |  O ejecutar en modo headless |
@@ -81,25 +81,25 @@ Paso | Comando / Acción | Descripción
 
 #### Autenticación
 
-| **Frontend**       |  **Estado**       | 
-|:------------------:|:-----------------:|
-|LoginForm |    Completo| 
+| Frontend       |  Estado       |
+|----------------|---------------|
+|    LoginForm   |    Completo   |
 
 #### Proveedores
 
-| **Frontend**       |  **Estado**       | 
-|:------------------:|:-----------------:|
-|ProveedoresView|    Parcial| 
+|   Frontend     |    Estado     |
+|----------------|---------------|
+|ProveedoresView |    Parcial    | 
 
 #### Pedidos
 
-| **Frontend**       |  **Estado**       | 
-|:------------------:|:-----------------:|
-|PedidosView|    Parcial| 
+| Frontend       |  Estado       |
+|----------------|---------------|
+|   PedidosView  |    Parcial    |
 
 ## Resumen de actividades
 
-<img width="1507" height="727" alt="image" src="https://github.com/user-attachments/assets/00869719-98d9-4126-a72b-81b87f01e0a3" />
+![Image](https://github.com/user-attachments/assets/00869719-98d9-4126-a72b-81b87f01e0a3)
 
 
 ## Burndown chart (5 puntos) 
