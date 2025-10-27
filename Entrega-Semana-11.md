@@ -33,7 +33,12 @@ https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 <img width="1366" height="545" alt="image" src="https://github.com/user-attachments/assets/97dca942-f0c3-4701-9195-4ff993c3f14f" />
 
 
+## API collections
+[Inventario](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=c7aa4934a58d4d8db69eb86b22bad75e&e=u3ivVw)
 
+[Productos](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=638eeeef9cda4d5cae5350e1a10868f7&e=TmvnLP)
+
+[Users](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=00c4140cf07c49098da6efd2924e6d7f&e=15Kswy)
 
 ## 📊 RESUMEN DE SERVICIOS
 | Servicio | Puerto | URL | Descripción |
