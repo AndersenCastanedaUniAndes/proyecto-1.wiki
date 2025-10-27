@@ -119,18 +119,36 @@ https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 |   PedidosView  |    Parcial    |
 
 ## Resumen de actividades
-
 ![Image](https://github.com/user-attachments/assets/00869719-98d9-4126-a72b-81b87f01e0a3)
-
 
 ## Burndown chart (5 puntos)
 ![Image](https://github.com/user-attachments/assets/d4ffb248-76dc-4b97-b91d-8ecbcc3e2bd3)
 
 ![Image](https://github.com/user-attachments/assets/8e0cd580-f85f-4ade-a5ed-855fad9274a2)
 
-## Velocity chart (5 puntos)
-## Value chart (5 puntos) 
+![Image](https://github.com/user-attachments/assets/68da5139-3f8e-45a6-9013-bcaafadaaa72)
 
+## Velocity chart (5 puntos)
+![Image](https://github.com/user-attachments/assets/f1176b0b-29a8-44fc-b5b3-2adb2a80eee7)
+
+## Value chart (5 puntos)
+<img width="422" height="640" alt="Value Chart" src="https://github.com/user-attachments/assets/78246462-9b85-4b5d-8078-4b9f3c284bf1" />
+
+
+|   HU    | Puntos de Historia | Valor de Negocio  |
+|---------|--------------------|-------------------|
+|   56    |          3         |         1         |
+|   63    |          5         |         1         |
+|   64    |          5         |         1         |
+|   116   |          5         |         2         |
+|   132   |          3         |         1         |
+|   143   |          13        |         1         |
+|   179   |          3         |         1         |
+|   180   |          5         |         1         |
+|   181   |          5         |         1         |
+|   197   |          8         |         1         |
+|   204   |          3         |         1         |
+|   205   |          8         |         1         |
 
 
 <hr>
