@@ -1,6 +1,7 @@
-# Evidencias de avances DevOps (55 puntos)
+# Evidencias de avances DevOps 
 
-## Parametrización de integración continua / despliegue continuo 
+## Parametrización de integración continua / despliegue continuo
+### Actions 
 [Actions](https://github.com/AndersenCastanedaUniAndes/proyecto-1/actions)
 
 ## Commits / Pull Request
