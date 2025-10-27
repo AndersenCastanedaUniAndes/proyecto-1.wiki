@@ -16,6 +16,21 @@
 ## Avances en funcionalidades
 [Funcionalidades web](https://uniandes-my.sharepoint.com/:v:/g/personal/p_diazp_uniandes_edu_co/EbC_rY9GEK9DipJAxuVOqbcBPGNIRlr5e0i04PytfuvYqw)
 
+## Avances en cobertura
+### Web
+<img width="1032" height="672" alt="image" src="https://github.com/user-attachments/assets/b3cf845f-60be-4e63-862d-a5741ada67e3" />
+
+### Autenticación
+<img width="1462" height="452" alt="image" src="https://github.com/user-attachments/assets/c599cb16-edee-454e-bf97-b1aa13e1b3a0" />
+
+### Productos
+<img width="1247" height="397" alt="image" src="https://github.com/user-attachments/assets/3b84b490-5f21-43cf-9975-bf8fdc0cb173" />
+
+### Proveedores
+<img width="1366" height="545" alt="image" src="https://github.com/user-attachments/assets/97dca942-f0c3-4701-9195-4ff993c3f14f" />
+
+
+
 https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 
 
