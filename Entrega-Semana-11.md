@@ -102,7 +102,11 @@ https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 ![Image](https://github.com/user-attachments/assets/00869719-98d9-4126-a72b-81b87f01e0a3)
 
 
-## Burndown chart (5 puntos) 
+## Burndown chart (5 puntos)
+![Image](https://github.com/user-attachments/assets/d4ffb248-76dc-4b97-b91d-8ecbcc3e2bd3)
+
+![Image](https://github.com/user-attachments/assets/8e0cd580-f85f-4ade-a5ed-855fad9274a2)
+
 ## Velocity chart (5 puntos)
 ## Value chart (5 puntos) 
 
