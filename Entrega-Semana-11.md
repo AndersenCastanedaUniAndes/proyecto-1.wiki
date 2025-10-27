@@ -17,6 +17,8 @@
 ## Avances en funcionalidades
 [Funcionalidades web](https://uniandes-my.sharepoint.com/:v:/g/personal/p_diazp_uniandes_edu_co/EbC_rY9GEK9DipJAxuVOqbcBPGNIRlr5e0i04PytfuvYqw)
 
+https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
+
 ## Avances en cobertura
 ### Web
 <img width="1032" height="672" alt="image" src="https://github.com/user-attachments/assets/b3cf845f-60be-4e63-862d-a5741ada67e3" />
@@ -31,8 +33,6 @@
 <img width="1366" height="545" alt="image" src="https://github.com/user-attachments/assets/97dca942-f0c3-4701-9195-4ff993c3f14f" />
 
 
-
-https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 
 
 ## 📊 RESUMEN DE SERVICIOS
