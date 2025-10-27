@@ -132,7 +132,7 @@ https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 ![Image](https://github.com/user-attachments/assets/f1176b0b-29a8-44fc-b5b3-2adb2a80eee7)
 
 ## Value chart (5 puntos)
-<img width="422" height="640" alt="Value Chart" src="https://github.com/user-attachments/assets/78246462-9b85-4b5d-8078-4b9f3c284bf1" />
+<img width="720" height="475" alt="image" src="https://github.com/user-attachments/assets/0b661bc4-cbaf-40e2-99d6-e115ea88523d" />
 
 
 |   HU    | Puntos de Historia | Valor de Negocio  |
