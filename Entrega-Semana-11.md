@@ -16,6 +16,8 @@
 ## Avances en funcionalidades
 [Funcionalidades web](https://uniandes-my.sharepoint.com/:v:/g/personal/p_diazp_uniandes_edu_co/EbC_rY9GEK9DipJAxuVOqbcBPGNIRlr5e0i04PytfuvYqw)
 
+https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
+
 
 ## 📊 **RESUMEN DE SERVICIOS**
 Servicio | Puerto | URL | Descripción
