@@ -94,6 +94,8 @@
 
 [Users](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=00c4140cf07c49098da6efd2924e6d7f&e=15Kswy)
 
+[Proveedores](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=fb23e2cce45d49d185afcfd16b82486d&e=nayflm)
+
 ## Resumen de actividades
 
 ## Burndown chart 
