@@ -18,7 +18,6 @@
 
 [Tests](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/Grabaciones/Avances%20coverage-20251101_124510-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ANwvNY)
 
-
 # Evidencias de cierre sprint
 
 [Nuevas Funcionalidades](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/Grabaciones/Avances%20funcionalidades%20nuevas-20251101_123130-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=zJvCby)
