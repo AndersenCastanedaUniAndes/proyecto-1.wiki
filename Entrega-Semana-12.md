@@ -87,6 +87,18 @@
 [Enlace al tablero en Jira](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
 
 
+## Historias de usuario detalladas del Sprint 3 
+### Sprint 3 semanas – Capacidad: ~50 pts
+**Objetivo:** Estabilización + valor agregado.
+- HU High:
+- MED-179, MED-180, MED-181, MED-190, MED-195, MED-92, MED-94, MED-63, MED-116, 
+- HU Medium seleccionadas de mayor impacto (ej. informes, consultas adicionales, mejoras móviles).
+- Pruebas funcionales, de rendimiento y carga.
+- Seguridad, trazabilidad y monitoreo.
+- Documentación técnica y de usuario.
+- Preparación y entrega de demo final.
+
+
 ## API collections
 [Inventario](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=c7aa4934a58d4d8db69eb86b22bad75e&e=u3ivVw)
 
