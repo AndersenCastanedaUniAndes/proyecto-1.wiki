@@ -1,7 +1,6 @@
 # Evidencias de avances DevOps 
 
 ## Parametrización de integración continua / despliegue continuo
-
 ### Actions
  
 [Actions](https://github.com/AndersenCastanedaUniAndes/proyecto-1/actions)
@@ -12,9 +11,15 @@
 
 [PR](https://github.com/AndersenCastanedaUniAndes/proyecto-1/pulls?q=is%3Apr+is%3Aopen%26%26closed+)
 
+## Estrategia de versionamiento
+
+Versionamiento de imagenes en artifact registry con tags
+
+![Inventario](https://github.com/user-attachments/assets/1aeedbfc-2c6d-4ae3-ad9e-246c483781fe)
+
 ## Ejecución de pruebas
 
-### Parte backend/forontend
+### Parte backend/frontend
 
 [Video evidencias Tests](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/Grabaciones/Avances%20coverage-20251101_124510-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ANwvNY)
 
@@ -108,15 +113,22 @@
 
 [Proveedores](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=fb23e2cce45d49d185afcfd16b82486d&e=nayflm)
 
-## Resumen de actividades
-
 ## Burndown chart 
+![Image](https://github.com/user-attachments/assets/e8fd27ab-2209-4d3b-b457-42d844701cdc)
 
-## Velocity chart 
+![Image](https://github.com/user-attachments/assets/19bc8ab0-4f38-4f01-a774-33d49c893a39)
+
+![Image](https://github.com/user-attachments/assets/ab43c565-3b40-4c87-b227-e23529a4b632)
+
+
+## Velocity chart
+ ![Image](https://github.com/user-attachments/assets/f1176b0b-29a8-44fc-b5b3-2adb2a80eee7)
 
 ## Value chart 
+![Image](https://github.com/user-attachments/assets/f1176b0b-29a8-44fc-b5b3-2adb2a80eee7)
 
 ## Release burndown chart
+
 
 ## Code coverage chart  
 
