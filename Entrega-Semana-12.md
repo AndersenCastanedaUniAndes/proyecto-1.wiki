@@ -81,6 +81,7 @@ Versionamiento de imagenes en artifact registry con tags
 |   PedidosView  |    Parcial    |
 
 
+https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 
 # Evidencias de cierre sprint
 
