@@ -126,13 +126,29 @@ https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
  ![Image](https://github.com/user-attachments/assets/f1176b0b-29a8-44fc-b5b3-2adb2a80eee7)
 
 ## Value chart 
-![Image](https://github.com/user-attachments/assets/f1176b0b-29a8-44fc-b5b3-2adb2a80eee7)
+<img width="720" height="475" alt="image" src="https://github.com/user-attachments/assets/0b661bc4-cbaf-40e2-99d6-e115ea88523d" />
+
+
+|   HU    | Puntos de Historia | Valor de Negocio  |
+|---------|--------------------|-------------------|
+|   56    |          3         |         1         |
+|   63    |          5         |         1         |
+|   64    |          5         |         1         |
+|   116   |          5         |         2         |
+|   132   |          3         |         1         |
+|   143   |          13        |         1         |
+|   179   |          3         |         1         |
+|   180   |          5         |         1         |
+|   181   |          5         |         1         |
+|   197   |          8         |         1         |
+|   204   |          3         |         1         |
+|   205   |          8         |         1         |
 
 ## Release burndown chart
+![Image](https://github.com/user-attachments/assets/1374d866-65e6-4524-9a83-e40a43c6acce)
 
 
 ## Code coverage chart
-
 ![Image](https://github.com/user-attachments/assets/66ef23d1-8d96-4334-9fa6-c4c967f553a6)
 
 <hr>
