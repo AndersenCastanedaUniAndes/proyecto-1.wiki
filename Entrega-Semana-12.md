@@ -130,19 +130,14 @@ Versionamiento de imagenes en artifact registry con tags
 ## Release burndown chart
 
 
-## Code coverage chart  
+## Code coverage chart
+
+![Image](https://github.com/user-attachments/assets/66ef23d1-8d96-4334-9fa6-c4c967f553a6)
 
 <hr>
 <br>
 
 # Video retrospectiva
-
-
-
-
-
-
-
 
 
 # Video con evidencias
