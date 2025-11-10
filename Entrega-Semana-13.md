@@ -146,4 +146,4 @@ https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 <br>
 
 # Video con evidencias y retrospectiva
-[Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31864621)
+[Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31894359)
