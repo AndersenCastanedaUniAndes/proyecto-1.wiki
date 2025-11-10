@@ -115,41 +115,32 @@ https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 [Proveedores](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=fb23e2cce45d49d185afcfd16b82486d&e=nayflm)
 
 ## Burndown chart 
-![Image](https://github.com/user-attachments/assets/e8fd27ab-2209-4d3b-b457-42d844701cdc)
+![Image](https://github.com/user-attachments/assets/6537577a-e4db-4a5b-9195-f5944acc7a82)
 
-![Image](https://github.com/user-attachments/assets/19bc8ab0-4f38-4f01-a774-33d49c893a39)
+![Image](https://github.com/user-attachments/assets/f180ccf6-4eab-45f8-97bc-2eb394659f68)
 
-![Image](https://github.com/user-attachments/assets/ab43c565-3b40-4c87-b227-e23529a4b632)
-
+![Image](https://github.com/user-attachments/assets/addadeba-a17c-4ad0-ac2c-4e24fafe1f8e)
 
 ## Velocity chart
- ![Image](https://github.com/user-attachments/assets/f1176b0b-29a8-44fc-b5b3-2adb2a80eee7)
+ ![Image](https://github.com/user-attachments/assets/9e14c62a-e9c9-49b9-a59d-d8a2058196db)
 
 ## Value chart 
-<img width="720" height="475" alt="image" src="https://github.com/user-attachments/assets/0b661bc4-cbaf-40e2-99d6-e115ea88523d" />
+![Image](https://github.com/user-attachments/assets/3383bd85-3c48-405d-b5b4-bac5724e337b)
 
 
 |   HU    | Puntos de Historia | Valor de Negocio  |
 |---------|--------------------|-------------------|
-|   56    |          3         |         1         |
-|   63    |          5         |         1         |
-|   64    |          5         |         1         |
-|   116   |          5         |         2         |
-|   132   |          3         |         1         |
-|   143   |          13        |         1         |
-|   179   |          3         |         1         |
-|   180   |          5         |         1         |
-|   181   |          5         |         1         |
-|   197   |          8         |         1         |
-|   204   |          3         |         1         |
-|   205   |          8         |         1         |
-
-## Release burndown chart
-![Image](https://github.com/user-attachments/assets/1374d866-65e6-4524-9a83-e40a43c6acce)
-
-
-## Code coverage chart
-![Image](https://github.com/user-attachments/assets/66ef23d1-8d96-4334-9fa6-c4c967f553a6)
+|   56    |          5         |         1         |
+|   63    |          3         |         3         |
+|   92    |          5         |         3         |
+|   96    |          1         |         3         |
+|   116   |          8         |         1         |
+|   179   |          4         |         2         |
+|   180   |          1         |         1         |
+|   181   |          1         |         2         |
+|   190   |          2         |         1         |
+|   195   |          2         |         2         |
+|   204   |          2         |         1         |
 
 <hr>
 <br>
