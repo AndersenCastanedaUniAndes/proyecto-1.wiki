@@ -106,13 +106,15 @@ https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
 
 
 ## API collections
-[Inventario](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=c7aa4934a58d4d8db69eb86b22bad75e&e=u3ivVw)
+[Inventario](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=c7aa4934a58d4d8db69eb86b22bad75e&e=OsOGST)
 
-[Productos](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=638eeeef9cda4d5cae5350e1a10868f7&e=TmvnLP)
+[Productos](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=638eeeef9cda4d5cae5350e1a10868f7&e=q54hOO)
 
-[Users](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=00c4140cf07c49098da6efd2924e6d7f&e=15Kswy)
+[Users](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=00c4140cf07c49098da6efd2924e6d7f&e=qW0EQ5)
 
-[Proveedores](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=fb23e2cce45d49d185afcfd16b82486d&e=nayflm)
+[Proveedores](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=fb23e2cce45d49d185afcfd16b82486d&e=lnhbEU)
+
+[Rutas](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=e805e0c9254a45ca821e6c67bee7a154&e=YiCiVt)
 
 ## Burndown chart 
 ![Image](https://github.com/user-attachments/assets/6537577a-e4db-4a5b-9195-f5944acc7a82)
