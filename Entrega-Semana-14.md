@@ -86,14 +86,11 @@ Versionamiento de imagenes en artifact registry con tags
 <a href="https://youtu.be/Arb3F_YKLy0" target="_blank">
   <img 
     src="https://img.youtube.com/vi/Arb3F_YKLy0/0.jpg" 
-    alt="Video en YouTube"
+    alt="Evidencias sprint 3"
     width="850"
-    height="300"
+    height="288"
   />
 </a>
-
-
-[![Video en YouTube](https://img.youtube.com/vi/Arb3F_YKLy0/0.jpg)](https://youtu.be/Arb3F_YKLy0)
 
 [Video avances sprint 3](https://youtu.be/Arb3F_YKLy0)
 
