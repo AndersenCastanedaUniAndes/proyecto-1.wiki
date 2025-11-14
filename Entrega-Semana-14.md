@@ -83,7 +83,7 @@ Versionamiento de imagenes en artifact registry con tags
 
 # Evidencias de avances funcionalidades en sprint 3
 
-[Video avances sprint 3](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/[Evidencia_Avances_Sprint.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/Evidencia_Avances_Sprint.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=I3PV5g)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=I3PV5g)
+[Video avances sprint 3](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/[Evidencia_Avances_Sprint.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/Evidencia_Avances_Sprint.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Qur8W7)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Qur8W7)
 
 # Tablero del Proyecto
 
@@ -104,6 +104,7 @@ Versionamiento de imagenes en artifact registry con tags
 
 
 ## API collections
+
 [Inventario](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=c7aa4934a58d4d8db69eb86b22bad75e&e=OsOGST)
 
 [Productos](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=638eeeef9cda4d5cae5350e1a10868f7&e=q54hOO)
@@ -115,18 +116,11 @@ Versionamiento de imagenes en artifact registry con tags
 [Rutas](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=e805e0c9254a45ca821e6c67bee7a154&e=YiCiVt)
 
 ## Burndown chart 
-![Image](https://github.com/user-attachments/assets/6537577a-e4db-4a5b-9195-f5944acc7a82)
-
-![Image](https://github.com/user-attachments/assets/f180ccf6-4eab-45f8-97bc-2eb394659f68)
-
-![Image](https://github.com/user-attachments/assets/addadeba-a17c-4ad0-ac2c-4e24fafe1f8e)
-
+ 
 ## Velocity chart
- ![Image](https://github.com/user-attachments/assets/9e14c62a-e9c9-49b9-a59d-d8a2058196db)
-
+  
 ## Value chart 
-![Image](https://github.com/user-attachments/assets/3383bd85-3c48-405d-b5b4-bac5724e337b)
-
+ 
 
 |   HU    | Puntos de Historia | Valor de Negocio  |
 |---------|--------------------|-------------------|
