@@ -83,6 +83,16 @@ Versionamiento de imagenes en artifact registry con tags
 
 # Evidencias de avances funcionalidades en sprint 3
 
+<a href="https://youtu.be/Arb3F_YKLy0" target="_blank">
+  <img 
+    src="https://img.youtube.com/vi/Arb3F_YKLy0/0.jpg" 
+    alt="Video en YouTube"
+    width="850"
+    height="300"
+  />
+</a>
+
+
 [![Video en YouTube](https://img.youtube.com/vi/Arb3F_YKLy0/0.jpg)](https://youtu.be/Arb3F_YKLy0)
 
 [Video avances sprint 3](https://youtu.be/Arb3F_YKLy0)
