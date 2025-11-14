@@ -81,11 +81,9 @@ Versionamiento de imagenes en artifact registry con tags
 |   PedidosView  |    Parcial    |
 
 
-https://github.com/user-attachments/assets/15499290-a8bb-431a-ab97-12f70eb6afd3
+# Evidencias de avances funcionalidades en sprint 3
 
-# Evidencias de cierre sprint
-
-[Video Nuevas Funcionalidades](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/Grabaciones/Avances%20funcionalidades%20nuevas-20251101_123130-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=zJvCby)
+[Video avances sprint 3](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/[Evidencia_Avances_Sprint.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/Evidencia_Avances_Sprint.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=I3PV5g)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=I3PV5g)
 
 # Tablero del Proyecto
 
