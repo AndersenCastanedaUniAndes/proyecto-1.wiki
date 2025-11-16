@@ -34,7 +34,7 @@ Versionamiento de imagenes en artifact registry con tags
 
 ## Coverage Backend
 
-### Micro user_service
+### Micro usuarios 
 
 <img width="1402" height="442" alt="image" src="https://github.com/user-attachments/assets/2e371784-d45d-499d-b6ae-6404f50801bf" />
 
@@ -53,9 +53,14 @@ Versionamiento de imagenes en artifact registry con tags
 
 <img width="1132" height="385" alt="image" src="https://github.com/user-attachments/assets/61ec149f-02d8-4f63-99fa-b02a2fa1dc55" />
 
+### Micro rutas 
+
+<img width="1117" height="485" alt="image" src="https://github.com/user-attachments/assets/5ffad491-a848-4e61-a33e-643514cc1916" />
+
 ### Pruebas automatizadas en cypress
 
 ![Image](https://github.com/user-attachments/assets/043bdd85-b949-49e0-882a-71f0de2d2e39)
+
 
 <br>
 
