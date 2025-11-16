@@ -124,6 +124,11 @@ Versionamiento de imagenes en artifact registry con tags
 
 [Rutas](https://uniandes-my.sharepoint.com/personal/p_diazp_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=e805e0c9254a45ca821e6c67bee7a154&e=YiCiVt)
 
+## Resumen de actividades
+
+<img width="1216" height="634" alt="image" src="https://github.com/user-attachments/assets/9562effa-605e-4cdc-a802-9d9d1784463f" />
+
+
 ## Burndown chart 
  
 ## Velocity chart
