@@ -11,6 +11,8 @@
 
 [PR](https://github.com/AndersenCastanedaUniAndes/proyecto-1/pulls?q=is%3Apr+is%3Aopen%26%26closed+)
 
+[CIs](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/develop/.github/workflows)
+
 ## Estrategia de versionamiento
 
 Versionamiento de imagenes en artifact registry con tags
