@@ -15,6 +15,11 @@
 
 [CIs](https://github.com/AndersenCastanedaUniAndes/proyecto-1/tree/develop/.github/workflows)
 
+## Evidencia de ejecución CI desarrollados
+
+<img width="1842" height="697" alt="image" src="https://github.com/user-attachments/assets/57ffa6c4-7eed-4478-b7cc-643636763725" />
+
+
 ## Estrategia de versionamiento
 
 Versionamiento de imagenes en artifact registry con tags
