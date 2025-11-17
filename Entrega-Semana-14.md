@@ -136,11 +136,16 @@ Versionamiento de imagenes en artifact registry con tags
 ![IMAGE](https://github.com/user-attachments/assets/9562effa-605e-4cdc-a802-9d9d1784463f)
 
 
-## Burndown chart 
- 
+## Burndown chart
+![Image](https://github.com/user-attachments/assets/4fbcab40-ae9c-470d-98f0-f9248fc068ac)
+
+![Image](https://github.com/user-attachments/assets/addadeba-a17c-4ad0-ac2c-4e24fafe1f8e)
+
 ## Velocity chart
-  
+ ![Image](https://github.com/user-attachments/assets/9e14c62a-e9c9-49b9-a59d-d8a2058196db)
+
 ## Value chart 
+![Image](https://github.com/user-attachments/assets/3383bd85-3c48-405d-b5b4-bac5724e337b)
  
 
 |   HU    | Puntos de Historia | Valor de Negocio  |
