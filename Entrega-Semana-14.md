@@ -17,7 +17,7 @@
 
 ## Evidencia de ejecución CI desarrollados
 
-<img width="1842" height="697" alt="image" src="https://github.com/user-attachments/assets/57ffa6c4-7eed-4478-b7cc-643636763725" />
+![IMAGE](https://github.com/user-attachments/assets/57ffa6c4-7eed-4478-b7cc-643636763725)
 
 
 ## Estrategia de versionamiento
@@ -35,32 +35,32 @@ Versionamiento de imagenes en artifact registry con tags
 
 ## Coverage Frontend
 
-<img width="1110" height="610" alt="image" src="https://github.com/user-attachments/assets/516f33b2-ad3a-4eb2-b6e7-7dbc9acbd909" />
+![IMAGE](https://github.com/user-attachments/assets/516f33b2-ad3a-4eb2-b6e7-7dbc9acbd909)
 
 ## Coverage Backend
 
 ### Micro usuarios 
 
-<img width="1402" height="442" alt="image" src="https://github.com/user-attachments/assets/2e371784-d45d-499d-b6ae-6404f50801bf" />
+![IMAGE](https://github.com/user-attachments/assets/2e371784-d45d-499d-b6ae-6404f50801bf)
 
 
 ### Micro proveedores
 
-<img width="1127" height="502" alt="image" src="https://github.com/user-attachments/assets/753ee131-9c1c-4bb8-b45e-8d19963638c1" />
+![IMAGE](https://github.com/user-attachments/assets/753ee131-9c1c-4bb8-b45e-8d19963638c1)
 
 
 ### Micro informes
 
-<img width="1118" height="445" alt="image" src="https://github.com/user-attachments/assets/837a7a77-e106-4adf-9f93-ee9a77b41a60" />
+![IMAGE](https://github.com/user-attachments/assets/837a7a77-e106-4adf-9f93-ee9a77b41a60)
 
 
 ### Micro productos
 
-<img width="1132" height="385" alt="image" src="https://github.com/user-attachments/assets/61ec149f-02d8-4f63-99fa-b02a2fa1dc55" />
+![IMAGE](https://github.com/user-attachments/assets/61ec149f-02d8-4f63-99fa-b02a2fa1dc55)
 
 ### Micro rutas 
 
-<img width="1117" height="485" alt="image" src="https://github.com/user-attachments/assets/5ffad491-a848-4e61-a33e-643514cc1916" />
+![IMAGE](https://github.com/user-attachments/assets/5ffad491-a848-4e61-a33e-643514cc1916)
 
 ### Pruebas automatizadas en cypress
 
@@ -97,16 +97,9 @@ Versionamiento de imagenes en artifact registry con tags
 
 # Evidencias de avances funcionalidades en sprint 3
 
-<a href="https://youtu.be/Arb3F_YKLy0" target="_blank">
-  <img 
-    src="https://img.youtube.com/vi/Arb3F_YKLy0/0.jpg" 
-    alt="Evidencias sprint 3"
-    width="850"
-    height="288"
-  />
-</a>
+**Video avances sprint 3**
 
-[Video avances sprint 3](https://youtu.be/Arb3F_YKLy0)
+[![IMAGE](https://img.youtube.com/vi/Arb3F_YKLy0/0.jpg)](https://youtu.be/Arb3F_YKLy0)
 
 # Tablero del Proyecto
 
@@ -140,7 +133,7 @@ Versionamiento de imagenes en artifact registry con tags
 
 ## Resumen de actividades
 
-<img width="1216" height="634" alt="image" src="https://github.com/user-attachments/assets/9562effa-605e-4cdc-a802-9d9d1784463f" />
+![IMAGE](https://github.com/user-attachments/assets/9562effa-605e-4cdc-a802-9d9d1784463f)
 
 
 ## Burndown chart 
