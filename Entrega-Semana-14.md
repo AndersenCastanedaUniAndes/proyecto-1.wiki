@@ -166,4 +166,4 @@ Versionamiento de imagenes en artifact registry con tags
 <br>
 
 # Video con evidencias y retrospectiva
-[Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31894359)
+[Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31923722)
