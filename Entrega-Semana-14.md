@@ -99,7 +99,7 @@ Versionamiento de imagenes en artifact registry con tags
 
 **Video avances sprint 3**
 
-[![IMAGE](https://img.youtube.com/vi/Arb3F_YKLy0/0.jpg)](https://youtu.be/Arb3F_YKLy0)
+[![IMAGE](https://img.youtube.com/vi/Arb3F_YKLy0/maxresdefault.jpg)](https://youtu.be/Arb3F_YKLy0)
 
 # Tablero del Proyecto
 
