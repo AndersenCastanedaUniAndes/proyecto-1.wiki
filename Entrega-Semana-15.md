@@ -150,6 +150,7 @@ Versionamiento de imagenes en artifact registry con tags
 
 ## Documentación técnica del producto
 
+[DocumentacionTecnica](https://uniandes-my.sharepoint.com/:b:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/[DocumentacionTecnica.pdf](https://uniandes-my.sharepoint.com/:b:/r/personal/p_diazp_uniandes_edu_co/Documents/proyectoIntegrador2/DocumentacionTecnica.pdf?csf=1&web=1&e=OxzZVT)?csf=1&web=1&e=OxzZVT)
 
 ## Instructivo de usuario para el uso del producto
 
