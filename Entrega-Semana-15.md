@@ -94,13 +94,6 @@ Versionamiento de imagenes en artifact registry con tags
 |----------------|---------------|
 |   PedidosView  |    Parcial    |
 
-
-# Evidencias de cierre de  sprint 3
-
-**Video cierre de sprint 3**
-
-[![IMAGE](https://img.youtube.com/vi/Arb3F_YKLy0/maxresdefault.jpg)](https://youtu.be/Arb3F_YKLy0)
-
 # Tablero del Proyecto
 
 ## Sprint Backlog y asignación por integrante 
@@ -133,18 +126,39 @@ Versionamiento de imagenes en artifact registry con tags
 
 ## Resumen de actividades
 
-<img width="1538" height="743" alt="image" src="https://github.com/user-attachments/assets/46d0fd9a-189c-4580-b9e5-4d57667f68e0" />
+![Image](https://github.com/user-attachments/assets/46d0fd9a-189c-4580-b9e5-4d57667f68e0)
 
 ## Burndown chart
+![Image](https://github.com/user-attachments/assets/a70e116a-8202-414c-914f-9d81b13adce7)
+
+![Image](https://github.com/user-attachments/assets/4397528a-e5f2-4eac-b8f3-31c55ccae6b8)
 
 ## Velocity chart
- 
+![Image](https://github.com/user-attachments/assets/958d16ea-f928-4115-b863-bdf884446510)
+
 ## Value chart 
+ ![Image](https://github.com/user-attachments/assets/3383bd85-3c48-405d-b5b4-bac5724e337b)
  
+
+|   HU    | Puntos de Historia | Valor de Negocio  |
+|---------|--------------------|-------------------|
+|   56    |          5         |         1         |
+|   63    |          3         |         3         |
+|   92    |          5         |         3         |
+|   96    |          1         |         3         |
+|   116   |          8         |         1         |
+|   179   |          4         |         2         |
+|   180   |          1         |         1         |
+|   181   |          1         |         2         |
+|   190   |          2         |         1         |
+|   195   |          2         |         2         |
+|   204   |          2         |         1         |
+
 ## Release Burndown chart
+![Image](https://github.com/user-attachments/assets/9615026c-fc2f-4452-b3a0-d6f26773dcef)
 
 ## Code coverage  chart
-
+![Image](https://github.com/user-attachments/assets/66ef23d1-8d96-4334-9fa6-c4c967f553a6)
 
 ## Retrospectiva
 
