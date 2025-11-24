@@ -154,8 +154,11 @@ Versionamiento de imagenes en artifact registry con tags
 
 ## Instructivo de usuario para el uso del producto
 
-[Instructivo](https://drive.google.com/file/d/1OeR33FJMRrJjkMFJW2hTY489271PpvpT/view?usp=sharing)
+### Web
+[Instructivo Web](https://drive.google.com/file/d/1OeR33FJMRrJjkMFJW2hTY489271PpvpT/view?usp=sharing)
 
+### Movil
+[Instructivo Movil](https://drive.google.com/file/d/1kgrTvHOs06Ns-A15Aau8NDijXCHGRQnv/view?usp=sharing)
 <hr>
 <br>
 
