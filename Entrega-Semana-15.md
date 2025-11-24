@@ -133,6 +133,7 @@ Versionamiento de imagenes en artifact registry con tags
 
 ## Resumen de actividades
 
+<img width="1538" height="743" alt="image" src="https://github.com/user-attachments/assets/46d0fd9a-189c-4580-b9e5-4d57667f68e0" />
 
 ## Burndown chart
 
