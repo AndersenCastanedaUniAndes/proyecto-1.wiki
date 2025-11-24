@@ -180,3 +180,5 @@ Versionamiento de imagenes en artifact registry con tags
 
 # Video con evidencias y retrospectiva
 [Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31923722)
+
+[Link](https://uniandes-my.sharepoint.com/personal/e_foreros_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fe_foreros_uniandes_edu_co%2FDocuments%2FGrabaciones%2Fander-20251123_231406-Meeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E09da6ff2-02bf-494d-a78b-94dafafb44e8&isDarkMode=false)
