@@ -147,6 +147,7 @@ Versionamiento de imagenes en artifact registry con tags
 
 ## Retrospectiva
 
+[Retrospectiva Final](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Retrospectiva-Final)
 
 ## Documentación técnica del producto
 
