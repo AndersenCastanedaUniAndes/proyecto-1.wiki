@@ -108,7 +108,7 @@ Versionamiento de imagenes en artifact registry con tags
 
 
 ## Historias de usuario detalladas del Sprint 3 
-### Sprint 3 semanas – Capacidad: ~50 pts
+### Sprint de cierre de 3 semanas – Capacidad: ~50 pts
 **Objetivo:** Estabilización + valor agregado.
 - HU High:
 - MED-179, MED-180, MED-181, MED-190, MED-195, MED-92, MED-94, MED-63, MED-116, 
