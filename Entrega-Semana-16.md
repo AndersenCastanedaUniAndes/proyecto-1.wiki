@@ -20,6 +20,10 @@
 <hr>
 <br>
 
+### Plan de pruebas
+
+[Plan de pruebas](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Plan-de-pruebas) 
+
 
 # Cierre del tablero del proyecto
 
