@@ -6,7 +6,9 @@
 
 [Release Final Web](url)
 
-[Release Final Movil](url)
+[Release Final Movil - MediSupplyAPK](https://github.com/user-attachments/files/23837214/MediSupply.-.Android.zip)
+
+
 
 ## Documentación técnica del producto
 
