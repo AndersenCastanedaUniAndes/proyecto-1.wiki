@@ -2,6 +2,21 @@
 
 # Sustentación del producto
 
+## Documentación técnica del producto
+
+[DocumentacionTecnica](https://drive.google.com/file/d/1Y0-N_LPVUbVCwAxJsfqKphsR2hx-t79l/view?usp=sharing)
+
+## Instructivo de usuario para el uso del producto
+
+### Web
+[Instructivo Web](https://drive.google.com/file/d/1OeR33FJMRrJjkMFJW2hTY489271PpvpT/view?usp=sharing)
+
+### Movil
+[Instructivo Movil](https://drive.google.com/file/d/1kgrTvHOs06Ns-A15Aau8NDijXCHGRQnv/view?usp=sharing)
+<hr>
+<br>
+
+
 # Cierre del tablero del proyecto
 
 [Tablero con tareas cerradas](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
