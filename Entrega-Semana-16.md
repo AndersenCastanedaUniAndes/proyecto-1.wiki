@@ -13,7 +13,8 @@
 
 ![Cluster](https://github.com/user-attachments/assets/58f94e42-2249-42e8-ae68-7100640f600b)
 
-![Carga de Trabajo](https://github.com/user-attachments/assets/2a414e97-758e-4038-bdde-fc2a8784a784)
+![Carga de Trabajo](https://github.com/user-attachments/assets/750adefe-5511-43bd-8b5b-42d72190b6a6)
+
 
 <br>
 
@@ -22,7 +23,7 @@ user: admin@email.com
 
 password: Password123!
 
-[IP Web](http://136.112.64.192/)
+[Enlace a la Web](http://136.112.64.192/)
 
 <br>
 
