@@ -2,6 +2,10 @@
 
 # Sustentación del producto
 
+## Release final
+
+[Release Final](url)
+
 ## Documentación técnica del producto
 
 [DocumentacionTecnica](https://drive.google.com/file/d/1Y0-N_LPVUbVCwAxJsfqKphsR2hx-t79l/view?usp=sharing)
