@@ -50,6 +50,8 @@ Desde la app móvil se puede ingresar con cualquier vendedor que se cree desde l
 
 [Tablero con tareas cerradas](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
 
+[Tablero Sprints cerrado](https://uniandes-team-2025.atlassian.net/jira/software/projects/MS/list)
+
 ## Video con evidencias del proceso y el producto final desarrollado 
 
 [Enlace al video en VoirceThread](https://voicethread.com/myvoice/thread/31970906)
