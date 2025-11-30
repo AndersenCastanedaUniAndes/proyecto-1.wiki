@@ -4,7 +4,9 @@
 
 ## Release final
 
-[Release Final](url)
+[Release Final Web](url)
+
+[Release Final Movil](url)
 
 ## Documentación técnica del producto
 
