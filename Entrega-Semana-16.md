@@ -17,7 +17,7 @@
 
 ### Movil
 [Instructivo Movil](https://drive.google.com/file/d/1kgrTvHOs06Ns-A15Aau8NDijXCHGRQnv/view?usp=sharing)
-<hr>
+
 <br>
 
 ### Plan de pruebas
