@@ -30,7 +30,7 @@ password: Password123!
 #### App móvil
 Desde la app móvil se puede ingresar con cualquier vendedor que se cree desde la web o registrarse como cliente
 
-[Release Final Movil - MediSupplyAPK](https://github.com/user-attachments/files/23837214/MediSupply.-.Android.zip)
+[Release Final Movil - MediSupplyAPK](https://drive.google.com/file/d/1a7o4XZRb7ckwy-1iqqyLxaoqMCYGPTqV/view?usp=sharing)
 
 <br>
 
