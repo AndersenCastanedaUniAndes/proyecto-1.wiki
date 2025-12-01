@@ -1,8 +1,11 @@
-# Release
+# MediSupply V1.0
+[Enlace al Release](https://github.com/AndersenCastanedaUniAndes/proyecto-1/releases/tag/V1.0)
 
-## Sustentación del producto
+<br>
 
-#### MediSupply Services V1.0
+### Sustentación del producto
+
+#### Services
 
 ![Artifact Registry](https://github.com/user-attachments/assets/5cdc2927-0a2c-4c68-a6f5-dcb6bcc67505)
 
@@ -19,9 +22,9 @@
 <br>
 
 #### Web
-user: admin@email.com
+user: `admin@email.com`
 
-password: Password123!
+password: `Password123!`
 
 [Enlace a la Web](http://136.112.64.192/)
 
@@ -34,7 +37,7 @@ Desde la app móvil se puede ingresar con cualquier vendedor que se cree desde l
 
 <br>
 
-## Instructivo de usuario para el uso del producto
+### Instructivo de usuario para el uso del producto
 [Instructivo Web](https://drive.google.com/file/d/1OeR33FJMRrJjkMFJW2hTY489271PpvpT/view?usp=sharing)
 
 [Instructivo Movil](https://drive.google.com/file/d/1kgrTvHOs06Ns-A15Aau8NDijXCHGRQnv/view?usp=sharing)
@@ -45,12 +48,15 @@ Desde la app móvil se puede ingresar con cualquier vendedor que se cree desde l
 
 [Plan de pruebas](https://github.com/AndersenCastanedaUniAndes/proyecto-1/wiki/Plan-de-pruebas) 
 
+<br>
 
 ## Cierre del tablero del proyecto
 
 [Tablero con tareas cerradas](https://uniandes-team-2025.atlassian.net/jira/core/projects/MTG1/board?filter=&groupBy=status)
 
 [Tablero Sprints cerrado](https://uniandes-team-2025.atlassian.net/jira/software/projects/MS/list)
+
+<br>
 
 ## Video con evidencias del proceso y el producto final desarrollado 
 
